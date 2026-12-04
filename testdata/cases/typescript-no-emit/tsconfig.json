@@ -1,0 +1,4 @@
+{
+  // source checks only
+  "compilerOptions": {"noEmit": true},
+}

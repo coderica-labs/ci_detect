@@ -1,0 +1,5648 @@
+# Trusted catalogue. See README.md for the grammar and contribution rules.
+version: 1
+ignore: [node_modules, .venv, vendor, .yarn, .pnpm-store, target, __pycache__]
+ecosystems:
+  javascript:
+    extensions: [".js", ".jsx", ".mjs", ".cjs", ".ts", ".tsx", ".mts", ".cts", ".vue", ".svelte", ".astro"]
+    prefer:
+    - rush
+    - nx
+    - turbo
+    - deno-dev-task
+    - deno-lint-task
+    - deno
+    - pnpm
+    - yarn
+    - bun
+    - aube
+    - upm
+    - vlt
+    - npm
+    - node-manifest
+    - react-router
+    - remix
+    - next
+    - nuxt
+    - astro
+    - sveltekit
+    - tanstack-start
+    - expo
+    - angular
+    - ionic-cli
+    - create-react-app
+    - solidstart
+    - nest
+    - nitro
+    - mastra
+    - blitz
+    - ember-cli
+    - gatsby
+    - vue-cli
+    - preact-cli
+    - dojo-cli
+    - gridsome
+    - umi
+    - sapper
+    - saber
+    - stencil
+    - redwood
+    - sanity
+    - scully
+    - polymer-cli
+    - storybook
+    - webpack
+    - parcel
+    - vite
+    - typescript
+    - jest
+    - vitest
+    - gulp
+    - grunt
+    - jake
+    - eslint
+    - biome
+    - oxlint
+    - stylelint
+    - standard-js
+    - npm-package-json-lint
+    - spago
+    - elm
+  python:
+    extensions: [".py", ".pyi", ".pyw"]
+    prefer:
+    - django
+    - flask-dev
+    - fastapi-dev
+    - nox
+    - tox
+    - hatch-static-analysis
+    - hatch
+    - uv
+    - poetry
+    - pdm
+    - pipenv
+    - rye
+    - conda
+    - pytest
+    - unittest
+    - python
+    - ruff
+    - pylint
+    - flake8
+    - pyright
+    - mypy
+  go:
+    extensions: [".go"]
+    prefer:
+    - golangci-lint
+    - revive
+    - go
+    - go-workspace
+    - go-dep
+    - glide
+  rust:
+    extensions: [".rs"]
+    prefer:
+    - cargo-nextest
+    - cargo
+  native:
+    extensions: [".c", ".cc", ".cpp", ".cxx", ".h", ".hh", ".hpp", ".hxx", ".s", ".asm"]
+    prefer:
+    - autotools
+    - meson
+    - cmake
+    - ninja
+    - xmake
+    - conan
+    - vcpkg
+    - cppcheck
+    - cpplint
+  jvm:
+    extensions: [".java", ".kt", ".kts", ".groovy", ".scala", ".clj", ".cljs"]
+    prefer:
+    - android-gradle
+    - gradle
+    - maven
+    - mill
+    - scala-sbt
+    - ant
+    - leiningen
+    - clojure-cli
+    - detekt
+    - ktlint
+    - pmd
+    - groovylint
+    - scalafix
+    - clj-kondo
+  dotnet:
+    extensions: [".cs", ".fs", ".fsx", ".vb"]
+    prefer:
+    - dotnet
+    - paket
+  ruby:
+    extensions: [".rb"]
+    prefer:
+    - rspec
+    - rails
+    - rake
+    - bundler
+    - rubocop
+    - standardrb
+  php:
+    extensions: [".php"]
+    prefer:
+    - composer
+    - laravel
+    - pest
+    - phpunit
+    - codeception
+    - behat
+    - phpspec
+    - atoum
+    - kahlan
+    - peridot
+    - phpcs
+    - phpstan
+    - psalm
+  swift:
+    extensions: [".swift", ".m", ".mm"]
+    prefer:
+    - xcode
+    - xcode-workspace
+    - xcodegen
+    - cocoapods
+    - carthage
+    - swiftpm
+    - mint
+    - swiftlint
+  dart:
+    extensions: [".dart"]
+    prefer:
+    - dart
+  elixir:
+    extensions: [".ex", ".exs"]
+    prefer:
+    - elixir-mix
+    - credo
+  erlang:
+    extensions: [".erl", ".hrl"]
+    prefer:
+    - rebar3
+  zig:
+    extensions: [".zig"]
+    prefer:
+    - zig
+    - zig-source
+  haskell:
+    extensions: [".hs", ".lhs"]
+    prefer:
+    - haskell-stack
+    - haskell-cabal
+  gleam:
+    extensions: [".gleam"]
+    prefer:
+    - gleam
+  crystal:
+    extensions: [".cr"]
+    prefer:
+    - crystal-shards
+  ocaml:
+    extensions: [".ml", ".mli"]
+    prefer:
+    - dune
+    - opam
+  perl:
+    extensions: [".pl", ".pm", ".t"]
+    prefer:
+    - perl
+    - perlcritic
+  raku:
+    extensions: [".raku", ".rakumod", ".rakutest"]
+    prefer:
+    - raku
+  r:
+    extensions: [".r"]
+    prefer:
+    - r-package
+    - lintr
+  julia:
+    extensions: [".jl"]
+    prefer:
+    - julia
+  d:
+    extensions: [".d"]
+    prefer:
+    - dub
+  nim:
+    extensions: [".nim"]
+    prefer:
+    - nimble
+  fortran:
+    extensions: [".f", ".f90", ".f95", ".f03"]
+    prefer:
+    - fortran-fpm
+  v:
+    extensions: [".v"]
+    prefer:
+    - v
+  charts:
+    extensions: [".yaml", ".yml"]
+    prefer:
+    - helm
+    - kustomize
+    - ansible-galaxy
+    - r10k
+    - ansible-lint
+  lua:
+    extensions: [".lua"]
+    prefer:
+    - luarocks
+    - busted
+    - luacheck
+  nix:
+    extensions: [".nix"]
+    prefer:
+    - nix-flake
+    - nix-build
+  ada:
+    extensions: [".ada", ".adb", ".ads"]
+    prefer:
+    - ada
+  haxe:
+    extensions: [".hx"]
+    prefer:
+    - haxe
+  smalltalk:
+    extensions: [".st"]
+    prefer:
+    - smalltalk
+  matlab:
+    extensions: [".m"]
+    prefer:
+    - matlab-build
+  contracts:
+    extensions: [".daml", ".smithy"]
+    prefer:
+    - daml
+    - smithy
+  proto:
+    extensions: [".proto"]
+    prefer:
+    - buf
+    - protolint
+  shell:
+    extensions: [".sh", ".bash", ".zsh", ".ksh"]
+    prefer:
+    - shellcheck
+  powershell:
+    extensions: [".ps1", ".psm1", ".psd1"]
+    prefer:
+    - psscriptanalyzer
+  coffeescript:
+    extensions: [".coffee"]
+    prefer:
+    - coffeelint
+  query:
+    extensions: [".sql"]
+    prefer:
+    - sqlfluff
+  robot:
+    extensions: [".robot"]
+    prefer:
+    - robocop
+  orchestration:
+    prefer:
+    - procfile-dev
+    - procfile-local
+    - pre-commit
+    - taskfile
+    - just
+    - make
+    - build-script
+    - bazel
+    - batect
+    - fastlane
+    - pixi
+    - mise-tasks
+    - devbox
+    - jsonnet-bundler
+    - snakemake-lint
+  documentation:
+    extensions: [".md", ".rst", ".adoc", ".tex"]
+    auxiliary: true
+    prefer:
+    - hatch-docs-server
+    - mkdocs
+    - quarto
+    - hugo
+    - jekyll
+    - middleman
+    - zola
+    - latexmk
+    - docusaurus
+    - eleventy
+    - hexo
+    - brunch
+    - vitepress
+    - vuepress
+    - pelican
+  auxiliary:
+    auxiliary: true
+    prefer:
+    - editorconfig-checker
+    - secretlint
+    - jscpd
+    - cspell
+    - codespell
+    - typos
+    - rumdl
+    - markdownlint-cli2
+    - markdownlint
+    - remark-lint
+    - textlint
+    - vale
+    - yamllint
+    - taplo
+    - djlint
+    - htmlhint
+    - gherkin-lint
+    - ls-lint
+    - regal
+    - zizmor
+    - actionlint
+    - hadolint
+  terraform:
+    extensions: [".tf", ".tofu"]
+    prefer:
+    - terraform
+    - opentofu
+    - tflint
+order:
+# A bare requirements file beside a Go module sets up auxiliary tooling.
+- slots: [install, test]
+  prefer: [go, python]
+  when:
+    every:
+    - file: requirements.txt
+    - not:
+        file: pyproject.toml
+    - not:
+        file: setup.py
+    - not:
+        file: setup.cfg
+# Maturin identifies a Rust build packaged through Python.
+- slots: [install, build, test]
+  prefer: [cargo, uv]
+  when:
+    file: pyproject.toml
+    field: [build-system, build-backend]
+    equals: maturin
+launchers:
+  javascript-manager:
+    default: &npx [npx]
+    npm: *npx
+    pnpm: [pnpm, exec]
+    yarn: [yarn, exec]
+    bun: [bun, x]
+    aube: [aube, exec]
+    upm: [upm, exec]
+    vlt: [vlt, exec]
+rules:
+- id: node-manifest
+  ecosystem: javascript
+  match:
+    file: package.json
+  sources:
+  - "https://docs.npmjs.com/cli/v11/commands/npm-install"
+  - "https://docs.npmjs.com/cli/v11/using-npm/scripts"
+  - "https://github.com/superplanehq/suss/blob/c706a485b31e8fc59925cdab60101645d3f35d9a/provider/node/node.go"
+  - "https://github.com/tensilestream/buildanchor/blob/bf2fe35cd4b621e77280ac7aad9e0d046593971a/src/buildanchor/build_truth/adapters/node.py"
+  - "https://github.com/richardwooding/projectdetect/blob/55cccc8f31614e69afa4a3272c7592846bb01a45/builtins.go"
+  - "https://github.com/vercel/vercel/blob/155eacfa16840e68ae54bc50ee72fc8e16733857/packages/frameworks/src/frameworks.ts#L4670"
+  workspaces:
+  - members:
+      file: package.json
+      field: [workspaces]
+    manifest: package.json
+  - members:
+      file: package.json
+      field: [workspaces, packages]
+    manifest: package.json
+  commands:
+    install:
+      argv: [npm, install]
+    build:
+      origin: declared
+      argv: [npm, run]
+      when: &node_build_script
+        some:
+        - &node_build_named
+          file: package.json
+          field: [scripts, build]
+          matches: "\\S"
+        - &node_compile_named
+          file: package.json
+          field: [scripts, compile]
+          matches: "\\S"
+      append: &node_build_args
+      - when: *node_build_named
+        argv: [build]
+      - when:
+          every:
+          - *node_compile_named
+          - not: *node_build_named
+        argv: [compile]
+    test:
+      origin: declared
+      argv: [npm, run]
+      when: &node_test_script
+        some:
+        - &node_test_named
+          every:
+          - file: package.json
+            field: [scripts, test]
+            matches: "\\S"
+          - not:
+              file: package.json
+              field: [scripts, test]
+              matches: "^\\s*echo [\"']Error: no test specified[\"']\\s*&&\\s*exit 1\\s*$"
+        - &node_unit_named
+          file: package.json
+          field: [scripts, "test:unit"]
+          matches: "\\S"
+      append: &node_test_args
+      - when: *node_test_named
+        argv: [test]
+      - when:
+          every:
+          - *node_unit_named
+          - not: *node_test_named
+        argv: ["test:unit"]
+    lint:
+      origin: declared
+      argv: [npm, run]
+      when: &node_lint_script
+        some:
+        - &node_lint_named
+          file: package.json
+          field: [scripts, lint]
+          matches: "\\S"
+        - &node_test_lint_named
+          file: package.json
+          field: [scripts, "test:lint"]
+          matches: "\\S"
+      append: &node_lint_args
+      - when: *node_lint_named
+        argv: [lint]
+      - when:
+          every:
+          - *node_test_lint_named
+          - not: *node_lint_named
+        argv: ["test:lint"]
+    app_start:
+      origin: declared
+      argv: [npm, run]
+      when: &node_dev_script
+        some:
+        - &node_dev_named
+          file: package.json
+          field: [scripts, dev]
+          matches: "\\S"
+        - &node_local_start
+          every:
+          - file: package.json
+            field: [scripts, start]
+            matches: "\\S"
+          - not:
+              file: package.json
+              field: [scripts, start]
+              matches: "(?i)(NODE_ENV[ \t]*=[ \t]*production|next[ \t]+start|nuxt[ \t]+start|(?:dist|\\.output)/)"
+      append: &node_dev_args
+      - when: *node_dev_named
+        argv: [dev]
+      - when:
+          every:
+          - *node_local_start
+          - not: *node_dev_named
+        argv: [start]
+    fast_test:
+      origin: declared
+      argv: [npm, run]
+      when: &node_fast_script
+        some:
+        - &node_fast_named
+          file: package.json
+          field: [scripts, "test:fast"]
+          matches: "\\S"
+        - *node_unit_named
+      append: &node_fast_args
+      - when: *node_fast_named
+        argv: ["test:fast"]
+      - when:
+          every:
+          - *node_unit_named
+          - not: *node_fast_named
+        argv: ["test:unit"]
+
+- id: npm
+  ecosystem: javascript
+  match:
+    some:
+    - file: package.json
+      field: [packageManager]
+      prefix: npm@
+    - &npm_dev_manager
+      every:
+      - file: package.json
+        field: [devEngines, packageManager, name]
+        equals: npm
+      - &no_primary_package_manager
+        not:
+          file: package.json
+          field: [packageManager]
+    - &npm_lock
+      file: "{npm-shrinkwrap.json,package-lock.json}"
+  sources:
+  - "https://docs.npmjs.com/cli/v11/commands/npx"
+  - "https://docs.npmjs.com/cli/v11/commands/npm-ci"
+  - "https://docs.npmjs.com/cli/v11/commands/npm-install"
+  - "https://docs.npmjs.com/cli/v11/using-npm/workspaces"
+  - "https://docs.npmjs.com/cli/v11/using-npm/scripts"
+  - "https://github.com/netlify/build/blob/33d74df3817de0bc8b237e82f2d7b10b4983c93c/packages/build-info/src/package-managers/detect-package-manager.ts"
+  - "https://github.com/railwayapp/railpack/blob/dbe1ebea9bf3af6626bf9a9df88990fba4e0b4c2/core/providers/node/package_manager.go"
+  - "https://github.com/railwayapp/nixpacks/blob/144b4f9ab1c3943af4dfe76d3c79d91263f5b465/src/providers/node/mod.rs"
+  - "https://github.com/superplanehq/suss/blob/c706a485b31e8fc59925cdab60101645d3f35d9a/provider/node/manager.go"
+  - "https://github.com/superplanehq/suss/blob/c706a485b31e8fc59925cdab60101645d3f35d9a/provider/node/scripts.go"
+  - "https://github.com/superplanehq/suss/blob/c706a485b31e8fc59925cdab60101645d3f35d9a/provider/node/workspace.go"
+  - "https://github.com/tensilestream/buildanchor/blob/bf2fe35cd4b621e77280ac7aad9e0d046593971a/src/buildanchor/build_truth/core/toolchain.py"
+  - "https://github.com/tensilestream/buildanchor/blob/bf2fe35cd4b621e77280ac7aad9e0d046593971a/src/buildanchor/build_truth/adapters/node.py"
+  - "https://github.com/antfu-collective/package-manager-detector/blob/ce3353c33b3a70e55f1e009b862ba797fc0ed8eb/src/constants.ts"
+  - "https://github.com/nodejs/corepack/blob/d4dcb1f89741603e776bba9d457425750fa26987/sources/specUtils.ts#L248"
+  when:
+    file: package.json
+  exclusive: javascript-manager
+  supersedes: [node-manifest]
+  version:
+  - file: package.json
+    field: [packageManager]
+    prefix: npm@
+    matches: "^npm@([^+\\s]+)"
+  - file: package.json
+    field: [devEngines, packageManager, version]
+    matches: &exact_manager_version "^([0-9]+\\.[0-9]+\\.[0-9]+(?:-[0-9A-Za-z.-]+)?)(?:\\+\\S+)?$"
+    when: *npm_dev_manager
+  workspaces:
+  - members:
+      file: package.json
+      field: [workspaces]
+    manifest: package.json
+    inherit: true
+  - members:
+      file: package.json
+      field: [workspaces, packages]
+    manifest: package.json
+    inherit: true
+  variants:
+  - id: locked
+    match: *npm_lock
+    commands:
+      install:
+        argv: [npm, ci]
+  commands:
+    install:
+      argv: [npm, install]
+    build:
+      origin: declared
+      argv: [npm, run]
+      when: *node_build_script
+      append: *node_build_args
+    test:
+      origin: declared
+      argv: [npm, run]
+      when: *node_test_script
+      append: *node_test_args
+    lint:
+      origin: declared
+      argv: [npm, run]
+      when: *node_lint_script
+      append: *node_lint_args
+    app_start:
+      origin: declared
+      argv: [npm, run]
+      when: *node_dev_script
+      append: *node_dev_args
+    fast_test:
+      origin: declared
+      argv: [npm, run]
+      when: *node_fast_script
+      append: *node_fast_args
+
+- id: pnpm
+  ecosystem: javascript
+  match:
+    some:
+    - file: package.json
+      field: [packageManager]
+      prefix: pnpm@
+    - &pnpm_dev_manager
+      every:
+      - file: package.json
+        field: [devEngines, packageManager, name]
+        equals: pnpm
+      - *no_primary_package_manager
+    - &pnpm_lock
+      file: pnpm-lock.yaml
+    - file: pnpm-workspace.yaml
+  sources:
+  - "https://pnpm.io/cli/exec"
+  - "https://pnpm.io/cli/install"
+  - "https://pnpm.io/cli/run"
+  - "https://pnpm.io/settings"
+  - "https://pnpm.io/pnpm-workspace_yaml"
+  - "https://github.com/netlify/build/blob/33d74df3817de0bc8b237e82f2d7b10b4983c93c/packages/build-info/src/package-managers/detect-package-manager.ts"
+  - "https://github.com/railwayapp/railpack/blob/dbe1ebea9bf3af6626bf9a9df88990fba4e0b4c2/core/providers/node/package_manager.go"
+  - "https://github.com/railwayapp/nixpacks/blob/144b4f9ab1c3943af4dfe76d3c79d91263f5b465/src/providers/node/mod.rs"
+  - "https://github.com/superplanehq/suss/blob/c706a485b31e8fc59925cdab60101645d3f35d9a/provider/node/manager.go"
+  - "https://github.com/superplanehq/suss/blob/c706a485b31e8fc59925cdab60101645d3f35d9a/provider/node/scripts.go"
+  - "https://github.com/superplanehq/suss/blob/c706a485b31e8fc59925cdab60101645d3f35d9a/provider/node/workspace.go"
+  - "https://github.com/tensilestream/buildanchor/blob/bf2fe35cd4b621e77280ac7aad9e0d046593971a/src/buildanchor/build_truth/core/toolchain.py"
+  - "https://github.com/tensilestream/buildanchor/blob/bf2fe35cd4b621e77280ac7aad9e0d046593971a/src/buildanchor/build_truth/adapters/node.py"
+  - "https://github.com/antfu-collective/package-manager-detector/blob/ce3353c33b3a70e55f1e009b862ba797fc0ed8eb/src/constants.ts"
+  - "https://github.com/nodejs/corepack/blob/d4dcb1f89741603e776bba9d457425750fa26987/sources/specUtils.ts#L248"
+  when:
+    file: package.json
+  exclusive: javascript-manager
+  supersedes: [node-manifest]
+  version:
+  - file: package.json
+    field: [packageManager]
+    prefix: pnpm@
+    matches: "^pnpm@([^+\\s]+)"
+  - file: package.json
+    field: [devEngines, packageManager, version]
+    matches: *exact_manager_version
+    when: *pnpm_dev_manager
+  workspaces:
+  - members:
+      file: pnpm-workspace.yaml
+      field: [packages]
+    manifest: package.json
+    inherit: true
+  variants:
+  - id: locked
+    match: *pnpm_lock
+    commands:
+      install:
+        argv: [pnpm, install, "--frozen-lockfile"]
+  commands:
+    install:
+      argv: [pnpm, install]
+    build:
+      origin: declared
+      argv: [pnpm, run]
+      when: *node_build_script
+      append: *node_build_args
+    test:
+      origin: declared
+      argv: [pnpm, run]
+      when: *node_test_script
+      append: *node_test_args
+    lint:
+      origin: declared
+      argv: [pnpm, run]
+      when: *node_lint_script
+      append: *node_lint_args
+    app_start:
+      origin: declared
+      argv: [pnpm, run]
+      when: *node_dev_script
+      append: *node_dev_args
+    fast_test:
+      origin: declared
+      argv: [pnpm, run]
+      when: *node_fast_script
+      append: *node_fast_args
+
+- id: yarn
+  ecosystem: javascript
+  match:
+    some:
+    - file: package.json
+      field: [packageManager]
+      prefix: yarn@
+    - &yarn_dev_manager
+      every:
+      - file: package.json
+        field: [devEngines, packageManager, name]
+        equals: yarn
+      - *no_primary_package_manager
+    - &yarn_lock
+      file: yarn.lock
+  sources:
+  - "https://yarnpkg.com/cli/exec"
+  - "https://classic.yarnpkg.com/en/docs/cli/install"
+  - "https://classic.yarnpkg.com/en/docs/cli/run"
+  - "https://yarnpkg.com/cli/install"
+  - "https://yarnpkg.com/cli/run"
+  - "https://yarnpkg.com/migration/guide"
+  - "https://yarnpkg.com/features/workspaces"
+  - "https://yarnpkg.com/configuration/yarnrc"
+  - "https://github.com/netlify/build/blob/33d74df3817de0bc8b237e82f2d7b10b4983c93c/packages/build-info/src/package-managers/detect-package-manager.ts"
+  - "https://github.com/railwayapp/railpack/blob/dbe1ebea9bf3af6626bf9a9df88990fba4e0b4c2/core/providers/node/package_manager.go"
+  - "https://github.com/railwayapp/nixpacks/blob/144b4f9ab1c3943af4dfe76d3c79d91263f5b465/src/providers/node/mod.rs"
+  - "https://github.com/superplanehq/suss/blob/c706a485b31e8fc59925cdab60101645d3f35d9a/provider/node/manager.go"
+  - "https://github.com/superplanehq/suss/blob/c706a485b31e8fc59925cdab60101645d3f35d9a/provider/node/scripts.go"
+  - "https://github.com/superplanehq/suss/blob/c706a485b31e8fc59925cdab60101645d3f35d9a/provider/node/workspace.go"
+  - "https://github.com/tensilestream/buildanchor/blob/bf2fe35cd4b621e77280ac7aad9e0d046593971a/src/buildanchor/build_truth/core/toolchain.py"
+  - "https://github.com/tensilestream/buildanchor/blob/bf2fe35cd4b621e77280ac7aad9e0d046593971a/src/buildanchor/build_truth/adapters/node.py"
+  - "https://github.com/antfu-collective/package-manager-detector/blob/ce3353c33b3a70e55f1e009b862ba797fc0ed8eb/src/constants.ts"
+  - "https://github.com/nodejs/corepack/blob/d4dcb1f89741603e776bba9d457425750fa26987/sources/specUtils.ts#L248"
+  when:
+    file: package.json
+  exclusive: javascript-manager
+  supersedes: [node-manifest]
+  version:
+  - file: package.json
+    field: [packageManager]
+    prefix: yarn@
+    matches: "^yarn@([^+\\s]+)"
+  - file: package.json
+    field: [devEngines, packageManager, version]
+    matches: *exact_manager_version
+    when: *yarn_dev_manager
+  workspaces:
+  - members:
+      file: package.json
+      field: [workspaces]
+    manifest: package.json
+    inherit: true
+  - members:
+      file: package.json
+      field: [workspaces, packages]
+    manifest: package.json
+    inherit: true
+  variant_conflicts:
+  - [classic, berry]
+  variants:
+  - id: classic
+    match:
+      some:
+      - version: "=1"
+      - file: yarn.lock
+        matches: "(?m)^# yarn lockfile v1\\r?$"
+    commands:
+      install:
+        argv: [yarn, install]
+        append:
+        - when: *yarn_lock
+          argv: ["--frozen-lockfile"]
+  - id: berry
+    match:
+      some:
+      - version: ">=2"
+      - file: yarn.lock
+        matches: "(?m)^__metadata:\\s*$"
+    commands:
+      install:
+        argv: [yarn, install]
+        append:
+        - when: *yarn_lock
+          argv: ["--immutable"]
+  commands:
+    build:
+      origin: declared
+      argv: [yarn, run]
+      when: *node_build_script
+      append: *node_build_args
+    test:
+      origin: declared
+      argv: [yarn, run]
+      when: *node_test_script
+      append: *node_test_args
+    lint:
+      origin: declared
+      argv: [yarn, run]
+      when: *node_lint_script
+      append: *node_lint_args
+    app_start:
+      origin: declared
+      argv: [yarn, run]
+      when: *node_dev_script
+      append: *node_dev_args
+    fast_test:
+      origin: declared
+      argv: [yarn, run]
+      when: *node_fast_script
+      append: *node_fast_args
+
+- id: bun
+  ecosystem: javascript
+  match:
+    some:
+    - file: package.json
+      field: [packageManager]
+      prefix: bun@
+    - &bun_text_lock
+      file: bun.lock
+    - &bun_binary_lock
+      file: bun.lockb
+  sources:
+  - "https://bun.com/docs/pm/bunx"
+  - "https://bun.sh/docs/pm/cli/install"
+  - "https://bun.sh/docs/runtime"
+  - "https://bun.sh/docs/test"
+  - "https://bun.sh/docs/pm/workspaces"
+  - "https://github.com/netlify/build/blob/33d74df3817de0bc8b237e82f2d7b10b4983c93c/packages/build-info/src/package-managers/detect-package-manager.ts"
+  - "https://github.com/railwayapp/railpack/blob/dbe1ebea9bf3af6626bf9a9df88990fba4e0b4c2/core/providers/node/package_manager.go"
+  - "https://github.com/railwayapp/nixpacks/blob/144b4f9ab1c3943af4dfe76d3c79d91263f5b465/src/providers/node/mod.rs"
+  - "https://github.com/superplanehq/suss/blob/c706a485b31e8fc59925cdab60101645d3f35d9a/provider/node/manager.go"
+  - "https://github.com/superplanehq/suss/blob/c706a485b31e8fc59925cdab60101645d3f35d9a/provider/node/scripts.go"
+  - "https://github.com/superplanehq/suss/blob/c706a485b31e8fc59925cdab60101645d3f35d9a/provider/node/workspace.go"
+  - "https://github.com/tensilestream/buildanchor/blob/bf2fe35cd4b621e77280ac7aad9e0d046593971a/src/buildanchor/build_truth/core/toolchain.py"
+  - "https://github.com/antfu-collective/package-manager-detector/blob/ce3353c33b3a70e55f1e009b862ba797fc0ed8eb/src/constants.ts"
+  - "https://github.com/vercel/vercel/blob/155eacfa16840e68ae54bc50ee72fc8e16733857/packages/frameworks/src/frameworks.ts#L4584"
+  when:
+    file: package.json
+  exclusive: javascript-manager
+  supersedes: [node-manifest]
+  version:
+  - file: package.json
+    field: [packageManager]
+    prefix: bun@
+    matches: "^bun@([^+\\s]+)"
+  workspaces:
+  - members:
+      file: package.json
+      field: [workspaces]
+    manifest: package.json
+    inherit: true
+  - members:
+      file: package.json
+      field: [workspaces, packages]
+    manifest: package.json
+    inherit: true
+  variant_conflicts:
+  - [text-lock, binary-lock]
+  variants:
+  - id: text-lock
+    match: *bun_text_lock
+  - id: binary-lock
+    match: *bun_binary_lock
+  commands:
+    install:
+      argv: [bun, install]
+      append:
+      - when:
+          some:
+          - *bun_text_lock
+          - *bun_binary_lock
+        argv: ["--frozen-lockfile"]
+    build:
+      origin: declared
+      argv: [bun, run]
+      when: *node_build_script
+      append: *node_build_args
+    test:
+      origin: declared
+      argv: [bun, run]
+      when: *node_test_script
+      append: *node_test_args
+    lint:
+      origin: declared
+      argv: [bun, run]
+      when: *node_lint_script
+      append: *node_lint_args
+    app_start:
+      origin: declared
+      argv: [bun, run]
+      when: *node_dev_script
+      append: *node_dev_args
+    fast_test:
+      origin: declared
+      argv: [bun, run]
+      when: *node_fast_script
+      append: *node_fast_args
+
+- id: deno
+  ecosystem: javascript
+  match:
+    some:
+    - file: "{deno.json,deno.jsonc}"
+    - file: deno.lock
+  sources:
+  - "https://docs.deno.com/runtime/fundamentals/security/"
+  - "https://docs.deno.com/runtime/reference/cli/test/"
+  - "https://github.com/trunk-io/plugins/blob/98f3a4ee57b84aadd0d1878f5cb47e37a082069b/linters/deno/plugin.yaml#L17"
+  - "https://docs.deno.com/runtime/reference/cli/lint/"
+  - "https://docs.deno.com/runtime/fundamentals/configuration/"
+  - "https://docs.deno.com/runtime/reference/cli/install/"
+  - "https://docs.deno.com/runtime/reference/cli/task/"
+  - "https://docs.deno.com/runtime/fundamentals/testing/"
+  - "https://docs.deno.com/runtime/fundamentals/workspaces/"
+  - "https://github.com/railwayapp/railpack/blob/dbe1ebea9bf3af6626bf9a9df88990fba4e0b4c2/core/providers/deno/deno.go"
+  - "https://github.com/railwayapp/nixpacks/blob/144b4f9ab1c3943af4dfe76d3c79d91263f5b465/src/providers/deno.rs"
+  - "https://github.com/antfu-collective/package-manager-detector/blob/ce3353c33b3a70e55f1e009b862ba797fc0ed8eb/src/constants.ts"
+  workspaces:
+  - members:
+      file: "{deno.json,deno.jsonc}"
+      field: [workspace]
+    manifest: deno.json
+  - members:
+      file: "{deno.json,deno.jsonc}"
+      field: [workspace]
+    manifest: deno.jsonc
+  variants:
+  - id: test-task
+    match:
+      some:
+      - file: "{deno.json,deno.jsonc}"
+        field: [tasks, test]
+        matches: "\\S"
+      - file: "{deno.json,deno.jsonc}"
+        field: [tasks, test, command]
+        matches: "\\S"
+      - file: "{deno.json,deno.jsonc}"
+        field: [tasks, test, dependencies]
+    commands:
+      test:
+        origin: declared
+        argv: [deno, task, test]
+  commands:
+    install:
+      argv: [deno, install]
+    build:
+      origin: declared
+      argv: [deno, task, build]
+      when:
+        some:
+        - file: "{deno.json,deno.jsonc}"
+          field: [tasks, build]
+          matches: "\\S"
+        - file: "{deno.json,deno.jsonc}"
+          field: [tasks, build, command]
+          matches: "\\S"
+        - file: "{deno.json,deno.jsonc}"
+          field: [tasks, build, dependencies]
+    test:
+      argv: [deno, test]
+    lint:
+      argv: ["deno", "lint"]
+    fast_test:
+      argv: ["deno", "test", "--fail-fast"]
+
+- id: turbo
+  ecosystem: javascript
+  match:
+    file: "{turbo.json,turbo.jsonc}"
+  sources:
+  - "https://turborepo.dev/docs/reference/configuration"
+  - "https://turborepo.dev/docs/getting-started/add-to-existing-repository"
+  - "https://github.com/railwayapp/railpack/blob/dbe1ebea9bf3af6626bf9a9df88990fba4e0b4c2/core/providers/node/turbo.go"
+  - "https://github.com/railwayapp/nixpacks/blob/144b4f9ab1c3943af4dfe76d3c79d91263f5b465/src/providers/node/turborepo.rs"
+  commands:
+    build:
+      origin: declared
+      argv: ["turbo", "run", "build"]
+      launcher: javascript-manager
+      when:
+        every:
+        - not: *node_build_script
+        - some:
+          - file: "{turbo.json,turbo.jsonc}"
+            field: [tasks, build]
+          - file: "{turbo.json,turbo.jsonc}"
+            field: [pipeline, build]
+    test:
+      origin: declared
+      argv: ["turbo", "run", "test"]
+      launcher: javascript-manager
+      when:
+        every:
+        - not: *node_test_script
+        - some:
+          - file: "{turbo.json,turbo.jsonc}"
+            field: [tasks, test]
+          - file: "{turbo.json,turbo.jsonc}"
+            field: [pipeline, test]
+    lint:
+      origin: declared
+      argv: ["turbo", "run", "lint"]
+      launcher: javascript-manager
+      when:
+        every:
+        - not: *node_lint_script
+        - some:
+          - file: "{turbo.json,turbo.jsonc}"
+            field: [tasks, lint]
+          - file: "{turbo.json,turbo.jsonc}"
+            field: [pipeline, lint]
+
+- id: nx
+  ecosystem: javascript
+  match:
+    file: nx.json
+  sources:
+  - "https://nx.dev/docs/reference/project-configuration"
+  - "https://nx.dev/docs/features/run-tasks"
+  - "https://github.com/railwayapp/railpack/blob/dbe1ebea9bf3af6626bf9a9df88990fba4e0b4c2/core/providers/node/nx.go"
+  - "https://github.com/railwayapp/nixpacks/blob/144b4f9ab1c3943af4dfe76d3c79d91263f5b465/src/providers/node/nx.rs"
+  commands:
+    build:
+      argv: ["nx", "run-many", "-t", "build"]
+      launcher: javascript-manager
+      when:
+        every:
+        - not: *node_build_script
+        - some:
+          - file: nx.json
+            field: [targetDefaults, build]
+          - file: project.json
+            field: [targets, build]
+    test:
+      argv: ["nx", "run-many", "-t", "test"]
+      launcher: javascript-manager
+      when:
+        every:
+        - not: *node_test_script
+        - some:
+          - file: nx.json
+            field: [targetDefaults, test]
+          - file: project.json
+            field: [targets, test]
+    lint:
+      argv: ["nx", "run-many", "-t", "lint"]
+      launcher: javascript-manager
+      when:
+        every:
+        - not: *node_lint_script
+        - some:
+          - file: nx.json
+            field: [targetDefaults, lint]
+          - file: project.json
+            field: [targets, lint]
+
+- id: jest
+  ecosystem: javascript
+  match:
+    some:
+    - file: "jest.config.{js,ts,mjs,cjs,mts,cts,json}"
+    - file: package.json
+      field: [jest]
+    - some:
+      - file: package.json
+        field: [dependencies, jest]
+      - file: package.json
+        field: [devDependencies, jest]
+      - file: package.json
+        field: [peerDependencies, jest]
+      - file: package.json
+        field: [optionalDependencies, jest]
+  sources:
+  - "https://jestjs.io/docs/getting-started"
+  - "https://jestjs.io/docs/configuration"
+  commands:
+    test:
+      argv: [jest]
+      launcher: javascript-manager
+
+- id: vitest
+  ecosystem: javascript
+  match:
+    some:
+    - file: "vitest.config.{js,ts,mjs,cjs,mts,cts}"
+    - some:
+      - file: package.json
+        field: [dependencies, vitest]
+      - file: package.json
+        field: [devDependencies, vitest]
+      - file: package.json
+        field: [peerDependencies, vitest]
+      - file: package.json
+        field: [optionalDependencies, vitest]
+  sources:
+  - "https://vitest.dev/guide/cli"
+  - "https://vitest.dev/guide/"
+  - "https://vitest.dev/guide/projects"
+  commands:
+    test:
+      argv: ["vitest", "run"]
+      launcher: javascript-manager
+
+- id: pytest
+  ecosystem: python
+  match: &pytest_config
+    some:
+    - file: "{pytest.toml,.pytest.toml,pytest.ini,.pytest.ini}"
+    - file: pyproject.toml
+      field: [tool, pytest, ini_options]
+    - file: pyproject.toml
+      field: [tool, pytest]
+    - file: "{setup.cfg,tox.ini}"
+      matches: "(?m)^\\[(?:tool:)?pytest\\][ \\t]*\\r?$"
+    - file: pyproject.toml
+      field: [project, dependencies, "*"]
+      matches: '(?i)^pytest(?:[<=>!~;\s\[]|$)'
+    - file: pyproject.toml
+      field: [project, optional-dependencies, "*", "*"]
+      matches: '(?i)^pytest(?:[<=>!~;\s\[]|$)'
+    - file: pyproject.toml
+      field: [dependency-groups, "*", "*"]
+      matches: '(?i)^pytest(?:[<=>!~;\s\[]|$)'
+  sources:
+  - "https://docs.pytest.org/en/stable/reference/customize.html"
+  - "https://docs.pytest.org/en/stable/how-to/usage.html#stopping-after-the-first-or-n-failures"
+  - "https://docs.pytest.org/en/stable/how-to/usage.html"
+  - "https://github.com/superplanehq/suss/blob/c706a485b31e8fc59925cdab60101645d3f35d9a/provider/python/tools.go"
+  - "https://github.com/tensilestream/buildanchor/blob/bf2fe35cd4b621e77280ac7aad9e0d046593971a/src/buildanchor/build_truth/core/toolchain.py"
+  commands:
+    test:
+      argv: [python, "-m", pytest]
+    fast_test:
+      argv: ["python", "-m", "pytest", "-x"]
+
+- id: python
+  ecosystem: python
+  match:
+    some:
+    - file: pyproject.toml
+    - file: setup.py
+    - file: requirements.txt
+  sources:
+  - "https://docs.python.org/3/library/unittest.html#test-discovery"
+  - "https://github.com/CircleCI-Public/python-orb/blob/d44ba4496d51ec651c92cf961c3ebc9cedbc6bae/src/scripts/auto-test-command.sh"
+  - "https://packaging.python.org/en/latest/guides/writing-pyproject-toml/"
+  - "https://pip.pypa.io/en/stable/cli/pip_install/"
+  - "https://build.pypa.io/en/stable/"
+  - "https://github.com/railwayapp/railpack/blob/dbe1ebea9bf3af6626bf9a9df88990fba4e0b4c2/core/providers/python/python.go"
+  - "https://github.com/railwayapp/nixpacks/blob/144b4f9ab1c3943af4dfe76d3c79d91263f5b465/src/providers/python.rs"
+  - "https://github.com/superplanehq/suss/blob/c706a485b31e8fc59925cdab60101645d3f35d9a/provider/python/python.go"
+  - "https://github.com/tensilestream/buildanchor/blob/bf2fe35cd4b621e77280ac7aad9e0d046593971a/src/buildanchor/build_truth/adapters/python.py"
+  - "https://github.com/richardwooding/projectdetect/blob/55cccc8f31614e69afa4a3272c7592846bb01a45/builtins.go"
+  - "https://github.com/vercel/vercel/blob/155eacfa16840e68ae54bc50ee72fc8e16733857/packages/frameworks/src/frameworks.ts#L4352"
+  variants:
+  - id: requirements
+    match:
+      file: requirements.txt
+    commands:
+      install:
+        argv: [python, -m, pip, install, -r, requirements.txt]
+  commands:
+    install:
+      argv: [python, -m, pip, install, .]
+      when: &python_packaging
+        some:
+        - file: pyproject.toml
+          field: [build-system]
+        - file: setup.py
+    build:
+      argv: [python, -m, build]
+      when: *python_packaging
+    test:
+      when:
+        every:
+        - not: *pytest_config
+        - some:
+          - &python_test_has_pytest_evidence
+            some:
+            - file: requirements.txt
+              matches: '(?mi)^pytest(?:[<=>!~;\s]|$)'
+            - file: tests
+              directory: true
+          - not: *python_test_has_pytest_evidence
+      argv: [python, -m]
+      append:
+      - when: *python_test_has_pytest_evidence
+        argv: [pytest]
+      - when:
+          not: *python_test_has_pytest_evidence
+        argv: [unittest, discover]
+    fast_test:
+      argv: [python, -m, pytest, "-x"]
+      when: *python_test_has_pytest_evidence
+
+- id: poetry
+  ecosystem: python
+  match:
+    some:
+    - file: poetry.lock
+    - file: pyproject.toml
+      field: [tool, poetry]
+  sources:
+  - "https://python-poetry.org/docs/cli/"
+  - "https://python-poetry.org/docs/cli/#run"
+  - "https://python-poetry.org/docs/pyproject/"
+  - "https://github.com/superplanehq/suss/blob/c706a485b31e8fc59925cdab60101645d3f35d9a/provider/python/manager.go"
+  - "https://github.com/tensilestream/buildanchor/blob/bf2fe35cd4b621e77280ac7aad9e0d046593971a/src/buildanchor/build_truth/adapters/python.py"
+  - "https://github.com/railwayapp/railpack/blob/dbe1ebea9bf3af6626bf9a9df88990fba4e0b4c2/core/providers/python/dependencies.go"
+  - "https://github.com/railwayapp/nixpacks/blob/144b4f9ab1c3943af4dfe76d3c79d91263f5b465/src/providers/python.rs"
+  when:
+    file: pyproject.toml
+  exclusive: python-manager
+  supersedes: [python, pytest]
+  commands:
+    install:
+      argv: [poetry, install]
+    build:
+      argv: [poetry, build]
+      when:
+        file: pyproject.toml
+        field: [build-system]
+    test:
+      argv: [poetry, run, pytest]
+      when: *pytest_config
+    fast_test:
+      argv: ["poetry", "run", "pytest", "-x"]
+      when: *pytest_config
+
+- id: uv
+  ecosystem: python
+  match:
+    some:
+    - &uv_lock
+      file: uv.lock
+    - file: pyproject.toml
+      field: [tool, uv, workspace]
+  sources:
+  - "https://docs.astral.sh/uv/guides/projects/"
+  - "https://docs.astral.sh/uv/guides/projects/"
+  - "https://docs.astral.sh/uv/concepts/projects/sync/"
+  - "https://docs.astral.sh/uv/concepts/projects/workspaces/"
+  - "https://github.com/superplanehq/suss/blob/c706a485b31e8fc59925cdab60101645d3f35d9a/provider/python/manager.go"
+  - "https://github.com/tensilestream/buildanchor/blob/bf2fe35cd4b621e77280ac7aad9e0d046593971a/src/buildanchor/build_truth/adapters/python.py"
+  - "https://github.com/railwayapp/railpack/blob/dbe1ebea9bf3af6626bf9a9df88990fba4e0b4c2/core/providers/python/dependencies.go"
+  - "https://github.com/railwayapp/nixpacks/blob/144b4f9ab1c3943af4dfe76d3c79d91263f5b465/src/providers/python.rs"
+  when:
+    file: pyproject.toml
+  exclusive: python-manager
+  supersedes: [python, pytest]
+  workspaces:
+  - members:
+      file: pyproject.toml
+      field: [tool, uv, workspace, members]
+    manifest: pyproject.toml
+    exclude:
+      file: pyproject.toml
+      field: [tool, uv, workspace, exclude]
+  commands:
+    install:
+      argv: [uv, sync]
+      append:
+      - when: *uv_lock
+        argv: ["--locked"]
+    build:
+      argv: [uv, build]
+      append:
+      - when:
+          file: pyproject.toml
+          field: [tool, uv, workspace, members]
+        argv: ["--all-packages"]
+      when:
+        file: pyproject.toml
+        field: [build-system]
+    test:
+      argv: [uv, run, pytest]
+      when: *pytest_config
+    fast_test:
+      argv: ["uv", "run", "pytest", "-x"]
+      when: *pytest_config
+
+- id: pipenv
+  ecosystem: python
+  match:
+    file: Pipfile
+  sources:
+  - "https://pipenv.pypa.io/en/latest/commands.html"
+  - "https://pipenv.pypa.io/en/latest/commands.html"
+  - "https://github.com/superplanehq/suss/blob/c706a485b31e8fc59925cdab60101645d3f35d9a/provider/python/manager.go"
+  - "https://github.com/tensilestream/buildanchor/blob/bf2fe35cd4b621e77280ac7aad9e0d046593971a/src/buildanchor/build_truth/adapters/python.py"
+  - "https://github.com/railwayapp/railpack/blob/dbe1ebea9bf3af6626bf9a9df88990fba4e0b4c2/core/providers/python/dependencies.go"
+  - "https://github.com/railwayapp/nixpacks/blob/144b4f9ab1c3943af4dfe76d3c79d91263f5b465/src/providers/python.rs"
+  exclusive: python-manager
+  supersedes: [python, pytest]
+  variants:
+  - id: locked
+    match:
+      file: Pipfile.lock
+    commands:
+      install:
+        argv: [pipenv, sync]
+  commands:
+    install:
+      argv: [pipenv, install]
+    test:
+      argv: [pipenv, run, pytest]
+      when: *pytest_config
+    fast_test:
+      argv: ["pipenv", "run", "pytest", "-x"]
+      when: *pytest_config
+
+- id: pdm
+  ecosystem: python
+  match:
+    some:
+    - file: pdm.lock
+    - file: pyproject.toml
+      field: [tool, pdm]
+  sources:
+  - "https://pdm-project.org/en/latest/reference/cli/"
+  - "https://pdm-project.org/en/latest/usage/scripts/"
+  - "https://github.com/superplanehq/suss/blob/c706a485b31e8fc59925cdab60101645d3f35d9a/provider/python/manager.go"
+  when:
+    file: pyproject.toml
+  exclusive: python-manager
+  supersedes: [python, pytest]
+  variants:
+  - id: locked
+    match:
+      file: pdm.lock
+    commands:
+      install:
+        argv: [pdm, sync]
+  commands:
+    install:
+      argv: [pdm, install]
+    build:
+      argv: [pdm, build]
+      when:
+        file: pyproject.toml
+        field: [build-system]
+    test:
+      argv: [pdm, run, pytest]
+      when: *pytest_config
+    fast_test:
+      argv: ["pdm", "run", "pytest", "-x"]
+      when: *pytest_config
+
+- id: hatch
+  ecosystem: python
+  match:
+    some:
+    - file: hatch.toml
+    - file: pyproject.toml
+      field: [tool, hatch, envs]
+  sources:
+  - "https://hatch.pypa.io/latest/config/environment/overview/"
+  - "https://hatch.pypa.io/latest/tutorials/testing/overview/"
+  - "https://hatch.pypa.io/latest/cli/reference/"
+  exclusive: python-manager
+  supersedes: [python]
+  commands:
+    install:
+      argv: [hatch, env, create, default]
+      when:
+        some:
+        - file: hatch.toml
+          field: [envs, default]
+        - file: pyproject.toml
+          field: [tool, hatch, envs, default]
+    build:
+      argv: [hatch, build]
+      when: *python_packaging
+    test:
+      argv: [hatch, test]
+    lint:
+      origin: declared
+      argv: ["hatch", "run", "lint"]
+      when:
+        some:
+        - file: hatch.toml
+          field: [envs, default, scripts, lint]
+        - file: pyproject.toml
+          field: [tool, hatch, envs, default, scripts, lint]
+    fast_test:
+      origin: declared
+      argv: [hatch, run, "test:unit"]
+      when:
+        some:
+        - file: hatch.toml
+          field: [envs, test, scripts, unit]
+        - file: pyproject.toml
+          field: [tool, hatch, envs, test, scripts, unit]
+
+- id: nox
+  ecosystem: python
+  match:
+    file: noxfile.py
+  sources:
+  - "https://nox.thea.codes/en/stable/config.html"
+  - "https://nox.thea.codes/en/stable/usage.html"
+  - "https://github.com/superplanehq/suss/blob/c706a485b31e8fc59925cdab60101645d3f35d9a/provider/python/tools.go"
+  commands:
+    test:
+      origin: declared
+      argv: [python, -m, nox, -s, tests]
+      when:
+        file: noxfile.py
+        matches: '(?m)^@nox[.]session(?:[(](?:python=[^,\r\n)]*|python=\[[^\r\n\]]*\])?[)])?[ \t]*\r?\ndef[ \t]+(tests)[(]'
+    lint:
+      origin: declared
+      argv: ["python", "-m", "nox", "-s", "lint"]
+      when:
+        file: noxfile.py
+        matches: '(?m)^@nox[.]session(?:[(][^\r\n]*[)])?[ \t]*\r?\ndef[ \t]+lint[(]'
+    fast_test:
+      origin: declared
+      argv: [python, -m, nox, -s, "${session}"]
+      capture:
+        session:
+          file: noxfile.py
+          matches: '(?m)^@nox[.]session(?:[(][^\r\n]*[)])?[ \t]*\r?\ndef[ \t]+(fast_tests|quick_tests|unit_tests|tests_fast|tests_unit)[(]'
+
+- id: rye
+  ecosystem: python
+  match:
+    every:
+    - file: pyproject.toml
+      field: [tool, rye]
+    - file: requirements.lock
+    - file: requirements-dev.lock
+  sources:
+  - "https://rye.astral.sh/guide/commands/sync/"
+  - "https://rye.astral.sh/guide/commands/test/"
+  - "https://rye.astral.sh/guide/pyproject/"
+  exclusive: python-manager
+  supersedes: [python, pytest]
+  commands:
+    install:
+      argv: [rye, sync, "--no-lock"]
+    test:
+      argv: [rye, test]
+      when: *pytest_config
+
+- id: tox
+  ecosystem: python
+  match:
+    some:
+    - &tox_test
+      some:
+      - file: tox.ini
+        matches: '(?m)^\[testenv:(test)\][ \t]*\r?$'
+      - file: tox.toml
+        field: [env, test]
+      - file: pyproject.toml
+        field: [tool, tox, env, test]
+    - &tox_lint
+      some:
+      - file: tox.ini
+        matches: '(?m)^\[testenv:lint\][ \t]*\r?$'
+      - file: tox.toml
+        field: [env, lint]
+      - file: pyproject.toml
+        field: [tool, tox, env, lint]
+    - &tox_fast
+      some:
+      - file: tox.ini
+        matches: '(?m)^\[testenv:unit\][ \t]*\r?$'
+      - file: tox.toml
+        field: [env, unit]
+      - file: pyproject.toml
+        field: [tool, tox, env, unit]
+  sources:
+  - "https://tox.wiki/en/latest/config.html"
+  - "https://tox.wiki/en/latest/cli_interface.html"
+  - "https://github.com/superplanehq/suss/blob/c706a485b31e8fc59925cdab60101645d3f35d9a/provider/python/tools.go"
+  supersedes: [pytest]
+  variants:
+  - id: pytest-without-test-environment
+    match:
+      every:
+      - *pytest_config
+      - not: *tox_test
+    commands:
+      test:
+        argv: [python, -m, pytest]
+  commands:
+    test:
+      origin: declared
+      argv: [tox, -e, test]
+      when: *tox_test
+    lint:
+      origin: declared
+      argv: ["tox", "-e", "lint"]
+      when: *tox_lint
+    fast_test:
+      origin: declared
+      argv: [tox, -e, unit]
+      when: *tox_fast
+
+- id: unittest
+  ecosystem: python
+  match:
+    some:
+    - &unittest_at_root
+      file: "test*.py"
+      matches: &unittest_class '(?m)^class[ \t]+[A-Za-z_][A-Za-z0-9_]*[ \t]*\([ \t]*(unittest\.TestCase)[ \t]*[),]'
+    - &unittest_under_tests
+      file: "tests/test*.py"
+      matches: *unittest_class
+  sources:
+  - "https://docs.python.org/3/library/unittest.html#test-discovery"
+  - "https://github.com/superplanehq/suss/blob/c706a485b31e8fc59925cdab60101645d3f35d9a/provider/python/commands.go"
+  variants:
+  - id: root
+    match:
+      every:
+      - *unittest_at_root
+      - not: *unittest_under_tests
+    commands:
+      test:
+        argv: [python, -m, unittest, discover]
+  - id: tests-directory
+    match: *unittest_under_tests
+    commands:
+      test:
+        argv: [python, -m, unittest, discover, -s, tests]
+  commands:
+    test:
+      argv: [python, -m, unittest, discover]
+
+- id: go
+  ecosystem: go
+  match:
+    file: go.mod
+  sources:
+  - "https://go.dev/ref/mod"
+  - "https://pkg.go.dev/cmd/go#hdr-Testing_flags"
+  - "https://gitlab.com/gitlab-org/gitlab/-/blob/ee99128441051fb9c8929f99cfe675cb3d0e1c86/lib/gitlab/ci/templates/Go.gitlab-ci.yml#L19-L21"
+  - "https://pkg.go.dev/cmd/go"
+  - "https://go.dev/doc/tutorial/workspaces"
+  - "https://github.com/superplanehq/suss/blob/c706a485b31e8fc59925cdab60101645d3f35d9a/provider/golang/golang.go"
+  - "https://github.com/tensilestream/buildanchor/blob/bf2fe35cd4b621e77280ac7aad9e0d046593971a/src/buildanchor/build_truth/adapters/go.py"
+  - "https://github.com/richardwooding/projectdetect/blob/55cccc8f31614e69afa4a3272c7592846bb01a45/builtins.go"
+  - "https://github.com/railwayapp/railpack/blob/dbe1ebea9bf3af6626bf9a9df88990fba4e0b4c2/core/providers/golang/golang.go"
+  - "https://github.com/railwayapp/nixpacks/blob/144b4f9ab1c3943af4dfe76d3c79d91263f5b465/src/providers/go.rs"
+  - "https://github.com/vercel/vercel/blob/155eacfa16840e68ae54bc50ee72fc8e16733857/packages/frameworks/src/frameworks.ts#L4751"
+  version:
+  - file: go.mod
+    matches: "(?m)^go[ \\t]+([^\\s]+)"
+  commands:
+    install:
+      argv: [go, mod, download]
+    build:
+      argv: [go, build, ./...]
+    test:
+      argv: [go, test, ./...]
+    lint:
+      argv: [go, vet, ./...]
+    fast_test:
+      argv: ["go", "test", "-short", "./..."]
+
+- id: go-workspace
+  ecosystem: go
+  match:
+    file: go.work
+  sources:
+  - "https://go.dev/doc/tutorial/workspaces"
+  - "https://go.dev/ref/mod"
+  - "https://github.com/superplanehq/suss/blob/c706a485b31e8fc59925cdab60101645d3f35d9a/provider/golang/golang.go"
+  - "https://github.com/tensilestream/buildanchor/blob/bf2fe35cd4b621e77280ac7aad9e0d046593971a/src/buildanchor/build_truth/adapters/go.py"
+  - "https://github.com/railwayapp/railpack/blob/dbe1ebea9bf3af6626bf9a9df88990fba4e0b4c2/core/providers/golang/golang.go"
+  - "https://github.com/railwayapp/nixpacks/blob/144b4f9ab1c3943af4dfe76d3c79d91263f5b465/src/providers/go.rs"
+
+- id: cargo
+  ecosystem: rust
+  match:
+    file: Cargo.toml
+  sources:
+  - "https://doc.rust-lang.org/cargo/reference/workspaces.html"
+  - "https://doc.rust-lang.org/cargo/commands/cargo-test.html"
+  - "https://doc.rust-lang.org/clippy/usage.html"
+  - "https://github.com/trunk-io/plugins/blob/98f3a4ee57b84aadd0d1878f5cb47e37a082069b/linters/clippy/plugin.yaml#L25"
+  - "https://doc.rust-lang.org/cargo/commands/cargo-fetch.html"
+  - "https://doc.rust-lang.org/cargo/commands/cargo-build.html"
+  - "https://doc.rust-lang.org/cargo/commands/cargo-test.html"
+  - "https://github.com/superplanehq/suss/blob/c706a485b31e8fc59925cdab60101645d3f35d9a/provider/rust/rust.go"
+  - "https://github.com/tensilestream/buildanchor/blob/bf2fe35cd4b621e77280ac7aad9e0d046593971a/src/buildanchor/build_truth/adapters/rust.py"
+  - "https://github.com/richardwooding/projectdetect/blob/55cccc8f31614e69afa4a3272c7592846bb01a45/builtins.go"
+  - "https://github.com/railwayapp/railpack/blob/dbe1ebea9bf3af6626bf9a9df88990fba4e0b4c2/core/providers/rust/rust.go"
+  - "https://github.com/railwayapp/nixpacks/blob/144b4f9ab1c3943af4dfe76d3c79d91263f5b465/src/providers/rust.rs"
+  - "https://github.com/vercel/vercel/blob/155eacfa16840e68ae54bc50ee72fc8e16733857/packages/frameworks/src/frameworks.ts#L4454"
+  workspaces:
+  - members: &cargo_workspace_members
+      file: Cargo.toml
+      field: [workspace, members]
+    manifest: Cargo.toml
+    exclude:
+      file: Cargo.toml
+      field: [workspace, exclude]
+  commands:
+    install:
+      argv: [cargo, fetch]
+      when:
+        some:
+        - file: Cargo.toml
+          field: [workspace]
+        - file: Cargo.toml
+          field: [package, workspace]
+        - file: Cargo.toml
+          field: [dependencies, "*"]
+        - file: Cargo.toml
+          field: [dev-dependencies, "*"]
+        - file: Cargo.toml
+          field: [build-dependencies, "*"]
+        - file: Cargo.toml
+          field: [dev_dependencies, "*"]
+        - file: Cargo.toml
+          field: [build_dependencies, "*"]
+        - file: Cargo.toml
+          field: [target, "*", dependencies, "*"]
+        - file: Cargo.toml
+          field: [target, "*", dev-dependencies, "*"]
+        - file: Cargo.toml
+          field: [target, "*", build-dependencies, "*"]
+        - file: Cargo.toml
+          field: [target, "*", dev_dependencies, "*"]
+        - file: Cargo.toml
+          field: [target, "*", build_dependencies, "*"]
+    build:
+      argv: [cargo, build]
+      append: &cargo_workspace_flag
+      - when:
+          every:
+          - *cargo_workspace_members
+          - not:
+              file: Cargo.toml
+              field: [workspace, default-members]
+        argv: ["--workspace"]
+    test:
+      argv: [cargo, test]
+      append: *cargo_workspace_flag
+    lint:
+      argv: [cargo, clippy]
+      append: *cargo_workspace_flag
+    fast_test:
+      argv: ["cargo", "test", "--lib"]
+      when:
+        some:
+        - file: src/lib.rs
+        - file: Cargo.toml
+          field: [lib]
+
+- id: dotnet
+  ecosystem: dotnet
+  match:
+    some:
+    - &dotnet_solution
+      file: "*.{sln,slnx}"
+    - &dotnet_project
+      file: "*.{csproj,fsproj,vbproj}"
+    - file: global.json
+      field: [sdk]
+    - file: "*.slnf"
+    - file: "{Directory.Build.props,Directory.Packages.props}"
+  sources:
+  - "https://learn.microsoft.com/en-us/dotnet/core/tools/dotnet-sln"
+  - "https://learn.microsoft.com/en-us/dotnet/core/tools/dotnet-build"
+  - "https://learn.microsoft.com/en-us/dotnet/core/tools/dotnet-restore"
+  - "https://learn.microsoft.com/en-us/dotnet/core/tools/dotnet-test"
+  - "https://learn.microsoft.com/en-us/dotnet/core/tools/global-json"
+  - "https://learn.microsoft.com/en-us/visualstudio/msbuild/customize-by-directory"
+  - "https://learn.microsoft.com/en-us/visualstudio/msbuild/solution-filters"
+  - "https://github.com/tensilestream/buildanchor/blob/bf2fe35cd4b621e77280ac7aad9e0d046593971a/src/buildanchor/build_truth/adapters/dotnet.py"
+  - "https://github.com/richardwooding/projectdetect/blob/55cccc8f31614e69afa4a3272c7592846bb01a45/builtins.go"
+  - "https://github.com/railwayapp/railpack/blob/dbe1ebea9bf3af6626bf9a9df88990fba4e0b4c2/core/providers/dotnet/dotnet.go"
+  - "https://github.com/railwayapp/nixpacks/blob/144b4f9ab1c3943af4dfe76d3c79d91263f5b465/src/providers/csharp.rs"
+  - "https://github.com/railwayapp/nixpacks/blob/144b4f9ab1c3943af4dfe76d3c79d91263f5b465/src/providers/fsharp.rs#L22"
+  variants:
+  - id: solution
+    match: *dotnet_solution
+    commands:
+      install:
+        argv: [dotnet, restore, "${target}"]
+        capture:
+          target: *dotnet_solution
+      build:
+        argv: [dotnet, build, "${target}"]
+        capture:
+          target: *dotnet_solution
+      test:
+        argv: [dotnet, test, "${target}"]
+        capture:
+          target: *dotnet_solution
+  - id: project
+    match:
+      every:
+      - *dotnet_project
+      - not: *dotnet_solution
+    commands:
+      install:
+        argv: [dotnet, restore, "${target}"]
+        capture:
+          target: *dotnet_project
+      build:
+        argv: [dotnet, build, "${target}"]
+        capture:
+          target: *dotnet_project
+      test:
+        argv: [dotnet, test, "${target}"]
+        capture:
+          target: *dotnet_project
+
+- id: maven
+  ecosystem: jvm
+  match:
+    file: pom.xml
+  sources:
+  - "https://maven.apache.org/plugins/maven-dependency-plugin/go-offline-mojo.html"
+  - "https://github.com/travis-ci/travis-build/blob/370b4fee92354aeec39c083d74d33f257d61be43/lib/travis/build/script/shared/jvm.rb#L23-L50"
+  - "https://gitlab.com/gitlab-org/gitlab/-/blob/ee99128441051fb9c8929f99cfe675cb3d0e1c86/lib/gitlab/ci/templates/Maven.gitlab-ci.yml#L57"
+  - "https://maven.apache.org/guides/introduction/introduction-to-the-lifecycle.html"
+  - "https://maven.apache.org/guides/getting-started/"
+  - "https://maven.apache.org/guides/mini/guide-multiple-modules.html"
+  - "https://maven.apache.org/wrapper/"
+  - "https://github.com/tensilestream/buildanchor/blob/bf2fe35cd4b621e77280ac7aad9e0d046593971a/src/buildanchor/build_truth/adapters/jvm.py"
+  - "https://github.com/richardwooding/projectdetect/blob/55cccc8f31614e69afa4a3272c7592846bb01a45/builtins.go"
+  - "https://github.com/railwayapp/railpack/blob/dbe1ebea9bf3af6626bf9a9df88990fba4e0b4c2/core/providers/java/java.go"
+  - "https://github.com/railwayapp/nixpacks/blob/144b4f9ab1c3943af4dfe76d3c79d91263f5b465/src/providers/java.rs"
+  variants:
+  - id: wrapper
+    match:
+      file: mvnw
+    commands:
+      fast_test:
+        argv: [./mvnw, "-B", test]
+      install:
+        argv: [./mvnw, "-B", "dependency:go-offline"]
+      build:
+        argv: [./mvnw, "-B", package, "-DskipTests"]
+      test:
+        argv: [./mvnw, "-B", verify]
+  commands:
+    build:
+      argv: [mvn, "-B", package, "-DskipTests"]
+    test:
+      argv: [mvn, "-B", verify]
+    install:
+      argv: [mvn, "-B", "dependency:go-offline"]
+    fast_test:
+      argv: ["mvn", "-B", "test"]
+
+- id: gradle
+  ecosystem: jvm
+  match:
+    file: "{settings.gradle,settings.gradle.kts,build.gradle,build.gradle.kts,gradlew}"
+  sources:
+  - "https://docs.gradle.org/current/userguide/base_plugin.html"
+  - "https://github.com/travis-ci/travis-build/blob/370b4fee92354aeec39c083d74d33f257d61be43/lib/travis/build/script/shared/jvm.rb#L38-L40"
+  - "https://gitlab.com/gitlab-org/gitlab/-/blob/ee99128441051fb9c8929f99cfe675cb3d0e1c86/lib/gitlab/ci/templates/Gradle.gitlab-ci.yml#L20-L30"
+  - "https://github.com/heroku/heroku-buildpack-gradle/blob/c5b7a87b889be7a8f3757a44c5eb822bed1bcd52/bin/test"
+  - "https://docs.gradle.org/current/userguide/command_line_interface.html"
+  - "https://docs.gradle.org/current/userguide/java_plugin.html"
+  - "https://docs.gradle.org/current/userguide/multi_project_builds.html"
+  - "https://docs.gradle.org/current/userguide/gradle_wrapper.html"
+  - "https://github.com/tensilestream/buildanchor/blob/bf2fe35cd4b621e77280ac7aad9e0d046593971a/src/buildanchor/build_truth/adapters/jvm.py"
+  - "https://github.com/richardwooding/projectdetect/blob/55cccc8f31614e69afa4a3272c7592846bb01a45/builtins.go"
+  - "https://github.com/railwayapp/railpack/blob/dbe1ebea9bf3af6626bf9a9df88990fba4e0b4c2/core/providers/java/java.go"
+  - "https://github.com/railwayapp/nixpacks/blob/144b4f9ab1c3943af4dfe76d3c79d91263f5b465/src/providers/java.rs"
+  variants:
+  - id: wrapper
+    match:
+      file: gradlew
+    commands:
+      fast_test:
+        argv: [./gradlew, test]
+      build:
+        argv: [./gradlew, assemble]
+      test:
+        argv: [./gradlew, check]
+  commands:
+    build:
+      argv: [gradle, assemble]
+    test:
+      argv: [gradle, check]
+    fast_test:
+      argv: ["gradle", "test"]
+
+- id: make
+  ecosystem: orchestration
+  match: &make_file
+    file: "{GNUmakefile,makefile,Makefile}"
+  sources:
+  - "https://raw.githubusercontent.com/mirror/make/master/doc/make.texi"
+  - "https://github.com/superplanehq/suss/blob/c706a485b31e8fc59925cdab60101645d3f35d9a/provider/makefile/makefile.go"
+  - "https://github.com/tensilestream/buildanchor/blob/bf2fe35cd4b621e77280ac7aad9e0d046593971a/src/buildanchor/build_truth/core/build_systems.py"
+  - "https://github.com/richardwooding/projectdetect/blob/55cccc8f31614e69afa4a3272c7592846bb01a45/builtins.go"
+  variants:
+  - id: all-target
+    match:
+      every:
+      - &make_all_target
+        file: "{GNUmakefile,makefile,Makefile}"
+        matches: "(?m)^(?:[A-Za-z0-9_.-]+[ \\t]+)*(all)(?:[ \\t]+[A-Za-z0-9_.-]+)*[ \\t]*:(?:[^=]|$)"
+      - not: &make_build_target
+          file: "{GNUmakefile,makefile,Makefile}"
+          matches: "(?m)^(?:[A-Za-z0-9_.-]+[ \\t]+)*(build)(?:[ \\t]+[A-Za-z0-9_.-]+)*[ \\t]*:(?:[^=]|$)"
+    commands:
+      build:
+        origin: declared
+        argv: [make, "-f", "${manifest}", all]
+        capture:
+          manifest: *make_file
+  - id: build-target
+    match: *make_build_target
+    commands:
+      build:
+        origin: declared
+        argv: [make, "-f", "${manifest}", build]
+        capture:
+          manifest: *make_file
+  commands:
+    build:
+      argv: [make, "-f", "${manifest}"]
+      capture:
+        manifest: *make_file
+    test:
+      origin: declared
+      argv: [make, "-f", "${manifest}", test]
+      when:
+        file: "{GNUmakefile,makefile,Makefile}"
+        matches: "(?m)^(?:[A-Za-z0-9_.-]+[ \\t]+)*(test)(?:[ \\t]+[A-Za-z0-9_.-]+)*[ \\t]*:(?:[^=]|$)"
+      capture:
+        manifest: *make_file
+
+    lint:
+      origin: declared
+      argv: [make, "-f", "${manifest}", "${target}"]
+      capture:
+        manifest: *make_file
+        target:
+          file: "{GNUmakefile,makefile,Makefile}"
+          matches: '(?m)^(?:[A-Za-z0-9_.-]+[ 	]+)*(lint|sparse)(?:[ 	]+[A-Za-z0-9_.-]+)*[ 	]*:(?:[^=]|$)'
+    fast_test:
+      origin: declared
+      argv: [make, "-f", "${manifest}", "${target}"]
+      capture:
+        manifest: *make_file
+        target:
+          file: "{GNUmakefile,makefile,Makefile}"
+          matches: '(?m)^(?:[A-Za-z0-9_.-]+[ 	]+)*(test-fast|fast-test|quick-test|test-quick|test-unit|unit-test|test-short)(?:[ 	]+[A-Za-z0-9_.-]+)*[ 	]*:(?:[^=]|$)'
+
+- id: cmake
+  ecosystem: native
+  match:
+    file: CMakeLists.txt
+  sources:
+  - "https://cmake.org/cmake/help/latest/manual/cmake.1.html"
+  - "https://cmake.org/cmake/help/latest/manual/cmake-presets.7.html"
+  - "https://cmake.org/cmake/help/latest/manual/ctest.1.html"
+  - "https://github.com/tensilestream/buildanchor/blob/bf2fe35cd4b621e77280ac7aad9e0d046593971a/src/buildanchor/build_truth/core/build_systems.py"
+  - "https://github.com/richardwooding/projectdetect/blob/55cccc8f31614e69afa4a3272c7592846bb01a45/builtins.go"
+  - "https://github.com/railwayapp/railpack/blob/dbe1ebea9bf3af6626bf9a9df88990fba4e0b4c2/core/providers/cpp/cmake.go"
+  commands:
+    build:
+      argv: [sh, "-c", "cmake -S . -B build && cmake --build build"]
+    test:
+      argv: ["ctest", "--test-dir", "build"]
+
+- id: ninja
+  ecosystem: native
+  match:
+    file: build.ninja
+  sources:
+  - "https://ninja-build.org/manual.html"
+  - "https://github.com/ninja-build/ninja"
+  commands:
+    build:
+      argv: [ninja]
+    test:
+      origin: declared
+      argv: [ninja, test]
+      when:
+        file: build.ninja
+        matches: "(?m)^build[ \\t]+test[ \\t]*:"
+
+- id: bazel
+  ecosystem: orchestration
+  match:
+    file: "{MODULE.bazel,WORKSPACE,WORKSPACE.bazel,WORKSPACE.bzlmod}"
+  sources:
+  - "https://github.com/bazelbuild/bazelisk#how-does-bazelisk-know-which-bazel-version-to-run"
+  - "https://github.com/renovatebot/renovate/blob/ae534ed7941fe42efedd11f3a8d8416734e5431b/lib/modules/manager/bazelisk/index.ts"
+  - "https://bazel.build/concepts/build-ref"
+  - "https://bazel.build/external/overview"
+  - "https://bazel.build/run/build"
+  - "https://bazel.build/reference/command-line-reference"
+  - "https://github.com/tensilestream/buildanchor/blob/bf2fe35cd4b621e77280ac7aad9e0d046593971a/src/buildanchor/build_truth/core/build_systems.py"
+  variants:
+  - id: bazelisk
+    match:
+      file: .bazelversion
+    commands:
+      build:
+        argv: [bazelisk, build, "//..."]
+      test:
+        argv: [bazelisk, test, "//..."]
+  commands:
+    build:
+      argv: ["bazel", "build", "//..."]
+    test:
+      argv: ["bazel", "test", "//..."]
+
+- id: taskfile
+  ecosystem: orchestration
+  match:
+    file: "{Taskfile.yml,Taskfile.yaml,taskfile.yml,taskfile.yaml,Taskfile.dist.yml,Taskfile.dist.yaml,taskfile.dist.yml,taskfile.dist.yaml}"
+  sources:
+  - "https://taskfile.dev/docs/guide"
+  - "https://taskfile.dev/schema.json"
+  commands:
+    build:
+      origin: declared
+      argv: [task, "--taskfile", "${manifest}", build]
+      when:
+        file: "{Taskfile.yml,Taskfile.yaml,taskfile.yml,taskfile.yaml,Taskfile.dist.yml,Taskfile.dist.yaml,taskfile.dist.yml,taskfile.dist.yaml}"
+        field: [tasks, build]
+      capture:
+        manifest:
+          file: "{Taskfile.yml,Taskfile.yaml,taskfile.yml,taskfile.yaml,Taskfile.dist.yml,Taskfile.dist.yaml,taskfile.dist.yml,taskfile.dist.yaml}"
+    test:
+      origin: declared
+      argv: [task, "--taskfile", "${manifest}", test]
+      when:
+        file: "{Taskfile.yml,Taskfile.yaml,taskfile.yml,taskfile.yaml,Taskfile.dist.yml,Taskfile.dist.yaml,taskfile.dist.yml,taskfile.dist.yaml}"
+        field: [tasks, test]
+      capture:
+        manifest:
+          file: "{Taskfile.yml,Taskfile.yaml,taskfile.yml,taskfile.yaml,Taskfile.dist.yml,Taskfile.dist.yaml,taskfile.dist.yml,taskfile.dist.yaml}"
+    lint:
+      origin: declared
+      argv: [task, "--taskfile", "${manifest}", lint]
+      when:
+        file: "{Taskfile.yml,Taskfile.yaml,taskfile.yml,taskfile.yaml,Taskfile.dist.yml,Taskfile.dist.yaml,taskfile.dist.yml,taskfile.dist.yaml}"
+        field: [tasks, lint]
+      capture:
+        manifest:
+          file: "{Taskfile.yml,Taskfile.yaml,taskfile.yml,taskfile.yaml,Taskfile.dist.yml,Taskfile.dist.yaml,taskfile.dist.yml,taskfile.dist.yaml}"
+    fast_test:
+      origin: declared
+      argv: [task]
+      when:
+        some:
+        - &task_fast_test
+          file: "{Taskfile.yml,Taskfile.yaml,taskfile.yml,taskfile.yaml,Taskfile.dist.yml,Taskfile.dist.yaml,taskfile.dist.yml,taskfile.dist.yaml}"
+          field: [tasks, "test:fast"]
+        - &task_unit_test
+          file: "{Taskfile.yml,Taskfile.yaml,taskfile.yml,taskfile.yaml,Taskfile.dist.yml,Taskfile.dist.yaml,taskfile.dist.yml,taskfile.dist.yaml}"
+          field: [tasks, "test:unit"]
+      append:
+      - when: *task_fast_test
+        argv: ["test:fast"]
+      - when:
+          every:
+          - *task_unit_test
+          - not: *task_fast_test
+        argv: ["test:unit"]
+
+- id: scala-sbt
+  ecosystem: jvm
+  match:
+    file: build.sbt
+  sources:
+  - "https://www.scala-sbt.org/1.x/docs/Running.html"
+  - "https://github.com/railwayapp/nixpacks/blob/144b4f9ab1c3943af4dfe76d3c79d91263f5b465/src/providers/scala.rs"
+  commands:
+    build:
+      argv: [sbt, compile]
+    test:
+      argv: [sbt, test]
+    install:
+      argv: ["sbt", "update"]
+
+- id: elixir-mix
+  ecosystem: elixir
+  match:
+    file: mix.exs
+  sources:
+  - "https://hexdocs.pm/mix/Mix.html"
+  - "https://github.com/railwayapp/railpack/blob/dbe1ebea9bf3af6626bf9a9df88990fba4e0b4c2/core/providers/elixir/elixir.go"
+  - "https://github.com/railwayapp/nixpacks/blob/144b4f9ab1c3943af4dfe76d3c79d91263f5b465/src/providers/elixir.rs"
+  commands:
+    install:
+      argv: [mix, deps.get]
+    build:
+      argv: [mix, compile]
+    test:
+      argv: [mix, test]
+
+- id: swiftpm
+  ecosystem: swift
+  match:
+    file: Package.swift
+  sources:
+  - "https://docs.swift.org/swiftpm/documentation/packagemanagerdocs/usingdevelop/"
+  - "https://github.com/railwayapp/nixpacks/blob/144b4f9ab1c3943af4dfe76d3c79d91263f5b465/src/providers/swift.rs"
+  - "https://github.com/richardwooding/projectdetect/blob/55cccc8f31614e69afa4a3272c7592846bb01a45/builtins.go"
+  commands:
+    install:
+      argv: [swift, package, resolve]
+    build:
+      argv: [swift, build]
+    test:
+      argv: [swift, test]
+
+- id: composer
+  ecosystem: php
+  match:
+    file: composer.json
+  sources:
+  - "https://getcomposer.org/doc/articles/scripts.md"
+  - "https://getcomposer.org/doc/06-config.md#bin-dir"
+  - "https://docs.phpunit.de/en/12.5/textui.html"
+  - "https://github.com/railwayapp/railpack/blob/dbe1ebea9bf3af6626bf9a9df88990fba4e0b4c2/core/providers/php/php.go"
+  - "https://github.com/railwayapp/nixpacks/blob/144b4f9ab1c3943af4dfe76d3c79d91263f5b465/src/providers/php/mod.rs"
+  - "https://github.com/richardwooding/projectdetect/blob/55cccc8f31614e69afa4a3272c7592846bb01a45/builtins.go"
+  - "https://github.com/superplanehq/suss/blob/c706a485b31e8fc59925cdab60101645d3f35d9a/provider/php/parse.go#L47"
+  variants:
+  - id: test-script
+    match:
+      file: composer.json
+      field: [scripts, test]
+    commands:
+      test:
+        origin: declared
+        argv: [composer, run-script, test]
+  commands:
+    install:
+      argv: [composer, install]
+    lint:
+      origin: declared
+      argv: ["composer", "run-script", "lint"]
+      when:
+        file: composer.json
+        field: [scripts, lint]
+
+- id: bundler
+  ecosystem: ruby
+  match:
+    file: Gemfile
+  sources:
+  - "https://bundler.io/man/bundle-install.1.html"
+  - "https://ruby.github.io/rake/doc/command_line_usage_rdoc.html"
+  - "https://github.com/railwayapp/railpack/blob/dbe1ebea9bf3af6626bf9a9df88990fba4e0b4c2/core/providers/ruby/ruby.go"
+  - "https://github.com/railwayapp/nixpacks/blob/144b4f9ab1c3943af4dfe76d3c79d91263f5b465/src/providers/ruby.rs"
+  - "https://github.com/richardwooding/projectdetect/blob/55cccc8f31614e69afa4a3272c7592846bb01a45/builtins.go"
+  - "https://github.com/vercel/vercel/blob/155eacfa16840e68ae54bc50ee72fc8e16733857/packages/frameworks/src/frameworks.ts#L4404"
+  commands:
+    install:
+      argv: [bundle, install]
+
+- id: dart
+  ecosystem: dart
+  match:
+    file: pubspec.yaml
+  sources:
+  - "https://dart.dev/tools/dart-analyze"
+  - "https://github.com/trunk-io/plugins/blob/98f3a4ee57b84aadd0d1878f5cb47e37a082069b/linters/dart/plugin.yaml#L27"
+  - "https://dart.dev/tools/dart-tool"
+  - "https://dart.dev/tools/pub/dependencies#sdk"
+  - "https://docs.flutter.dev/reference/flutter-cli"
+  - "https://github.com/railwayapp/nixpacks/blob/144b4f9ab1c3943af4dfe76d3c79d91263f5b465/src/providers/dart.rs"
+  - "https://github.com/richardwooding/projectdetect/blob/55cccc8f31614e69afa4a3272c7592846bb01a45/builtins.go"
+  variants:
+  - id: flutter
+    match:
+      some:
+      - file: pubspec.yaml
+        field: [dependencies, "*", sdk]
+        equals: flutter
+      - file: pubspec.yaml
+        field: [dev_dependencies, "*", sdk]
+        equals: flutter
+    commands:
+      install:
+        argv: [flutter, pub, get]
+      test:
+        argv: [flutter, test]
+      lint:
+        argv: [flutter, analyze]
+  commands:
+    install:
+      argv: [dart, pub, get]
+    test:
+      argv: [dart, test]
+    lint:
+      argv: ["dart", "analyze"]
+
+- id: haskell-stack
+  ecosystem: haskell
+  match:
+    file: stack.yaml
+  sources:
+  - "https://docs.haskellstack.org/en/stable/commands/"
+  - "https://github.com/railwayapp/nixpacks/blob/144b4f9ab1c3943af4dfe76d3c79d91263f5b465/src/providers/haskell.rs"
+  exclusive: haskell-build
+  commands:
+    build:
+      argv: [stack, build]
+    test:
+      argv: [stack, test]
+    install:
+      argv: ["stack", "build", "--only-dependencies"]
+
+- id: haskell-cabal
+  ecosystem: haskell
+  match:
+    file: "{*.cabal,cabal.project}"
+  sources:
+  - "https://github.com/actions/starter-workflows/blob/e3c451d60f119b71caebf13c98ac45da6e15b4b7/ci/haskell.yml#L41-L43"
+  - "https://cabal.readthedocs.io/en/stable/cabal-commands.html"
+  - "https://github.com/railwayapp/nixpacks/blob/144b4f9ab1c3943af4dfe76d3c79d91263f5b465/src/providers/haskell.rs"
+  - "https://github.com/richardwooding/projectdetect/blob/55cccc8f31614e69afa4a3272c7592846bb01a45/builtins.go"
+  exclusive: haskell-build
+  commands:
+    build:
+      argv: [cabal, build, all]
+    test:
+      argv: [cabal, test, all]
+    install:
+      argv: ["cabal", "build", "--only-dependencies", "all"]
+
+- id: zig
+  ecosystem: zig
+  match:
+    file: build.zig
+  sources:
+  - "https://ziglang.org/learn/build-system/"
+  - "https://github.com/railwayapp/railpack/blob/dbe1ebea9bf3af6626bf9a9df88990fba4e0b4c2/core/providers/zig/zig.go"
+  - "https://github.com/railwayapp/nixpacks/blob/144b4f9ab1c3943af4dfe76d3c79d91263f5b465/src/providers/zig.rs"
+  - "https://github.com/richardwooding/projectdetect/blob/55cccc8f31614e69afa4a3272c7592846bb01a45/builtins.go"
+  supersedes: [zig-source]
+  variants:
+  - id: declared-test
+    match:
+      file: build.zig
+      matches: '\.step\("test"\s*,'
+    commands:
+      test:
+        origin: declared
+        argv: [zig, build, test]
+  commands:
+    build:
+      argv: [zig, build]
+    test:
+      argv: [zig, build, test]
+
+- id: just
+  ecosystem: orchestration
+  match:
+    file: "{justfile,Justfile,.justfile}"
+  sources:
+  - "https://just.systems/man/en/"
+  commands:
+    build:
+      origin: declared
+      argv: [just, "--justfile", "${manifest}", build]
+      capture:
+        manifest:
+          file: "{justfile,Justfile,.justfile}"
+          matches: "(?m)^build\\s*:"
+    test:
+      origin: declared
+      argv: [just, "--justfile", "${manifest}", test]
+      capture:
+        manifest:
+          file: "{justfile,Justfile,.justfile}"
+          matches: "(?m)^test\\s*:"
+    lint:
+      origin: declared
+      argv: [just, "--justfile", "${manifest}", lint]
+      capture:
+        manifest:
+          file: "{justfile,Justfile,.justfile}"
+          matches: "(?m)^lint\\s*:"
+    fast_test:
+      origin: declared
+      argv: [just, "${target}"]
+      capture:
+        target:
+          file: "{justfile,Justfile,.justfile}"
+          matches: '(?m)^(test-fast|fast-test|quick-test|test-quick|test-unit|unit-test)[ 	]*:'
+
+- id: meson
+  ecosystem: native
+  match:
+    file: meson.build
+  sources:
+  - "https://mesonbuild.com/Commands.html"
+  - "https://github.com/railwayapp/railpack/blob/dbe1ebea9bf3af6626bf9a9df88990fba4e0b4c2/core/providers/cpp/meson.go"
+  commands:
+    build:
+      argv: [sh, "-c", "meson setup --reconfigure build && meson compile -C build"]
+    test:
+      argv: ["meson", "test", "-C", "build"]
+
+- id: gleam
+  ecosystem: gleam
+  match:
+    file: gleam.toml
+  sources:
+  - "https://gleam.run/writing-gleam/gleam-command-line-reference/"
+  - "https://github.com/railwayapp/railpack/blob/dbe1ebea9bf3af6626bf9a9df88990fba4e0b4c2/core/providers/gleam/gleam.go"
+  - "https://github.com/railwayapp/nixpacks/blob/144b4f9ab1c3943af4dfe76d3c79d91263f5b465/src/providers/gleam/mod.rs"
+  commands:
+    build:
+      argv: [gleam, build]
+    test:
+      argv: [gleam, test]
+    install:
+      argv: ["gleam", "deps", "download"]
+
+- id: crystal-shards
+  ecosystem: crystal
+  match:
+    file: shard.yml
+  sources:
+  - "https://crystal-lang.org/reference/latest/man/crystal/index.html"
+  - "https://crystal-lang.org/reference/latest/man/shards/index.html"
+  - "https://github.com/railwayapp/nixpacks/blob/144b4f9ab1c3943af4dfe76d3c79d91263f5b465/src/providers/crystal.rs"
+  commands:
+    install:
+      argv: [shards, install]
+    test:
+      argv: [crystal, spec]
+    build:
+      argv: ["shards", "build"]
+
+- id: leiningen
+  ecosystem: jvm
+  match:
+    file: project.clj
+  sources:
+  - "https://leiningen.org/"
+  - "https://github.com/technomancy/leiningen/blob/stable/doc/TUTORIAL.md"
+  - "https://github.com/railwayapp/nixpacks/blob/144b4f9ab1c3943af4dfe76d3c79d91263f5b465/src/providers/clojure.rs"
+  commands:
+    install:
+      argv: [lein, deps]
+    build:
+      argv: [lein, jar]
+    test:
+      argv: [lein, test]
+
+- id: clojure-cli
+  ecosystem: jvm
+  match:
+    file: deps.edn
+  sources:
+  - "https://clojure.org/guides/tools_build"
+  - "https://github.com/paketo-buildpacks/clojure-tools/blob/fc4df02e48293b1154f31e8754a1389eedddda42/buildpack.toml#L36-L50"
+  - "https://clojure.org/reference/deps_edn"
+  - "https://github.com/railwayapp/nixpacks/blob/144b4f9ab1c3943af4dfe76d3c79d91263f5b465/src/providers/clojure.rs"
+  commands:
+    install:
+      argv: [clojure, "-P"]
+    build:
+      origin: declared
+      argv: [clojure, "-T:build", uber]
+      when:
+        every:
+        - file: deps.edn
+          matches: '(?m):build[ 	]*\{'
+        - file: build.clj
+          matches: '(?m)^\(defn[ 	]+uber[ 	]'
+    test:
+      origin: declared
+      argv: [clojure, "-M:test"]
+      when:
+        file: deps.edn
+        matches: '(?m):test[ 	]*\{'
+
+- id: rebar3
+  ecosystem: erlang
+  match:
+    file: rebar.config
+  sources:
+  - "https://www.rebar3.org/docs/testing/common_test/"
+  - "https://github.com/actions/starter-workflows/blob/e3c451d60f119b71caebf13c98ac45da6e15b4b7/ci/erlang.yml#L26"
+  - "https://rebar3.org/docs/commands/"
+  variants:
+  - id: common-test
+    match:
+      file: "test/*_SUITE.erl"
+    commands:
+      test:
+        argv: [rebar3, do, "eunit,", ct]
+  commands:
+    build:
+      argv: [rebar3, compile]
+    test:
+      argv: [rebar3, eunit]
+    install:
+      argv: ["rebar3", "get-deps"]
+
+- id: dune
+  ecosystem: ocaml
+  match:
+    file: dune-project
+  sources:
+  - "https://dune.readthedocs.io/en/stable/usage.html"
+  commands:
+    build:
+      argv: [dune, build]
+    test:
+      argv: [dune, runtest]
+
+- id: django
+  ecosystem: python
+  match:
+    file: manage.py
+    matches: "(?m)(from django[.]core[.]management|DJANGO_SETTINGS_MODULE)"
+  sources:
+  - "https://docs.djangoproject.com/en/stable/topics/testing/overview/"
+  - "https://docs.djangoproject.com/en/stable/ref/django-admin/#runserver"
+  - "https://docs.djangoproject.com/en/stable/ref/django-admin/#check"
+  - "https://gitlab.com/gitlab-org/gitlab/-/blob/ee99128441051fb9c8929f99cfe675cb3d0e1c86/lib/gitlab/ci/templates/Django.gitlab-ci.yml#L65-L74"
+  commands:
+    test:
+      argv: ["python", "manage.py", "test"]
+    lint:
+      argv: ["python", "manage.py", "check"]
+    app_start:
+      default_host: 127.0.0.1
+      default_port: 8000
+      argv: ["python", "manage.py", "runserver"]
+
+- id: rails
+  ecosystem: ruby
+  match:
+    file: "bin/rails"
+  sources:
+  - "https://guides.rubyonrails.org/testing.html"
+  - "https://guides.rubyonrails.org/command_line.html#bin-rails-server"
+  - "https://github.com/heroku/heroku-buildpack-ruby/blob/1057d6620f694858ae1efad3795c2151621126fd/bin/support/ruby_test.rb#L47-L48"
+  commands:
+    test:
+      argv: ["bin/rails", "test"]
+    app_start:
+      default_port: 3000
+      argv: ["bin/rails", "server"]
+
+- id: rspec
+  ecosystem: ruby
+  match:
+    some:
+    - file: .rspec
+    - file: Gemfile.lock
+      matches: '(?m)^ +rspec-core \('
+  sources:
+  - "https://rspec.info/features/3-13/rspec-core/command-line/"
+  - "https://rspec.info/features/3-13/rspec-core/command-line/fail-fast/"
+  - "https://github.com/heroku/heroku-buildpack-ruby/blob/1057d6620f694858ae1efad3795c2151621126fd/bin/support/ruby_test.rb#L41-L46"
+  variants:
+  - id: binstub
+    match:
+      file: bin/rspec
+    commands:
+      test:
+        argv: [bin/rspec]
+      fast_test:
+        argv: [bin/rspec, "--fail-fast"]
+  - id: bundler
+    match:
+      every:
+      - file: Gemfile
+      - not:
+          file: bin/rspec
+    commands:
+      test:
+        argv: [bundle, exec, rspec]
+      fast_test:
+        argv: [bundle, exec, rspec, "--fail-fast"]
+  commands:
+    test:
+      argv: [rspec]
+    fast_test:
+      argv: ["rspec", "--fail-fast"]
+
+- id: rake
+  ecosystem: ruby
+  match:
+    some:
+    - file: "{Rakefile,rakefile,Rakefile.rb,rakefile.rb}"
+    - file: bin/rake
+  sources:
+  - "https://ruby.github.io/rake/doc/command_line_usage_rdoc.html"
+  - "https://github.com/heroku/heroku-buildpack-ruby/blob/1057d6620f694858ae1efad3795c2151621126fd/bin/support/ruby_test.rb#L49-L53"
+  - "https://github.com/travis-ci/travis-build/blob/370b4fee92354aeec39c083d74d33f257d61be43/lib/travis/build/script/ruby.rb#L24-L30"
+  variants:
+  - id: default-binstub
+    match:
+      file: bin/rake
+    commands:
+      test:
+        argv: [bin/rake]
+        append:
+        - when: &rake_test_target
+            file: "{Rakefile,rakefile,Rakefile.rb,rakefile.rb}"
+            matches: '(?m)^task[ \t]+(?::test\b|''test''|"test")'
+          argv: [test]
+  - id: bundler
+    match:
+      every:
+      - file: Gemfile
+      - not:
+          file: bin/rake
+    commands:
+      test:
+        argv: [bundle, exec, rake]
+        append:
+        - when: *rake_test_target
+          argv: [test]
+  commands:
+    test:
+      argv: [rake]
+      append:
+      - when: *rake_test_target
+        argv: [test]
+
+- id: laravel
+  ecosystem: php
+  match:
+    file: "artisan"
+  sources:
+  - "https://laravel.com/docs/testing#running-tests"
+  - "https://laravel.com/docs/installation#creating-a-laravel-project"
+  - "https://github.com/actions/starter-workflows/blob/e3c451d60f119b71caebf13c98ac45da6e15b4b7/ci/laravel.yml#L35"
+  commands:
+    test:
+      argv: ["php", "artisan", "test"]
+    app_start:
+      default_port: 8000
+      argv: ["php", "artisan", "serve"]
+
+- id: phpunit
+  ecosystem: php
+  match:
+    some:
+    - file: composer.json
+      field: [require-dev, phpunit/phpunit]
+    - file: composer.json
+      field: [require, phpunit/phpunit]
+    - file: "{phpunit.xml,phpunit.xml.dist}"
+  sources:
+  - "https://docs.phpunit.de/en/12.5/textui.html"
+  - "https://getcomposer.org/doc/03-cli.md#exec"
+  - "https://github.com/heroku/heroku-buildpack-php/blob/8fc1ca154079aa9e5ac0a9ef000c43ab3b18462d/bin/test#L25-L51"
+  variants:
+  - id: composer-binary
+    match:
+      file: composer.json
+    commands:
+      test:
+        argv: ["composer", "exec", "--", "phpunit"]
+  commands:
+    test:
+      argv: ["phpunit"]
+
+- id: pest
+  ecosystem: php
+  match:
+    some:
+    - file: composer.json
+      field: [require-dev, pestphp/pest]
+    - file: composer.json
+      field: [require, pestphp/pest]
+  sources:
+  - "https://pestphp.com/docs/running-tests"
+  - "https://getcomposer.org/doc/03-cli.md#exec"
+  - "https://github.com/heroku/heroku-buildpack-php/blob/8fc1ca154079aa9e5ac0a9ef000c43ab3b18462d/bin/test#L25-L51"
+  variants:
+  - id: composer-binary
+    match:
+      file: composer.json
+    commands:
+      test:
+        argv: ["composer", "exec", "--", "pest"]
+  commands:
+    test:
+      argv: ["pest"]
+
+- id: codeception
+  ecosystem: php
+  match:
+    some:
+    - file: composer.json
+      field: [require-dev, codeception/codeception]
+    - file: composer.json
+      field: [require, codeception/codeception]
+  sources:
+  - "https://codeception.com/docs/GettingStarted"
+  - "https://getcomposer.org/doc/03-cli.md#exec"
+  - "https://github.com/heroku/heroku-buildpack-php/blob/8fc1ca154079aa9e5ac0a9ef000c43ab3b18462d/bin/test#L25-L51"
+  variants:
+  - id: composer-binary
+    match:
+      file: composer.json
+    commands:
+      test:
+        argv: ["composer", "exec", "--", "codecept", "run"]
+  commands:
+    test:
+      argv: ["codecept", "run"]
+
+- id: behat
+  ecosystem: php
+  match:
+    some:
+    - file: composer.json
+      field: [require-dev, behat/behat]
+    - file: composer.json
+      field: [require, behat/behat]
+  sources:
+  - "https://docs.behat.org/en/latest/user_guide/command_line_tool.html"
+  - "https://getcomposer.org/doc/03-cli.md#exec"
+  - "https://github.com/heroku/heroku-buildpack-php/blob/8fc1ca154079aa9e5ac0a9ef000c43ab3b18462d/bin/test#L25-L51"
+  variants:
+  - id: composer-binary
+    match:
+      file: composer.json
+    commands:
+      test:
+        argv: ["composer", "exec", "--", "behat"]
+  commands:
+    test:
+      argv: ["behat"]
+
+- id: phpspec
+  ecosystem: php
+  match:
+    some:
+    - file: composer.json
+      field: [require-dev, phpspec/phpspec]
+    - file: composer.json
+      field: [require, phpspec/phpspec]
+  sources:
+  - "https://phpspec.net/en/stable/manual/introduction.html"
+  - "https://getcomposer.org/doc/03-cli.md#exec"
+  - "https://github.com/heroku/heroku-buildpack-php/blob/8fc1ca154079aa9e5ac0a9ef000c43ab3b18462d/bin/test#L25-L51"
+  variants:
+  - id: composer-binary
+    match:
+      file: composer.json
+    commands:
+      test:
+        argv: ["composer", "exec", "--", "phpspec", "run"]
+  commands:
+    test:
+      argv: ["phpspec", "run"]
+
+- id: atoum
+  ecosystem: php
+  match:
+    some:
+    - file: composer.json
+      field: [require-dev, atoum/atoum]
+    - file: composer.json
+      field: [require, atoum/atoum]
+  sources:
+  - "https://docs.atoum.org/en/latest/"
+  - "https://getcomposer.org/doc/03-cli.md#exec"
+  - "https://github.com/heroku/heroku-buildpack-php/blob/8fc1ca154079aa9e5ac0a9ef000c43ab3b18462d/bin/test#L25-L51"
+  variants:
+  - id: composer-binary
+    match:
+      file: composer.json
+    commands:
+      test:
+        argv: ["composer", "exec", "--", "atoum"]
+  commands:
+    test:
+      argv: ["atoum"]
+
+- id: kahlan
+  ecosystem: php
+  match:
+    some:
+    - file: composer.json
+      field: [require-dev, kahlan/kahlan]
+    - file: composer.json
+      field: [require, kahlan/kahlan]
+  sources:
+  - "https://kahlan.github.io/docs/"
+  - "https://getcomposer.org/doc/03-cli.md#exec"
+  - "https://github.com/heroku/heroku-buildpack-php/blob/8fc1ca154079aa9e5ac0a9ef000c43ab3b18462d/bin/test#L25-L51"
+  variants:
+  - id: composer-binary
+    match:
+      file: composer.json
+    commands:
+      test:
+        argv: ["composer", "exec", "--", "kahlan"]
+  commands:
+    test:
+      argv: ["kahlan"]
+
+- id: peridot
+  ecosystem: php
+  match:
+    some:
+    - file: composer.json
+      field: [require-dev, peridot-php/peridot]
+    - file: composer.json
+      field: [require, peridot-php/peridot]
+  sources:
+  - "https://peridot-php.github.io/"
+  - "https://getcomposer.org/doc/03-cli.md#exec"
+  - "https://github.com/heroku/heroku-buildpack-php/blob/8fc1ca154079aa9e5ac0a9ef000c43ab3b18462d/bin/test#L25-L51"
+  variants:
+  - id: composer-binary
+    match:
+      file: composer.json
+    commands:
+      test:
+        argv: ["composer", "exec", "--", "peridot"]
+  commands:
+    test:
+      argv: ["peridot"]
+
+- id: xcode
+  ecosystem: swift
+  match:
+    file: "*.xcodeproj"
+    directory: true
+  sources:
+  - "https://developer.apple.com/library/archive/technotes/tn2339/_index.html"
+  - "https://github.com/actions/starter-workflows/blob/e3c451d60f119b71caebf13c98ac45da6e15b4b7/ci/objective-c-xcode.yml#L19-L30"
+  - "https://github.com/richardwooding/projectdetect/blob/55cccc8f31614e69afa4a3272c7592846bb01a45/builtins.go"
+  commands:
+    build:
+      argv: [xcodebuild, "-project", "${project}", build]
+      capture:
+        project:
+          file: "*.xcodeproj"
+          directory: true
+
+- id: xcode-workspace
+  ecosystem: swift
+  match:
+    file: "*.xcworkspace"
+    directory: true
+  sources:
+  - "https://developer.apple.com/library/archive/technotes/tn2339/_index.html"
+  - "https://github.com/actions/starter-workflows/blob/e3c451d60f119b71caebf13c98ac45da6e15b4b7/ci/objective-c-xcode.yml#L19-L30"
+
+- id: autotools
+  ecosystem: native
+  match:
+    some:
+    - file: "{configure.ac,configure.in}"
+    - file: configure
+      matches: "Generated by GNU Autoconf"
+  sources:
+  - "https://www.gnu.org/software/automake/manual/html_node/GNU-Build-System.html"
+  - "https://github.com/travis-ci/travis-build/blob/370b4fee92354aeec39c083d74d33f257d61be43/lib/travis/build/script/c.rb#L25-L27"
+  - "https://github.com/actions/starter-workflows/blob/e3c451d60f119b71caebf13c98ac45da6e15b4b7/ci/c-cpp.yml#L17-L23"
+  - "https://github.com/richardwooding/projectdetect/blob/55cccc8f31614e69afa4a3272c7592846bb01a45/builtins.go"
+  variants:
+  - id: configure-ready
+    match:
+      file: configure
+    commands:
+      build:
+        argv: [sh, "-c", "./configure && make"]
+        when: &autotools_build_needed
+          not:
+            some:
+            - *make_all_target
+            - *make_build_target
+  commands:
+    build:
+      argv: [sh, "-c", "autoreconf -fi && ./configure && make"]
+      when: *autotools_build_needed
+    test:
+      argv: [make, check]
+
+- id: rush
+  ecosystem: javascript
+  match:
+    file: "rush.json"
+  sources:
+  - "https://rushjs.io/pages/commands/rush_install/"
+  - "https://rushjs.io/pages/commands/rush_build/"
+  - "https://rushjs.io/pages/maintainer/custom_commands/"
+  commands:
+    install:
+      argv: [rush, install]
+    build:
+      argv: [rush, build]
+    test:
+      origin: declared
+      argv: [rush, test]
+      when:
+        file: common/config/rush/command-line.json
+        field: [commands, "*", name]
+        equals: test
+    lint:
+      origin: declared
+      argv: [rush, lint]
+      when:
+        file: common/config/rush/command-line.json
+        field: [commands, "*", name]
+        equals: lint
+
+- id: mill
+  ecosystem: jvm
+  match:
+    file: "{build.mill,build.sc,build.mill.yaml}"
+  sources:
+  - "https://mill-build.org/mill/fundamentals/cli-flags.html"
+  - "https://mill-build.org/mill/javalib/intro.html"
+  - "https://github.com/richardwooding/projectdetect/blob/55cccc8f31614e69afa4a3272c7592846bb01a45/builtins.go"
+  variants:
+  - id: launcher
+    match:
+      file: mill
+    commands:
+      build:
+        argv: [./mill, __.compile]
+      test:
+        argv: [./mill, __.test]
+  commands:
+    build:
+      argv: [mill, __.compile]
+    test:
+      argv: [mill, __.test]
+
+- id: perl
+  ecosystem: perl
+  match:
+    some:
+    - file: "{Build.PL,Makefile.PL,cpanfile}"
+  sources:
+  - "https://metacpan.org/pod/cpanm"
+  - "https://metacpan.org/pod/Module::Build"
+  - "https://perldoc.perl.org/ExtUtils::MakeMaker"
+  - "https://perldoc.perl.org/prove"
+  - "https://github.com/travis-ci/travis-build/blob/370b4fee92354aeec39c083d74d33f257d61be43/lib/travis/build/script/perl.rb#L33-L45"
+  - "https://github.com/starship/starship/blob/64e9fea1d5423ba3fb4e3c043411a1a03b17cb28/src/configs/perl.rs"
+  - "https://github.com/richardwooding/projectdetect/blob/55cccc8f31614e69afa4a3272c7592846bb01a45/builtins.go"
+  variants:
+  - id: module-build
+    match:
+      file: Build.PL
+    commands:
+      build:
+        argv: [sh, "-c", "perl Build.PL && ./Build"]
+      test:
+        argv: [sh, "-c", "perl Build.PL && ./Build test"]
+  - id: make-maker
+    match:
+      every:
+      - file: Makefile.PL
+      - not:
+          file: Build.PL
+    commands:
+      build:
+        argv: [sh, "-c", "perl Makefile.PL && make"]
+      test:
+        argv: [sh, "-c", "perl Makefile.PL && make test"]
+  commands:
+    install:
+      argv: [cpanm, "--installdeps", .]
+    test:
+      argv: [prove, "-lr", t]
+
+- id: r-package
+  ecosystem: r
+  match:
+    file: DESCRIPTION
+    matches: "(?m)^Package: *[^ ]"
+  sources:
+  - "https://cran.r-project.org/doc/manuals/r-release/R-exts.html#Checking-and-building-packages"
+  - "https://pak.r-lib.org/reference/local_install_deps.html"
+  - "https://github.com/travis-ci/travis-build/blob/370b4fee92354aeec39c083d74d33f257d61be43/lib/travis/build/script/r.rb#L232"
+  - "https://github.com/richardwooding/projectdetect/blob/55cccc8f31614e69afa4a3272c7592846bb01a45/builtins.go"
+  commands:
+    install:
+      argv: ["Rscript", "-e", "pak::local_install_deps()"]
+    build:
+      argv: ["R", "CMD", "build", "."]
+    test:
+      argv: ["R", "CMD", "check", "--no-manual", "."]
+
+- id: ant
+  ecosystem: jvm
+  match:
+    file: "build.xml"
+  sources:
+  - "https://ant.apache.org/manual/running.html"
+  - "https://github.com/actions/starter-workflows/blob/e3c451d60f119b71caebf13c98ac45da6e15b4b7/ci/ant.yml#L25"
+  - "https://github.com/travis-ci/travis-build/blob/370b4fee92354aeec39c083d74d33f257d61be43/lib/travis/build/script/shared/jvm.rb#L51-L52"
+  commands:
+    build:
+      argv: ["ant"]
+    test:
+      argv: ["ant", "test"]
+
+- id: julia
+  ecosystem: julia
+  match:
+    file: "{Project.toml,JuliaProject.toml}"
+  sources:
+  - "https://pkgdocs.julialang.org/v1/api/"
+  - "https://github.com/travis-ci/travis-build/blob/370b4fee92354aeec39c083d74d33f257d61be43/lib/travis/build/script/julia.rb#L90-L100"
+  - "https://github.com/jupyterhub/repo2docker/blob/6d928bce54d755b05b5e5bf7363444ba783319f4/repo2docker/buildpacks/julia/julia_project.py#L180"
+  commands:
+    install:
+      argv: ["julia", "--project=.", "-e", "using Pkg; Pkg.instantiate()"]
+    build:
+      argv: ["julia", "--project=.", "-e", "using Pkg; Pkg.build()"]
+    test:
+      argv: ["julia", "--project=.", "-e", "using Pkg; Pkg.test()"]
+
+- id: conda
+  ecosystem: python
+  match:
+    file: "{environment.yml,environment.yaml}"
+  sources:
+  - "https://docs.conda.io/projects/conda/en/latest/commands/env/update.html"
+  - "https://github.com/actions/starter-workflows/blob/e3c451d60f119b71caebf13c98ac45da6e15b4b7/ci/python-package-conda.yml#L23"
+  - "https://github.com/paketo-buildpacks/conda-env-update/blob/44009e340c13465485f90c3b0f5441ad72b4a1f1/detect.go"
+  commands:
+    install:
+      argv: [conda, env, update, "--file", "${manifest}"]
+      capture:
+        manifest:
+          file: "{environment.yml,environment.yaml}"
+
+- id: typescript
+  ecosystem: javascript
+  match:
+    file: "tsconfig.json"
+  sources:
+  - "https://www.typescriptlang.org/docs/handbook/project-references.html"
+  - "https://www.typescriptlang.org/docs/handbook/compiler-options.html"
+  - "https://github.com/microsoft/vscode/blob/06da2aa90a61e6ecc0dcdefb5d17d56093c2b2e2/extensions/typescript-language-features/src/task/taskProvider.ts#L266-L279"
+  variants:
+  - id: check-only
+    match: &typescript_no_emit
+      file: tsconfig.json
+      format: jsonc
+      field: [compilerOptions, noEmit]
+      equals: "true"
+    commands:
+      build:
+        type_check: true
+        argv: [tsc, "-p", tsconfig.json, "--noEmit"]
+        launcher: javascript-manager
+  - id: references
+    match:
+      every:
+      - not: *typescript_no_emit
+      - file: tsconfig.json
+        format: jsonc
+        field: [references]
+    commands:
+      build:
+        argv: [tsc, "-b", tsconfig.json]
+        launcher: javascript-manager
+  commands:
+    build:
+      argv: [tsc, "-p", tsconfig.json]
+      launcher: javascript-manager
+
+- id: gulp
+  ecosystem: javascript
+  match:
+    file: "gulpfile.{js,mjs,cjs,ts,babel.js,esm.js}"
+  sources:
+  - "https://gulpjs.com/docs/en/getting-started/quick-start/"
+  - "https://github.com/microsoft/vscode/blob/06da2aa90a61e6ecc0dcdefb5d17d56093c2b2e2/extensions/gulp/src/main.ts#L133"
+  commands:
+    build:
+      argv: ["gulp"]
+      launcher: javascript-manager
+
+- id: grunt
+  ecosystem: javascript
+  match:
+    file: "{Gruntfile.js,gruntfile.js}"
+  sources:
+  - "https://gruntjs.com/getting-started"
+  - "https://github.com/microsoft/vscode/blob/06da2aa90a61e6ecc0dcdefb5d17d56093c2b2e2/extensions/grunt/src/main.ts#L104-L142"
+  commands:
+    build:
+      argv: ["grunt"]
+      launcher: javascript-manager
+
+- id: jake
+  ecosystem: javascript
+  match:
+    file: "{Jakefile,Jakefile.js}"
+  sources:
+  - "https://jakejs.com/"
+  - "https://github.com/microsoft/vscode/blob/06da2aa90a61e6ecc0dcdefb5d17d56093c2b2e2/extensions/jake/src/main.ts#L104-L141"
+  commands:
+    build:
+      argv: ["jake"]
+      launcher: javascript-manager
+
+- id: cocoapods
+  ecosystem: swift
+  match:
+    file: "Podfile"
+  sources:
+  - "https://guides.cocoapods.org/terminal/commands.html#pod_install"
+  - "https://github.com/travis-ci/travis-build/blob/370b4fee92354aeec39c083d74d33f257d61be43/lib/travis/build/script/objective_c.rb#L72-L90"
+  commands:
+    install:
+      argv: ["pod", "install"]
+
+- id: raku
+  ecosystem: raku
+  match:
+    file: "META6.json"
+  sources:
+  - "https://github.com/ugexe/zef#usage"
+  - "https://github.com/starship/starship/blob/64e9fea1d5423ba3fb4e3c043411a1a03b17cb28/src/configs/raku.rs"
+  commands:
+    install:
+      argv: ["zef", "install", "--deps-only", "."]
+    test:
+      argv: ["zef", "test", "."]
+
+- id: dub
+  ecosystem: d
+  match:
+    file: "{dub.json,dub.sdl}"
+  sources:
+  - "https://dub.pm/commandline.html"
+  - "https://github.com/actions/starter-workflows/blob/e3c451d60f119b71caebf13c98ac45da6e15b4b7/ci/d.yml#L28-L32"
+  - "https://github.com/travis-ci/travis-build/blob/370b4fee92354aeec39c083d74d33f257d61be43/lib/travis/build/script/d.rb#L64"
+  commands:
+    build:
+      argv: ["dub", "build"]
+    test:
+      argv: ["dub", "test"]
+
+- id: nimble
+  ecosystem: nim
+  match:
+    file: "*.nimble"
+  sources:
+  - "https://github.com/nim-lang/nimble#nimble-usage"
+  - "https://github.com/starship/starship/blob/64e9fea1d5423ba3fb4e3c043411a1a03b17cb28/src/configs/nim.rs"
+  commands:
+    install:
+      argv: ["nimble", "install", "-d"]
+    build:
+      argv: ["nimble", "build"]
+    test:
+      argv: ["nimble", "test"]
+
+- id: spago
+  ecosystem: javascript
+  match:
+    file: "{spago.yaml,spago.dhall}"
+  sources:
+  - "https://github.com/purescript/spago#quick-start"
+  - "https://github.com/starship/starship/blob/64e9fea1d5423ba3fb4e3c043411a1a03b17cb28/src/configs/purescript.rs"
+  commands:
+    install:
+      argv: ["spago", "install"]
+    build:
+      argv: ["spago", "build"]
+    test:
+      argv: ["spago", "test"]
+
+- id: fortran-fpm
+  ecosystem: fortran
+  match:
+    file: "fpm.toml"
+  sources:
+  - "https://fpm.fortran-lang.org/tutorial/hello-fpm.html"
+  - "https://github.com/starship/starship/blob/64e9fea1d5423ba3fb4e3c043411a1a03b17cb28/src/configs/fortran.rs"
+  commands:
+    build:
+      argv: ["fpm", "build"]
+    test:
+      argv: ["fpm", "test"]
+
+- id: v
+  ecosystem: v
+  match:
+    file: "v.mod"
+  sources:
+  - "https://docs.vlang.io/getting-started.html"
+  - "https://docs.vlang.io/testing.html"
+  - "https://github.com/starship/starship/blob/64e9fea1d5423ba3fb4e3c043411a1a03b17cb28/src/configs/v.rs"
+  commands:
+    install:
+      argv: ["v", "install"]
+    build:
+      argv: ["v", "."]
+    test:
+      argv: ["v", "test", "."]
+
+- id: xmake
+  ecosystem: native
+  match:
+    file: "xmake.lua"
+  sources:
+  - "https://xmake.io/guide/quick-start.html"
+  - "https://github.com/starship/starship/blob/64e9fea1d5423ba3fb4e3c043411a1a03b17cb28/src/configs/xmake.rs"
+  commands:
+    build:
+      argv: ["xmake"]
+    test:
+      argv: ["xmake", "test"]
+
+- id: conan
+  ecosystem: native
+  match:
+    file: "{conanfile.txt,conanfile.py}"
+  sources:
+  - "https://docs.conan.io/2/reference/commands/install.html"
+  commands:
+    install:
+      argv: ["conan", "install", ".", "--build=missing"]
+
+- id: vcpkg
+  ecosystem: native
+  match:
+    file: "vcpkg.json"
+  sources:
+  - "https://learn.microsoft.com/en-us/vcpkg/commands/install"
+  commands:
+    install:
+      argv: ["vcpkg", "install"]
+
+- id: opam
+  ecosystem: ocaml
+  match:
+    file: "{*.opam,opam}"
+  sources:
+  - "https://opam.ocaml.org/doc/Usage.html"
+  - "https://github.com/starship/starship/blob/64e9fea1d5423ba3fb4e3c043411a1a03b17cb28/src/configs/ocaml.rs"
+  commands:
+    install:
+      argv: ["opam", "install", ".", "--deps-only", "--with-test"]
+
+- id: luarocks
+  ecosystem: lua
+  match:
+    file: "*.rockspec"
+  sources:
+  - "https://github.com/luarocks/luarocks/wiki/Commands"
+  commands:
+    install:
+      argv: [luarocks, install, "--only-deps", "${rockspec}"]
+      capture:
+        rockspec:
+          file: "*.rockspec"
+    build:
+      argv: [luarocks, make]
+
+- id: busted
+  ecosystem: lua
+  match:
+    file: ".busted"
+  sources:
+  - "https://lunarmodules.github.io/busted/"
+  commands:
+    test:
+      argv: ["busted"]
+
+- id: nix-flake
+  ecosystem: nix
+  match:
+    file: "flake.nix"
+  sources:
+  - "https://nix.dev/manual/nix/latest/command-ref/new-cli/nix3-build"
+  - "https://nix.dev/manual/nix/latest/command-ref/new-cli/nix3-flake-check"
+  commands:
+    build:
+      argv: ["nix", "build"]
+    test:
+      argv: ["nix", "flake", "check"]
+
+- id: nix-build
+  ecosystem: nix
+  match:
+    file: "default.nix"
+  sources:
+  - "https://nix.dev/manual/nix/latest/command-ref/nix-build"
+  - "https://github.com/travis-ci/travis-build/blob/370b4fee92354aeec39c083d74d33f257d61be43/lib/travis/build/script/nix.rb#L60"
+  commands:
+    build:
+      argv: ["nix-build"]
+
+- id: helm
+  ecosystem: charts
+  match:
+    file: Chart.yaml
+    field: [apiVersion]
+  sources:
+  - "https://helm.sh/docs/helm/helm_dependency_build/"
+  - "https://github.com/oxsecurity/megalinter/blob/6aae8ebd172753fb03a204d6b79230bdaa725279/megalinter/descriptors/kubernetes.megalinter-descriptor.yml#L268-L270"
+  - "https://helm.sh/docs/helm/helm_package/"
+  - "https://helm.sh/docs/helm/helm_lint/"
+  commands:
+    install:
+      argv: ["helm", "dependency", "build"]
+    build:
+      argv: ["helm", "package", "."]
+    lint:
+      argv: ["helm", "lint", "."]
+
+- id: kustomize
+  ecosystem: charts
+  match:
+    file: "{kustomization.yaml,kustomization.yml,Kustomization}"
+  sources:
+  - "https://kubectl.docs.kubernetes.io/references/kustomize/kustomize/"
+  commands:
+    build:
+      argv: ["kustomize", "build", "."]
+
+- id: quarto
+  ecosystem: documentation
+  match:
+    file: "{_quarto.yml,_quarto.yaml}"
+  sources:
+  - "https://quarto.org/docs/projects/quarto-projects.html"
+  - "https://github.com/starship/starship/blob/64e9fea1d5423ba3fb4e3c043411a1a03b17cb28/src/configs/quarto.rs"
+  commands:
+    build:
+      argv: ["quarto", "render"]
+
+- id: daml
+  ecosystem: contracts
+  match:
+    file: "daml.yaml"
+  sources:
+  - "https://docs.daml.com/daml/project.html"
+  - "https://github.com/starship/starship/blob/64e9fea1d5423ba3fb4e3c043411a1a03b17cb28/src/configs/daml.rs"
+  commands:
+    build:
+      argv: ["daml", "build"]
+    test:
+      argv: ["daml", "test"]
+
+- id: smithy
+  ecosystem: contracts
+  match:
+    file: "smithy-build.json"
+  sources:
+  - "https://smithy.io/2.0/guides/smithy-cli/cli_build.html"
+  commands:
+    build:
+      argv: ["smithy", "build"]
+
+- id: terraform
+  ecosystem: terraform
+  match:
+    file: "*.tf"
+  sources:
+  - "https://developer.hashicorp.com/terraform/cli/commands/init"
+  - "https://developer.hashicorp.com/terraform/cli/commands/validate"
+  - "https://developer.hashicorp.com/terraform/cli/commands/test"
+  commands:
+    install:
+      argv: ["terraform", "init", "-backend=false"]
+    test:
+      argv: ["terraform", "test"]
+    lint:
+      argv: ["terraform", "validate"]
+
+- id: hugo
+  ecosystem: documentation
+  match:
+    file: "{hugo.toml,hugo.yaml,hugo.yml,hugo.json}"
+  sources:
+  - "https://gohugo.io/commands/hugo/"
+  - "https://gohugo.io/commands/hugo_server/"
+  - "https://gohugo.io/getting-started/configuration/"
+  commands:
+    build:
+      argv: ["hugo"]
+    app_start:
+      default_port: 1313
+      argv: ["hugo", "server"]
+
+- id: mkdocs
+  ecosystem: documentation
+  match:
+    file: "{mkdocs.yml,mkdocs.yaml}"
+  sources:
+  - "https://docs.astral.sh/uv/concepts/projects/dependencies/#dependency-groups"
+  - "https://www.mkdocs.org/user-guide/cli/"
+  - "https://www.mkdocs.org/user-guide/cli/#mkdocs-serve"
+  variants:
+  - id: uv-docs
+    match:
+      every:
+      - file: uv.lock
+      - file: pyproject.toml
+        field: [dependency-groups, docs, "*"]
+        matches: '(?i)^mkdocs(?:[<=>!~;\s\[]|$)'
+    commands:
+      build:
+        argv: [uv, run, "--only-group=docs", mkdocs, build]
+      app_start:
+        default_host: 127.0.0.1
+        default_port: 8000
+        argv: [uv, run, "--only-group=docs", mkdocs, serve]
+  commands:
+    build:
+      argv: ["mkdocs", "build"]
+    app_start:
+      default_host: 127.0.0.1
+      default_port: 8000
+      argv: ["mkdocs", "serve"]
+
+- id: matlab-build
+  ecosystem: matlab
+  match:
+    file: "buildfile.m"
+  sources:
+  - "https://www.mathworks.com/help/matlab/ref/buildtool.html"
+  - "https://gitlab.com/gitlab-org/gitlab/-/blob/ee99128441051fb9c8929f99cfe675cb3d0e1c86/lib/gitlab/ci/templates/MATLAB.gitlab-ci.yml#L119-L121"
+  commands:
+    build:
+      argv: ["matlab", "-batch", "buildtool"]
+
+- id: latexmk
+  ecosystem: documentation
+  match:
+    file: "{.latexmkrc,latexmkrc}"
+  sources:
+  - "https://ctan.org/pkg/latexmk"
+  - "https://gitlab.com/gitlab-org/gitlab/-/blob/ee99128441051fb9c8929f99cfe675cb3d0e1c86/lib/gitlab/ci/templates/LaTeX.gitlab-ci.yml#L21"
+  commands:
+    build:
+      argv: ["latexmk", "-pdf"]
+
+- id: build-script
+  ecosystem: orchestration
+  match:
+    file: "{build.sh,build}"
+  sources:
+  - "https://github.com/github/codeql/blob/da92276d2923354ffac1e02e4c0a2fe5a7bb92d6/csharp/autobuilder/Semmle.Autobuild.Shared/BuildCommandAutoRule.cs#L34-L95"
+  commands:
+    build:
+      origin: declared
+      argv: [sh, "${script}"]
+      capture:
+        script:
+          file: "{build.sh,build}"
+
+- id: mise-tasks
+  ecosystem: orchestration
+  match:
+    file: "{mise.toml,.mise.toml}"
+  sources:
+  - "https://mise.jdx.dev/tasks/"
+  - "https://github.com/starship/starship/blob/64e9fea1d5423ba3fb4e3c043411a1a03b17cb28/src/configs/mise.rs"
+  commands:
+    build:
+      origin: declared
+      argv: ["mise", "run", "build"]
+      when:
+        file: "{mise.toml,.mise.toml}"
+        field: ["tasks", "build"]
+    test:
+      origin: declared
+      argv: ["mise", "run", "test"]
+      when:
+        file: "{mise.toml,.mise.toml}"
+        field: ["tasks", "test"]
+    lint:
+      origin: declared
+      argv: ["mise", "run", "lint"]
+      when:
+        file: "{mise.toml,.mise.toml}"
+        field: ["tasks", "lint"]
+
+- id: devbox
+  ecosystem: orchestration
+  match:
+    file: "devbox.json"
+  sources:
+  - "https://www.jetify.com/docs/devbox/guides/scripts/"
+  commands:
+    build:
+      origin: declared
+      argv: ["devbox", "run", "build"]
+      when:
+        file: "devbox.json"
+        field: ["shell", "scripts", "build"]
+    test:
+      origin: declared
+      argv: ["devbox", "run", "test"]
+      when:
+        file: "devbox.json"
+        field: ["shell", "scripts", "test"]
+    lint:
+      origin: declared
+      argv: ["devbox", "run", "lint"]
+      when:
+        file: "devbox.json"
+        field: ["shell", "scripts", "lint"]
+
+- id: pixi
+  ecosystem: orchestration
+  match:
+    file: "pixi.toml"
+  sources:
+  - "https://pixi.sh/latest/reference/cli/pixi/run/"
+  - "https://github.com/starship/starship/blob/64e9fea1d5423ba3fb4e3c043411a1a03b17cb28/src/configs/pixi.rs"
+  commands:
+    build:
+      origin: declared
+      argv: ["pixi", "run", "build"]
+      when:
+        file: "pixi.toml"
+        field: ["tasks", "build"]
+    test:
+      origin: declared
+      argv: ["pixi", "run", "test"]
+      when:
+        file: "pixi.toml"
+        field: ["tasks", "test"]
+    lint:
+      origin: declared
+      argv: ["pixi", "run", "lint"]
+      when:
+        file: "pixi.toml"
+        field: ["tasks", "lint"]
+    install:
+      argv: [pixi, install]
+
+- id: vite
+  ecosystem: javascript
+  match:
+    some:
+    - file: "vite.config.{js,mjs,cjs,ts,mts,cts}"
+    - file: package.json
+      field: [dependencies, vite]
+    - file: package.json
+      field: [devDependencies, vite]
+  sources:
+  - "https://vite.dev/guide/build"
+  - "https://vite.dev/config/server-options.html#server-port"
+  - "https://github.com/vercel/vercel/blob/155eacfa16840e68ae54bc50ee72fc8e16733857/packages/frameworks/src/frameworks.ts"
+  commands:
+    build:
+      argv: ["vite", "build"]
+      launcher: javascript-manager
+    app_start:
+      default_host: localhost
+      default_port: 5173
+      argv: ["vite"]
+      launcher: javascript-manager
+      when: &standalone_web_package
+        some:
+        - not:
+            some:
+            - file: pnpm-workspace.yaml
+            - file: nx.json
+            - file: rush.json
+            - file: package.json
+              field: [workspaces]
+        - file: app
+          directory: true
+        - file: src/app
+          directory: true
+
+- id: next
+  ecosystem: javascript
+  match:
+    some:
+    - file: "next.config.{js,mjs,ts}"
+    - file: package.json
+      field: [dependencies, next]
+    - file: package.json
+      field: [devDependencies, next]
+  sources:
+  - "https://nextjs.org/docs/app/api-reference/cli/next"
+  - "https://nextjs.org/docs/app/api-reference/cli/next#next-dev-options"
+  - "https://github.com/vercel/vercel/blob/155eacfa16840e68ae54bc50ee72fc8e16733857/packages/frameworks/src/frameworks.ts"
+  commands:
+    build:
+      argv: ["next", "build"]
+      launcher: javascript-manager
+    app_start:
+      default_port: 3000
+      argv: ["next", "dev"]
+      launcher: javascript-manager
+      when: *standalone_web_package
+
+- id: astro
+  ecosystem: javascript
+  match:
+    some:
+    - file: "astro.config.{js,mjs,cjs,ts,mts}"
+    - file: package.json
+      field: [dependencies, astro]
+    - file: package.json
+      field: [devDependencies, astro]
+  sources:
+  - "https://docs.astro.build/en/reference/cli-reference/"
+  - "https://docs.astro.build/en/reference/cli-reference/#astro-dev"
+  - "https://github.com/vercel/vercel/blob/155eacfa16840e68ae54bc50ee72fc8e16733857/packages/frameworks/src/frameworks.ts"
+  commands:
+    build:
+      argv: ["astro", "build"]
+      launcher: javascript-manager
+    app_start:
+      default_port: 4321
+      argv: ["astro", "dev"]
+      launcher: javascript-manager
+      when: *standalone_web_package
+
+- id: nuxt
+  ecosystem: javascript
+  match:
+    some:
+    - file: "nuxt.config.{js,ts,mjs}"
+    - file: package.json
+      field: [dependencies, nuxt]
+    - file: package.json
+      field: [devDependencies, nuxt]
+  sources:
+  - "https://nuxt.com/docs/4.x/api/commands/build"
+  - "https://nuxt.com/docs/4.x/api/commands/dev"
+  - "https://github.com/vercel/vercel/blob/155eacfa16840e68ae54bc50ee72fc8e16733857/packages/frameworks/src/frameworks.ts"
+  commands:
+    build:
+      argv: ["nuxt", "build"]
+      launcher: javascript-manager
+    app_start:
+      default_port: 3000
+      argv: ["nuxt", "dev"]
+      launcher: javascript-manager
+      when: *standalone_web_package
+
+- id: angular
+  ecosystem: javascript
+  match:
+    some:
+    - file: "angular.json"
+    - file: package.json
+      field: [dependencies, "@angular/cli"]
+    - file: package.json
+      field: [devDependencies, "@angular/cli"]
+  sources:
+  - "https://angular.dev/cli/build"
+  - "https://angular.dev/cli/serve"
+  - "https://github.com/vercel/vercel/blob/155eacfa16840e68ae54bc50ee72fc8e16733857/packages/frameworks/src/frameworks.ts"
+  commands:
+    build:
+      argv: ["ng", "build"]
+      launcher: javascript-manager
+    test:
+      argv: ["ng", "test", "--watch=false"]
+      launcher: javascript-manager
+    app_start:
+      default_host: localhost
+      default_port: 4200
+      argv: ["ng", "serve"]
+      launcher: javascript-manager
+      when: *standalone_web_package
+
+- id: create-react-app
+  ecosystem: javascript
+  match:
+    some:
+    - file: package.json
+      field: [dependencies, react-scripts]
+    - file: package.json
+      field: [devDependencies, react-scripts]
+  sources:
+  - "https://create-react-app.dev/docs/available-scripts/"
+  - "https://create-react-app.dev/docs/available-scripts/#npm-start"
+  - "https://github.com/vercel/vercel/blob/155eacfa16840e68ae54bc50ee72fc8e16733857/packages/frameworks/src/frameworks.ts"
+  commands:
+    build:
+      argv: ["react-scripts", "build"]
+      launcher: javascript-manager
+    test:
+      argv: ["react-scripts", "test", "--watchAll=false"]
+      launcher: javascript-manager
+    app_start:
+      default_port: 3000
+      argv: ["react-scripts", "start"]
+      launcher: javascript-manager
+      when: *standalone_web_package
+
+- id: expo
+  ecosystem: javascript
+  match:
+    some:
+    - file: package.json
+      field: [dependencies, expo]
+    - file: package.json
+      field: [devDependencies, expo]
+  sources:
+  - "https://docs.expo.dev/more/expo-cli/"
+  - "https://docs.expo.dev/more/expo-cli/"
+  - "https://github.com/vercel/vercel/blob/155eacfa16840e68ae54bc50ee72fc8e16733857/packages/frameworks/src/frameworks.ts"
+  commands:
+    build:
+      argv: ["expo", "export"]
+      launcher: javascript-manager
+    app_start:
+      default_port: 8081
+      argv: ["expo", "start", "--web"]
+      launcher: javascript-manager
+      when: *standalone_web_package
+
+- id: sveltekit
+  ecosystem: javascript
+  match:
+    some:
+    - file: "svelte.config.{js,ts,mjs}"
+    - file: package.json
+      field: [dependencies, "@sveltejs/kit"]
+    - file: package.json
+      field: [devDependencies, "@sveltejs/kit"]
+  sources:
+  - "https://svelte.dev/docs/kit/building-your-app"
+  - "https://vite.dev/config/server-options.html#server-port"
+  - "https://github.com/vercel/vercel/blob/155eacfa16840e68ae54bc50ee72fc8e16733857/packages/frameworks/src/frameworks.ts"
+  commands:
+    build:
+      argv: ["vite", "build"]
+      launcher: javascript-manager
+    app_start:
+      default_host: localhost
+      default_port: 5173
+      argv: ["vite", "dev"]
+      launcher: javascript-manager
+      when: *standalone_web_package
+
+- id: react-router
+  ecosystem: javascript
+  match:
+    some:
+    - file: "react-router.config.{js,ts}"
+    - file: package.json
+      field: [dependencies, "@react-router/dev"]
+    - file: package.json
+      field: [devDependencies, "@react-router/dev"]
+  sources:
+  - "https://reactrouter.com/api/other-api/dev"
+  - "https://reactrouter.com/api/other-api/dev"
+  - "https://github.com/vercel/vercel/blob/155eacfa16840e68ae54bc50ee72fc8e16733857/packages/frameworks/src/frameworks.ts"
+  commands:
+    build:
+      argv: ["react-router", "build"]
+      launcher: javascript-manager
+    app_start:
+      default_port: 5173
+      argv: ["react-router", "dev"]
+      launcher: javascript-manager
+      when: *standalone_web_package
+
+- id: tanstack-start
+  ecosystem: javascript
+  match:
+    some:
+    - file: package.json
+      field: [dependencies, "@tanstack/react-start"]
+    - file: package.json
+      field: [devDependencies, "@tanstack/react-start"]
+  sources:
+  - "https://tanstack.com/start/latest/docs/framework/react/hosting"
+  - "https://tanstack.com/start/latest/docs/framework/react/getting-started"
+  - "https://github.com/vercel/vercel/blob/155eacfa16840e68ae54bc50ee72fc8e16733857/packages/frameworks/src/frameworks.ts"
+  commands:
+    build:
+      argv: ["vite", "build"]
+      launcher: javascript-manager
+    app_start:
+      default_port: 5173
+      argv: ["vite", "dev"]
+      launcher: javascript-manager
+      when: *standalone_web_package
+
+- id: gatsby
+  ecosystem: javascript
+  match:
+    some:
+    - file: "gatsby-config.{js,ts,mjs}"
+    - file: package.json
+      field: [dependencies, gatsby]
+    - file: package.json
+      field: [devDependencies, gatsby]
+  sources:
+  - "https://www.gatsbyjs.com/docs/reference/gatsby-cli/"
+  - "https://www.gatsbyjs.com/docs/reference/gatsby-cli/#develop"
+  - "https://github.com/vercel/vercel/blob/155eacfa16840e68ae54bc50ee72fc8e16733857/packages/frameworks/src/frameworks.ts"
+  commands:
+    build:
+      argv: ["gatsby", "build"]
+      launcher: javascript-manager
+    app_start:
+      default_port: 8000
+      argv: ["gatsby", "develop"]
+      launcher: javascript-manager
+      when: *standalone_web_package
+
+- id: docusaurus
+  ecosystem: documentation
+  match:
+    some:
+    - file: "docusaurus.config.{js,ts,mjs}"
+    - file: package.json
+      field: [dependencies, "@docusaurus/core"]
+    - file: package.json
+      field: [devDependencies, "@docusaurus/core"]
+  sources:
+  - "https://docusaurus.io/docs/cli"
+  - "https://docusaurus.io/docs/cli#docusaurus-start"
+  - "https://github.com/vercel/vercel/blob/155eacfa16840e68ae54bc50ee72fc8e16733857/packages/frameworks/src/frameworks.ts"
+  commands:
+    build:
+      argv: ["docusaurus", "build"]
+      launcher: javascript-manager
+    app_start:
+      default_port: 3000
+      argv: ["docusaurus", "start"]
+      launcher: javascript-manager
+      when: *standalone_web_package
+
+- id: eleventy
+  ecosystem: documentation
+  match:
+    some:
+    - file: ".eleventy.{js,cjs,mjs}"
+    - file: package.json
+      field: [dependencies, "@11ty/eleventy"]
+    - file: package.json
+      field: [devDependencies, "@11ty/eleventy"]
+  sources:
+  - "https://www.11ty.dev/docs/usage/"
+  - "https://www.11ty.dev/docs/dev-server/"
+  - "https://github.com/vercel/vercel/blob/155eacfa16840e68ae54bc50ee72fc8e16733857/packages/frameworks/src/frameworks.ts"
+  commands:
+    build:
+      argv: ["eleventy"]
+      launcher: javascript-manager
+    app_start:
+      default_port: 8080
+      argv: ["eleventy", "--serve"]
+      launcher: javascript-manager
+      when: *standalone_web_package
+
+- id: webpack
+  ecosystem: javascript
+  match:
+    some:
+    - file: "webpack.config.{js,mjs,cjs,ts}"
+    - file: package.json
+      field: [dependencies, webpack]
+    - file: package.json
+      field: [devDependencies, webpack]
+  sources:
+  - "https://webpack.js.org/api/cli/"
+  - "https://webpack.js.org/configuration/dev-server/"
+  - "https://github.com/vercel/vercel/blob/155eacfa16840e68ae54bc50ee72fc8e16733857/packages/frameworks/src/frameworks.ts"
+  commands:
+    build:
+      argv: ["webpack"]
+      launcher: javascript-manager
+    app_start:
+      default_port: 8080
+      argv: ["webpack", "serve"]
+      launcher: javascript-manager
+      when: *standalone_web_package
+
+- id: remix
+  ecosystem: javascript
+  match:
+    some:
+    - file: "remix.config.{js,mjs,cjs}"
+    - file: package.json
+      field: [devDependencies, "@remix-run/dev"]
+  sources:
+  - "https://v2.remix.run/docs/other-api/dev/"
+  - "https://v2.remix.run/docs/other-api/dev/"
+  - "https://github.com/vercel/vercel/blob/155eacfa16840e68ae54bc50ee72fc8e16733857/packages/frameworks/src/frameworks.ts"
+  variants:
+  - id: classic
+    match:
+      file: "remix.config.{js,mjs,cjs}"
+    commands:
+      build:
+        argv: [remix, build]
+        launcher: javascript-manager
+      app_start:
+        argv: [remix, dev]
+        launcher: javascript-manager
+  commands:
+    build:
+      argv: [remix, "vite:build"]
+      launcher: javascript-manager
+    app_start:
+      default_port: 5173
+      argv: ["remix", "vite:dev"]
+      launcher: javascript-manager
+      when: *standalone_web_package
+
+- id: jekyll
+  ecosystem: documentation
+  match:
+    file: "{_config.yml,_config.yaml}"
+  when:
+    file: Gemfile.lock
+    matches: '(?m)^ +jekyll \('
+  sources:
+  - "https://jekyllrb.com/docs/usage/"
+  - "https://jekyllrb.com/docs/usage/"
+  - "https://github.com/vercel/vercel/blob/155eacfa16840e68ae54bc50ee72fc8e16733857/packages/frameworks/src/frameworks.ts"
+  commands:
+    build:
+      argv: ["bundle", "exec", "jekyll", "build"]
+    app_start:
+      default_port: 4000
+      argv: ["bundle", "exec", "jekyll", "serve"]
+
+- id: pelican
+  ecosystem: documentation
+  match:
+    file: "{pelicanconf.py,publishconf.py}"
+  sources:
+  - "https://docs.getpelican.com/en/latest/publish.html"
+  commands:
+    build:
+      argv: ["pelican", "content"]
+
+- id: zig-source
+  ecosystem: zig
+  match:
+    file: "*.zig"
+  sources:
+  - "https://ziglang.org/documentation/master/#Zig-Test"
+  commands:
+    test:
+      argv: [zig, test, "${source}"]
+      capture:
+        source:
+          file: "*.zig"
+
+- id: go-dep
+  ecosystem: go
+  match:
+    file: "Gopkg.toml"
+  sources:
+  - "https://golang.github.io/dep/docs/daily-dep.html"
+  - "https://github.com/github/codeql/blob/da92276d2923354ffac1e02e4c0a2fe5a7bb92d6/go/extractor/cli/go-autobuilder/go-autobuilder.go#L414-L418"
+  variants:
+  - id: locked
+    match:
+      file: Gopkg.lock
+    commands:
+      install:
+        argv: [dep, ensure, "-vendor-only"]
+  commands:
+    install:
+      argv: [dep, ensure]
+
+- id: glide
+  ecosystem: go
+  match:
+    file: "glide.yaml"
+  sources:
+  - "https://glide.sh/docs/commands/"
+  - "https://github.com/github/codeql/blob/da92276d2923354ffac1e02e4c0a2fe5a7bb92d6/go/extractor/cli/go-autobuilder/go-autobuilder.go#L422-L423"
+  commands:
+    install:
+      argv: ["glide", "install"]
+
+- id: ada
+  ecosystem: ada
+  match:
+    file: "*.gpr"
+  sources:
+  - "https://docs.adacore.com/gprbuild-docs/html/gprbuild_ug/building_with_gprbuild.html"
+  - "https://github.com/actions/starter-workflows/blob/e3c451d60f119b71caebf13c98ac45da6e15b4b7/ci/ada.yml#L24"
+  commands:
+    build:
+      argv: [gprbuild, "-P", "${project}", "-p"]
+      capture:
+        project:
+          file: "*.gpr"
+
+- id: elm
+  ecosystem: javascript
+  match:
+    file: "elm.json"
+  sources:
+  - "https://guide.elm-lang.org/install/elm.html"
+  - "https://github.com/rtfeldman/node-test-runner#readme"
+  commands:
+    build:
+      argv: [elm, make, "${entry}"]
+      capture:
+        entry:
+          file: src/Main.elm
+    test:
+      argv: [elm-test]
+
+- id: haxe
+  ecosystem: haxe
+  match:
+    file: "*.hxml"
+  sources:
+  - "https://haxe.org/manual/compiler-usage-hxml.html"
+  - "https://lib.haxe.org/documentation/using-haxelib/"
+  commands:
+    install:
+      argv: [haxelib, install, "${entry}"]
+      capture:
+        entry:
+          file: "*.hxml"
+    build:
+      argv: [haxe, "${entry}"]
+      capture:
+        entry:
+          file: "*.hxml"
+
+- id: smalltalk
+  ecosystem: smalltalk
+  match:
+    file: ".smalltalk.ston"
+  sources:
+  - "https://github.com/hpi-swa/smalltalkCI#usage"
+  - "https://github.com/travis-ci/travis-build/blob/370b4fee92354aeec39c083d74d33f257d61be43/lib/travis/build/script/smalltalk.rb#L70"
+  commands:
+    test:
+      argv: ["smalltalkci"]
+
+- id: carthage
+  ecosystem: swift
+  match:
+    file: "{Cartfile,Cartfile.resolved}"
+  sources:
+  - "https://github.com/Carthage/Carthage#quick-start"
+  - "https://github.com/renovatebot/renovate/blob/ae534ed7941fe42efedd11f3a8d8416734e5431b/lib/modules/manager/carthage/index.ts"
+  commands:
+    install:
+      argv: ["carthage", "bootstrap", "--use-xcframeworks"]
+
+- id: mint
+  ecosystem: swift
+  match:
+    file: "Mintfile"
+  sources:
+  - "https://github.com/yonaskolb/Mint#mintfile"
+  - "https://github.com/renovatebot/renovate/blob/ae534ed7941fe42efedd11f3a8d8416734e5431b/lib/modules/manager/mint/index.ts"
+  commands:
+    install:
+      argv: ["mint", "bootstrap"]
+
+- id: paket
+  ecosystem: dotnet
+  match:
+    file: "paket.dependencies"
+  sources:
+  - "https://fsprojects.github.io/Paket/paket-restore.html"
+  - "https://github.com/renovatebot/renovate/blob/ae534ed7941fe42efedd11f3a8d8416734e5431b/lib/modules/manager/paket/index.ts"
+  commands:
+    install:
+      argv: ["dotnet", "paket", "restore"]
+
+- id: jsonnet-bundler
+  ecosystem: orchestration
+  match:
+    file: "jsonnetfile.json"
+  sources:
+  - "https://github.com/jsonnet-bundler/jsonnet-bundler#usage"
+  - "https://github.com/renovatebot/renovate/blob/ae534ed7941fe42efedd11f3a8d8416734e5431b/lib/modules/manager/jsonnet-bundler/index.ts"
+  commands:
+    install:
+      argv: ["jb", "install"]
+
+- id: r10k
+  ecosystem: charts
+  match:
+    file: "Puppetfile"
+  sources:
+  - "https://github.com/puppetlabs/r10k/blob/main/doc/puppetfile/README.mkd"
+  - "https://github.com/renovatebot/renovate/blob/ae534ed7941fe42efedd11f3a8d8416734e5431b/lib/modules/manager/puppet/index.ts"
+  commands:
+    install:
+      argv: ["r10k", "puppetfile", "install"]
+
+- id: opentofu
+  ecosystem: terraform
+  match:
+    file: "*.tofu"
+  sources:
+  - "https://opentofu.org/docs/cli/commands/init/"
+  - "https://opentofu.org/docs/cli/commands/validate/"
+  - "https://opentofu.org/docs/cli/commands/test/"
+  - "https://github.com/renovatebot/renovate/blob/ae534ed7941fe42efedd11f3a8d8416734e5431b/lib/modules/manager/terraform/index.ts"
+  commands:
+    install:
+      argv: ["tofu", "init", "-backend=false"]
+    test:
+      argv: ["tofu", "test"]
+    lint:
+      argv: ["tofu", "validate"]
+
+- id: xcodegen
+  ecosystem: swift
+  match:
+    file: "{project.yml,project.yaml}"
+    field: [targets]
+  sources:
+  - "https://github.com/yonaskolb/XcodeGen#usage"
+  - "https://github.com/renovatebot/renovate/blob/ae534ed7941fe42efedd11f3a8d8416734e5431b/lib/modules/manager/xcodegen/index.ts"
+  commands:
+    install:
+      argv: ["xcodegen", "generate"]
+
+- id: batect
+  ecosystem: orchestration
+  match:
+    file: "batect.yml"
+  sources:
+  - "https://batect.dev/docs/reference/config/tasks/"
+  - "https://github.com/renovatebot/renovate/blob/ae534ed7941fe42efedd11f3a8d8416734e5431b/lib/modules/manager/batect/index.ts"
+  when:
+    file: batect
+  commands:
+    build:
+      origin: declared
+      argv: [./batect, build]
+      when:
+        file: batect.yml
+        field: [tasks, build]
+    test:
+      origin: declared
+      argv: [./batect, test]
+      when:
+        file: batect.yml
+        field: [tasks, test]
+    lint:
+      origin: declared
+      argv: [./batect, lint]
+      when:
+        file: batect.yml
+        field: [tasks, lint]
+
+- id: fastlane
+  ecosystem: orchestration
+  match:
+    some:
+    - file: fastlane/Fastfile
+    - file: Fastfile
+  sources:
+  - "https://docs.fastlane.tools/advanced/lanes/"
+  - "https://github.com/bitrise-io/bitrise-init/blob/213241370aabacff724c897e7244c545787910ca/scanners/fastlane/utility.go#L18-L87"
+  commands:
+    build:
+      origin: declared
+      argv: [fastlane, build]
+      when:
+        some:
+        - file: fastlane/Fastfile
+          matches: '(?m)^lane\s+:build\s+do'
+        - file: Fastfile
+          matches: '(?m)^lane\s+:build\s+do'
+    test:
+      origin: declared
+      argv: [fastlane, test]
+      when:
+        some:
+        - file: fastlane/Fastfile
+          matches: '(?m)^lane\s+:test\s+do'
+        - file: Fastfile
+          matches: '(?m)^lane\s+:test\s+do'
+
+- id: ansible-galaxy
+  ecosystem: charts
+  match:
+    some:
+    - file: "{requirements.yml,requirements.yaml}"
+      field: [roles]
+    - file: "{requirements.yml,requirements.yaml}"
+      field: [collections]
+  sources:
+  - "https://docs.ansible.com/ansible/latest/galaxy/user_guide.html"
+  - "https://github.com/renovatebot/renovate/blob/ae534ed7941fe42efedd11f3a8d8416734e5431b/lib/modules/manager/ansible-galaxy/index.ts"
+  commands:
+    install:
+      argv: [ansible-galaxy, install, "-r", "${manifest}"]
+      capture:
+        manifest:
+          file: "{requirements.yml,requirements.yaml}"
+
+- id: eslint
+  ecosystem: javascript
+  match:
+    some:
+    - file: "{eslint.config.js,eslint.config.mjs,eslint.config.cjs,eslint.config.ts,.eslintrc,.eslintrc.js,.eslintrc.cjs,.eslintrc.json,.eslintrc.yaml,.eslintrc.yml}"
+    - file: package.json
+      field: ["devDependencies", "eslint"]
+    - file: package.json
+      field: ["dependencies", "eslint"]
+  sources:
+  - "https://eslint.org/docs/latest/use/command-line-interface"
+  - "https://github.com/trunk-io/plugins/blob/98f3a4ee57b84aadd0d1878f5cb47e37a082069b/linters/eslint/plugin.yaml#L18"
+  commands:
+    lint:
+      argv: ["eslint", "."]
+      launcher: javascript-manager
+
+- id: biome
+  ecosystem: javascript
+  match:
+    some:
+    - file: "{biome.json,biome.jsonc}"
+    - file: package.json
+      field: ["devDependencies", "@biomejs/biome"]
+    - file: package.json
+      field: ["dependencies", "@biomejs/biome"]
+  sources:
+  - "https://biomejs.dev/reference/cli/#biome-lint"
+  - "https://github.com/trunk-io/plugins/blob/98f3a4ee57b84aadd0d1878f5cb47e37a082069b/linters/biome/plugin.yaml#L48"
+  commands:
+    lint:
+      argv: [biome, lint, "."]
+      launcher: javascript-manager
+
+- id: oxlint
+  ecosystem: javascript
+  match:
+    some:
+    - file: "{.oxlintrc.json,.oxlintrc.jsonc,oxlint.config.ts,oxlint.config.mts}"
+    - file: package.json
+      field: ["devDependencies", "oxlint"]
+    - file: package.json
+      field: ["dependencies", "oxlint"]
+  sources:
+  - "https://oxc.rs/docs/guide/usage/linter/cli.html"
+  - "https://github.com/trunk-io/plugins/blob/98f3a4ee57b84aadd0d1878f5cb47e37a082069b/linters/oxlint/plugin.yaml#L37"
+  commands:
+    lint:
+      argv: ["oxlint"]
+      launcher: javascript-manager
+
+- id: stylelint
+  ecosystem: javascript
+  match:
+    some:
+    - file: "{.stylelintrc,.stylelintrc.json,.stylelintrc.yml,.stylelintrc.yaml,.stylelintrc.js,stylelint.config.js,stylelint.config.mjs,stylelint.config.cjs}"
+    - file: package.json
+      field: ["devDependencies", "stylelint"]
+    - file: package.json
+      field: ["dependencies", "stylelint"]
+  sources:
+  - "https://stylelint.io/user-guide/cli/"
+  - "https://github.com/trunk-io/plugins/blob/98f3a4ee57b84aadd0d1878f5cb47e37a082069b/linters/stylelint/plugin.yaml#L34"
+  commands:
+    lint:
+      argv: ["stylelint", "**/*.{css,scss}"]
+      launcher: javascript-manager
+
+- id: ruff
+  ecosystem: python
+  match:
+    some:
+    - file: "{ruff.toml,.ruff.toml}"
+    - file: pyproject.toml
+      field: [tool, ruff]
+  sources:
+  - "https://docs.astral.sh/ruff/linter/"
+  - "https://github.com/trunk-io/plugins/blob/98f3a4ee57b84aadd0d1878f5cb47e37a082069b/linters/ruff/plugin.yaml#L68"
+  commands:
+    lint:
+      argv: ["ruff", "check", "."]
+
+- id: flake8
+  ecosystem: python
+  match:
+    some:
+    - file: .flake8
+  sources:
+  - "https://flake8.pycqa.org/en/latest/user/invocation.html"
+  - "https://github.com/trunk-io/plugins/blob/98f3a4ee57b84aadd0d1878f5cb47e37a082069b/linters/flake8/plugin.yaml#L26"
+  commands:
+    lint:
+      argv: ["flake8"]
+
+- id: pylint
+  ecosystem: python
+  match:
+    some:
+    - file: "{pylintrc,.pylintrc}"
+    - file: pyproject.toml
+      field: [tool, pylint]
+  sources:
+  - "https://pylint.readthedocs.io/en/latest/user_guide/usage/run.html"
+  - "https://github.com/trunk-io/plugins/blob/98f3a4ee57b84aadd0d1878f5cb47e37a082069b/linters/pylint/plugin.yaml#L24"
+  commands:
+    lint:
+      argv: ["pylint", "--recursive=y", "."]
+
+- id: standard-js
+  ecosystem: javascript
+  match:
+    some:
+    - file: package.json
+      field: [devDependencies, standard]
+    - file: package.json
+      field: [standard]
+  sources:
+  - "https://standardjs.com/#usage"
+  - "https://github.com/oxsecurity/megalinter/blob/6aae8ebd172753fb03a204d6b79230bdaa725279/megalinter/descriptors/javascript.megalinter-descriptor.yml#L258"
+  commands:
+    lint:
+      argv: ["standard"]
+      launcher: javascript-manager
+
+- id: golangci-lint
+  ecosystem: go
+  match:
+    file: "{.golangci.json,.golangci.toml,.golangci.yaml,.golangci.yml}"
+  sources:
+  - "https://golangci-lint.run/docs/welcome/quick-start/"
+  - "https://github.com/heroku/heroku-buildpack-go/blob/2ea11639a747a21e5080a7f48c30bae6f6db2c94/bin/test#L49-L51"
+  - "https://github.com/trunk-io/plugins/blob/98f3a4ee57b84aadd0d1878f5cb47e37a082069b/linters/golangci-lint/plugin.yaml#L58"
+  commands:
+    lint:
+      argv: ["golangci-lint", "run"]
+
+- id: markdownlint-cli2
+  ecosystem: auxiliary
+  match:
+    file: "{.markdownlint-cli2.jsonc,.markdownlint-cli2.yaml,.markdownlint-cli2.cjs,.markdownlint-cli2.mjs}"
+  sources:
+  - "https://github.com/DavidAnson/markdownlint-cli2#command-line"
+  - "https://github.com/trunk-io/plugins/blob/98f3a4ee57b84aadd0d1878f5cb47e37a082069b/linters/markdownlint-cli2/plugin.yaml#L28"
+  commands:
+    lint:
+      argv: ["markdownlint-cli2", "**/*.md", "#node_modules"]
+      launcher: javascript-manager
+
+- id: markdownlint
+  ecosystem: auxiliary
+  match:
+    file: "{.markdownlint.json,.markdownlint.yaml,.markdownlint.yml,.markdownlintrc}"
+  sources:
+  - "https://github.com/igorshubovych/markdownlint-cli#usage"
+  - "https://github.com/trunk-io/plugins/blob/98f3a4ee57b84aadd0d1878f5cb47e37a082069b/linters/markdownlint/plugin.yaml#L23"
+  commands:
+    lint:
+      argv: ["markdownlint", "."]
+      launcher: javascript-manager
+
+- id: rubocop
+  ecosystem: ruby
+  match:
+    file: "{.rubocop.yml,.rubocop.yaml}"
+  sources:
+  - "https://docs.rubocop.org/rubocop/usage/cli_reference.html"
+  - "https://github.com/trunk-io/plugins/blob/98f3a4ee57b84aadd0d1878f5cb47e37a082069b/linters/rubocop/plugin.yaml#L7"
+  commands:
+    lint:
+      argv: ["rubocop"]
+
+- id: standardrb
+  ecosystem: ruby
+  match:
+    file: ".standard.yml"
+  sources:
+  - "https://github.com/standardrb/standard#usage"
+  - "https://github.com/trunk-io/plugins/blob/98f3a4ee57b84aadd0d1878f5cb47e37a082069b/linters/standardrb/plugin.yaml#L29"
+  commands:
+    lint:
+      argv: ["standardrb"]
+
+- id: swiftlint
+  ecosystem: swift
+  match:
+    file: "{.swiftlint.yml,.swiftlint.yaml,.swiftlint}"
+  sources:
+  - "https://github.com/realm/SwiftLint#command-line"
+  - "https://github.com/trunk-io/plugins/blob/98f3a4ee57b84aadd0d1878f5cb47e37a082069b/linters/swiftlint/plugin.yaml#L33"
+  commands:
+    lint:
+      argv: ["swiftlint", "lint"]
+
+- id: yamllint
+  ecosystem: auxiliary
+  match:
+    file: "{.yamllint,.yamllint.yaml,.yamllint.yml}"
+  sources:
+  - "https://yamllint.readthedocs.io/en/stable/quickstart.html"
+  - "https://github.com/trunk-io/plugins/blob/98f3a4ee57b84aadd0d1878f5cb47e37a082069b/linters/yamllint/plugin.yaml#L23"
+  commands:
+    lint:
+      argv: ["yamllint", "."]
+
+- id: sqlfluff
+  ecosystem: query
+  match:
+    file: ".sqlfluff"
+  sources:
+  - "https://docs.sqlfluff.com/en/stable/reference/cli.html"
+  - "https://github.com/trunk-io/plugins/blob/98f3a4ee57b84aadd0d1878f5cb47e37a082069b/linters/sqlfluff/plugin.yaml#L16"
+  commands:
+    lint:
+      argv: ["sqlfluff", "lint", "."]
+
+- id: tflint
+  ecosystem: terraform
+  match:
+    file: ".tflint.hcl"
+  sources:
+  - "https://github.com/terraform-linters/tflint#usage"
+  - "https://github.com/trunk-io/plugins/blob/98f3a4ee57b84aadd0d1878f5cb47e37a082069b/linters/tflint/plugin.yaml#L48"
+  commands:
+    lint:
+      argv: ["tflint", "--recursive"]
+
+- id: vale
+  ecosystem: auxiliary
+  match:
+    file: ".vale.ini"
+  sources:
+  - "https://vale.sh/docs/cli/"
+  - "https://github.com/trunk-io/plugins/blob/98f3a4ee57b84aadd0d1878f5cb47e37a082069b/linters/vale/plugin.yaml#L44"
+  commands:
+    lint:
+      argv: ["vale", "."]
+
+- id: ansible-lint
+  ecosystem: charts
+  match:
+    file: "{.ansible-lint,.ansible-lint.yml,.ansible-lint.yaml}"
+  sources:
+  - "https://docs.ansible.com/projects/lint/usage/"
+  - "https://github.com/trunk-io/plugins/blob/98f3a4ee57b84aadd0d1878f5cb47e37a082069b/linters/ansible-lint/plugin.yaml#L37"
+  commands:
+    lint:
+      argv: ["ansible-lint"]
+
+- id: buf
+  ecosystem: proto
+  match:
+    file: "buf.yaml"
+  sources:
+  - "https://buf.build/docs/lint/"
+  - "https://github.com/trunk-io/plugins/blob/98f3a4ee57b84aadd0d1878f5cb47e37a082069b/linters/buf/plugin.yaml#L34"
+  commands:
+    lint:
+      argv: ["buf", "lint"]
+
+- id: codespell
+  ecosystem: auxiliary
+  match:
+    file: ".codespellrc"
+  sources:
+  - "https://github.com/codespell-project/codespell#usage"
+  - "https://github.com/trunk-io/plugins/blob/98f3a4ee57b84aadd0d1878f5cb47e37a082069b/linters/codespell/plugin.yaml#L13"
+  commands:
+    lint:
+      argv: ["codespell"]
+
+- id: remark-lint
+  ecosystem: auxiliary
+  match:
+    file: "{.remarkrc,.remarkrc.json,.remarkrc.js,.remarkrc.cjs,.remarkrc.mjs,.remarkrc.yml,.remarkrc.yaml}"
+  sources:
+  - "https://github.com/remarkjs/remark-lint"
+  - "https://github.com/trunk-io/plugins/blob/98f3a4ee57b84aadd0d1878f5cb47e37a082069b/linters/remark-lint/plugin.yaml#L16"
+  commands:
+    lint:
+      argv: ["remark", ".", "--frail"]
+      launcher: javascript-manager
+
+- id: djlint
+  ecosystem: auxiliary
+  match:
+    file: ".djlintrc"
+  sources:
+  - "https://www.djlint.com/docs/getting-started/"
+  - "https://github.com/trunk-io/plugins/blob/98f3a4ee57b84aadd0d1878f5cb47e37a082069b/linters/djlint/plugin.yaml#L32"
+  commands:
+    lint:
+      argv: ["djlint", ".", "--lint"]
+
+- id: zizmor
+  ecosystem: auxiliary
+  match:
+    file: "{zizmor.yml,zizmor.yaml}"
+  sources:
+  - "https://docs.zizmor.sh/usage/"
+  - "https://github.com/trunk-io/plugins/blob/98f3a4ee57b84aadd0d1878f5cb47e37a082069b/linters/zizmor/plugin.yaml#L23"
+  commands:
+    lint:
+      argv: ["zizmor", "."]
+
+- id: rumdl
+  ecosystem: auxiliary
+  match:
+    file: "{.rumdl.toml,rumdl.toml}"
+  sources:
+  - "https://github.com/rvben/rumdl#quick-start"
+  - "https://github.com/trunk-io/plugins/blob/98f3a4ee57b84aadd0d1878f5cb47e37a082069b/linters/rumdl/plugin.yaml#L47"
+  commands:
+    lint:
+      argv: ["rumdl", "check", "."]
+
+- id: ls-lint
+  ecosystem: auxiliary
+  match:
+    file: "{.ls-lint.yml,.ls-lint.yaml}"
+  sources:
+  - "https://ls-lint.org/2.3/getting-started/introduction.html"
+  - "https://github.com/trunk-io/plugins/blob/98f3a4ee57b84aadd0d1878f5cb47e37a082069b/linters/ls-lint/plugin.yaml#L22"
+  commands:
+    lint:
+      argv: ["ls-lint"]
+
+- id: typos
+  ecosystem: auxiliary
+  match:
+    file: "{typos.toml,_typos.toml,.typos.toml}"
+  sources:
+  - "https://github.com/crate-ci/typos#getting-started"
+  - "https://github.com/oxsecurity/megalinter/blob/6aae8ebd172753fb03a204d6b79230bdaa725279/megalinter/descriptors/spell.megalinter-descriptor.yml#L587"
+  commands:
+    lint:
+      argv: ["typos"]
+
+- id: clj-kondo
+  ecosystem: jvm
+  match:
+    file: ".clj-kondo/config.edn"
+  sources:
+  - "https://cljdoc.org/d/clj-kondo/clj-kondo/CURRENT/doc/readme"
+  - "https://github.com/oxsecurity/megalinter/blob/6aae8ebd172753fb03a204d6b79230bdaa725279/megalinter/descriptors/clojure.megalinter-descriptor.yml#L18"
+  commands:
+    lint:
+      argv: ["clj-kondo", "--lint", "src", "test"]
+
+- id: cppcheck
+  ecosystem: native
+  match:
+    file: "compile_commands.json"
+  sources:
+  - "https://cppcheck.sourceforge.io/manual.html"
+  - "https://github.com/oxsecurity/megalinter/blob/6aae8ebd172753fb03a204d6b79230bdaa725279/megalinter/descriptors/c.megalinter-descriptor.yml#L16"
+  commands:
+    lint:
+      argv: ["cppcheck", "--project=compile_commands.json"]
+
+- id: cpplint
+  ecosystem: native
+  match:
+    file: "CPPLINT.cfg"
+  sources:
+  - "https://github.com/cpplint/cpplint#usage"
+  - "https://github.com/oxsecurity/megalinter/blob/6aae8ebd172753fb03a204d6b79230bdaa725279/megalinter/descriptors/c.megalinter-descriptor.yml#L40"
+  commands:
+    lint:
+      argv: ["cpplint", "--recursive", "."]
+
+- id: luacheck
+  ecosystem: lua
+  match:
+    file: ".luacheckrc"
+  sources:
+  - "https://luacheck.readthedocs.io/en/stable/cli.html"
+  - "https://github.com/oxsecurity/megalinter/blob/6aae8ebd172753fb03a204d6b79230bdaa725279/megalinter/descriptors/lua.megalinter-descriptor.yml#L12"
+  commands:
+    lint:
+      argv: ["luacheck", "."]
+
+- id: lintr
+  ecosystem: r
+  match:
+    file: ".lintr"
+  sources:
+  - "https://lintr.r-lib.org/reference/lint.html"
+  - "https://github.com/oxsecurity/megalinter/blob/6aae8ebd172753fb03a204d6b79230bdaa725279/megalinter/descriptors/r.megalinter-descriptor.yml#L12"
+  commands:
+    lint:
+      argv: ["Rscript", "-e", "if (length(lintr::lint_package())) quit(status = 1L)"]
+
+- id: protolint
+  ecosystem: proto
+  match:
+    file: "{.protolint.yml,.protolint.yaml,.protolintrc.yml}"
+  sources:
+  - "https://github.com/yoheimuta/protolint#usage"
+  - "https://github.com/oxsecurity/megalinter/blob/6aae8ebd172753fb03a204d6b79230bdaa725279/megalinter/descriptors/protobuf.megalinter-descriptor.yml#L11"
+  commands:
+    lint:
+      argv: ["protolint", "lint", "."]
+
+- id: revive
+  ecosystem: go
+  match:
+    file: "revive.toml"
+  sources:
+  - "https://github.com/mgechev/revive#usage"
+  - "https://github.com/oxsecurity/megalinter/blob/6aae8ebd172753fb03a204d6b79230bdaa725279/megalinter/descriptors/go.megalinter-descriptor.yml#L193"
+  commands:
+    lint:
+      argv: ["revive", "./..."]
+
+- id: robocop
+  ecosystem: robot
+  match:
+    file: "robocop.toml"
+  sources:
+  - "https://robocop.readthedocs.io/en/latest/"
+  - "https://github.com/oxsecurity/megalinter/blob/6aae8ebd172753fb03a204d6b79230bdaa725279/megalinter/descriptors/robotframework.megalinter-descriptor.yml#L9"
+  commands:
+    lint:
+      argv: ["robocop", "check"]
+
+- id: gherkin-lint
+  ecosystem: auxiliary
+  match:
+    file: "{.gherkin-lintrc,.gherkin-lintrc.json}"
+  sources:
+  - "https://github.com/gherkin-lint/gherkin-lint#usage"
+  - "https://github.com/oxsecurity/megalinter/blob/6aae8ebd172753fb03a204d6b79230bdaa725279/megalinter/descriptors/gherkin.megalinter-descriptor.yml#L14"
+  commands:
+    lint:
+      argv: ["gherkin-lint"]
+      launcher: javascript-manager
+
+- id: textlint
+  ecosystem: auxiliary
+  match:
+    file: "{.textlintrc,.textlintrc.json,.textlintrc.yml,.textlintrc.yaml}"
+  sources:
+  - "https://textlint.org/docs/cli/"
+  - "https://github.com/super-linter/super-linter/blob/2ceff9bf7a7d19b102e71af6206fb0fd879f942e/lib/functions/linterCommands.sh#L216"
+  commands:
+    lint:
+      argv: ["textlint", "."]
+      launcher: javascript-manager
+
+- id: snakemake-lint
+  ecosystem: orchestration
+  match:
+    file: "Snakefile"
+  sources:
+  - "https://snakemake.readthedocs.io/en/stable/snakefiles/best_practices.html"
+  - "https://github.com/super-linter/super-linter/blob/2ceff9bf7a7d19b102e71af6206fb0fd879f942e/lib/functions/linterCommands.sh#L267"
+  commands:
+    lint:
+      argv: ["snakemake", "--lint"]
+
+- id: phpcs
+  ecosystem: php
+  match:
+    file: "{phpcs.xml,phpcs.xml.dist,.phpcs.xml,.phpcs.xml.dist}"
+  sources:
+  - "https://github.com/PHPCSStandards/PHP_CodeSniffer/wiki/Usage"
+  - "https://github.com/oxsecurity/megalinter/blob/6aae8ebd172753fb03a204d6b79230bdaa725279/megalinter/descriptors/php.megalinter-descriptor.yml#L37"
+  commands:
+    lint:
+      argv: [phpcs, .]
+
+- id: groovylint
+  ecosystem: jvm
+  match:
+    file: ".groovylintrc.json"
+  sources:
+  - "https://github.com/nvuillam/npm-groovy-lint#usage"
+  - "https://github.com/oxsecurity/megalinter/blob/6aae8ebd172753fb03a204d6b79230bdaa725279/megalinter/descriptors/groovy.megalinter-descriptor.yml#L17"
+  commands:
+    lint:
+      argv: ["npm-groovy-lint"]
+      launcher: javascript-manager
+
+- id: editorconfig-checker
+  ecosystem: auxiliary
+  match:
+    file: ".ecrc"
+  sources:
+  - "https://github.com/editorconfig-checker/editorconfig-checker#usage"
+  - "https://github.com/oxsecurity/megalinter/blob/6aae8ebd172753fb03a204d6b79230bdaa725279/megalinter/descriptors/editorconfig.megalinter-descriptor.yml#L9"
+  commands:
+    lint:
+      argv: ["editorconfig-checker"]
+
+- id: scalafix
+  ecosystem: jvm
+  match:
+    file: ".scalafix.conf"
+  sources:
+  - "https://scalacenter.github.io/scalafix/docs/users/installation.html"
+  - "https://github.com/oxsecurity/megalinter/blob/6aae8ebd172753fb03a204d6b79230bdaa725279/megalinter/descriptors/scala.megalinter-descriptor.yml#L19"
+  commands:
+    lint:
+      argv: ["sbt", "scalafixAll --check"]
+
+- id: credo
+  ecosystem: elixir
+  match:
+    file: ".credo.exs"
+  sources:
+  - "https://hexdocs.pm/credo/Mix.Tasks.Credo.html"
+  - "https://github.com/oxsecurity/megalinter/blob/6aae8ebd172753fb03a204d6b79230bdaa725279/megalinter/descriptors/elixir.megalinter-descriptor.yml"
+  commands:
+    lint:
+      argv: ["mix", "credo"]
+
+- id: actionlint
+  ecosystem: auxiliary
+  match:
+    some:
+    - file: ".github/actionlint.{yaml,yml}"
+    - file: ".github/workflows/*.{yaml,yml}"
+  sources:
+  - "https://github.com/rhysd/actionlint/blob/main/docs/usage.md"
+  - "https://github.com/trunk-io/plugins/blob/98f3a4ee57b84aadd0d1878f5cb47e37a082069b/linters/actionlint/plugin.yaml#L38"
+  commands:
+    lint:
+      argv: ["actionlint"]
+
+- id: pre-commit
+  ecosystem: orchestration
+  match:
+    file: .pre-commit-config.yaml
+    field: [repos]
+  sources:
+  - "https://pre-commit.com/#usage"
+  - "https://github.com/super-linter/super-linter/blob/2ceff9bf7a7d19b102e71af6206fb0fd879f942e/lib/functions/linterCommands.sh#L231"
+  commands:
+    lint:
+      origin: declared
+      argv: ["pre-commit", "run", "--all-files"]
+
+- id: ktlint
+  ecosystem: jvm
+  match:
+    file: .editorconfig
+    matches: '(?m)^ktlint_.*='
+  sources:
+  - "https://github.com/pinterest/ktlint#quick-start"
+  - "https://github.com/trunk-io/plugins/blob/98f3a4ee57b84aadd0d1878f5cb47e37a082069b/linters/ktlint/plugin.yaml#L42"
+  commands:
+    lint:
+      argv: ["ktlint"]
+
+- id: detekt
+  ecosystem: jvm
+  match:
+    some:
+    - file: "{.detekt.yml,.detekt.yaml,detekt.yml,detekt.yaml}"
+    - file: "config/detekt/{detekt.yml,detekt.yaml}"
+  sources:
+  - "https://detekt.dev/docs/gettingstarted/cli/"
+  - "https://github.com/trunk-io/plugins/blob/98f3a4ee57b84aadd0d1878f5cb47e37a082069b/linters/detekt/plugin.yaml#L35"
+  commands:
+    lint:
+      argv: ["detekt", "--input", "."]
+
+- id: hadolint
+  ecosystem: auxiliary
+  match:
+    file: "{.hadolint.yml,.hadolint.yaml}"
+  sources:
+  - "https://github.com/hadolint/hadolint#cli"
+  - "https://github.com/trunk-io/plugins/blob/98f3a4ee57b84aadd0d1878f5cb47e37a082069b/linters/hadolint/plugin.yaml#L63"
+  when:
+    file: Dockerfile
+  commands:
+    lint:
+      argv: ["hadolint", "Dockerfile"]
+
+- id: psscriptanalyzer
+  ecosystem: powershell
+  match:
+    file: "PSScriptAnalyzerSettings.psd1"
+  sources:
+  - "https://learn.microsoft.com/en-us/powershell/module/psscriptanalyzer/invoke-scriptanalyzer?view=ps-modules"
+  - "https://github.com/trunk-io/plugins/blob/98f3a4ee57b84aadd0d1878f5cb47e37a082069b/linters/psscriptanalyzer/plugin.yaml#L61"
+  commands:
+    lint:
+      argv: ["pwsh", "-NoProfile", "-Command", "Invoke-ScriptAnalyzer -Path . -Recurse -Settings PSScriptAnalyzerSettings.psd1 -EnableExit"]
+
+- id: deno-lint-task
+  ecosystem: javascript
+  match:
+    some:
+    - file: "{deno.json,deno.jsonc}"
+      field: [tasks, lint]
+      matches: "\\S"
+    - file: "{deno.json,deno.jsonc}"
+      field: [tasks, lint, command]
+      matches: "\\S"
+    - file: "{deno.json,deno.jsonc}"
+      field: [tasks, lint, dependencies]
+  sources:
+  - "https://docs.deno.com/runtime/fundamentals/task/"
+  commands:
+    lint:
+      origin: declared
+      argv: [deno, task, lint]
+
+- id: blitz
+  ecosystem: javascript
+  match:
+    some:
+    - file: package.json
+      field: ["dependencies", "blitz"]
+    - file: package.json
+      field: ["devDependencies", "blitz"]
+  sources:
+  - "https://blitzjs.com/docs/cli-build"
+  - "https://github.com/vercel/vercel/blob/155eacfa16840e68ae54bc50ee72fc8e16733857/packages/frameworks/src/frameworks.ts"
+  - "https://blitzjs.com/docs/cli-dev"
+  commands:
+    build:
+      argv: ["blitz", "build"]
+      launcher: javascript-manager
+    app_start:
+      default_port: 3000
+      argv: ["blitz", "dev"]
+      launcher: javascript-manager
+      when: *standalone_web_package
+
+- id: hexo
+  ecosystem: documentation
+  match:
+    some:
+    - file: package.json
+      field: ["dependencies", "hexo"]
+    - file: package.json
+      field: ["devDependencies", "hexo"]
+  sources:
+  - "https://hexo.io/docs/commands"
+  - "https://hexo.io/docs/server"
+  - "https://github.com/vercel/vercel/blob/155eacfa16840e68ae54bc50ee72fc8e16733857/packages/frameworks/src/frameworks.ts"
+  commands:
+    build:
+      argv: ["hexo", "generate"]
+      launcher: javascript-manager
+    app_start:
+      default_port: 4000
+      argv: ["hexo", "server"]
+      launcher: javascript-manager
+
+- id: preact-cli
+  ecosystem: javascript
+  match:
+    some:
+    - file: package.json
+      field: ["dependencies", "preact-cli"]
+    - file: package.json
+      field: ["devDependencies", "preact-cli"]
+  sources:
+  - "https://preactjs.com/guide/v10/getting-started/"
+  - "https://github.com/vercel/vercel/blob/155eacfa16840e68ae54bc50ee72fc8e16733857/packages/frameworks/src/frameworks.ts"
+  commands:
+    build:
+      argv: ["preact", "build"]
+      launcher: javascript-manager
+
+- id: solidstart
+  ecosystem: javascript
+  match:
+    some:
+    - file: package.json
+      field: ["dependencies", "@solidjs/start"]
+    - file: package.json
+      field: ["devDependencies", "@solidjs/start"]
+  sources:
+  - "https://docs.solidjs.com/solid-start/getting-started"
+  - "https://github.com/vercel/vercel/blob/155eacfa16840e68ae54bc50ee72fc8e16733857/packages/frameworks/src/frameworks.ts"
+  - "https://docs.solidjs.com/solid-start/getting-started"
+  commands:
+    build:
+      argv: ["vinxi", "build"]
+      launcher: javascript-manager
+    app_start:
+      default_port: 3000
+      argv: ["vinxi", "dev"]
+      launcher: javascript-manager
+      when: *standalone_web_package
+
+- id: dojo-cli
+  ecosystem: javascript
+  match:
+    some:
+    - file: package.json
+      field: ["dependencies", "@dojo/cli-build-app"]
+    - file: package.json
+      field: ["devDependencies", "@dojo/cli-build-app"]
+  sources:
+  - "https://dojo.io/learn/creating-an-application/introduction"
+  - "https://github.com/vercel/vercel/blob/155eacfa16840e68ae54bc50ee72fc8e16733857/packages/frameworks/src/frameworks.ts"
+  commands:
+    build:
+      argv: ["dojo", "build", "app"]
+      launcher: javascript-manager
+
+- id: ember-cli
+  ecosystem: javascript
+  match:
+    some:
+    - file: package.json
+      field: ["dependencies", "ember-cli"]
+    - file: package.json
+      field: ["devDependencies", "ember-cli"]
+  sources:
+  - "https://cli.emberjs.com/release/basic-use/cli-commands/"
+  - "https://cli.emberjs.com/release/basic-use/cli-commands/"
+  - "https://github.com/vercel/vercel/blob/155eacfa16840e68ae54bc50ee72fc8e16733857/packages/frameworks/src/frameworks.ts"
+  commands:
+    build:
+      argv: ["ember", "build"]
+      launcher: javascript-manager
+    app_start:
+      default_port: 4200
+      argv: ["ember", "serve"]
+      launcher: javascript-manager
+      when: *standalone_web_package
+
+- id: vue-cli
+  ecosystem: javascript
+  match:
+    some:
+    - file: package.json
+      field: ["dependencies", "@vue/cli-service"]
+    - file: package.json
+      field: ["devDependencies", "@vue/cli-service"]
+  sources:
+  - "https://cli.vuejs.org/guide/cli-service.html"
+  - "https://cli.vuejs.org/guide/cli-service.html#vue-cli-service-serve"
+  - "https://github.com/vercel/vercel/blob/155eacfa16840e68ae54bc50ee72fc8e16733857/packages/frameworks/src/frameworks.ts"
+  commands:
+    build:
+      argv: ["vue-cli-service", "build"]
+      launcher: javascript-manager
+    app_start:
+      default_port: 8080
+      argv: ["vue-cli-service", "serve"]
+      launcher: javascript-manager
+      when: *standalone_web_package
+
+- id: scully
+  ecosystem: javascript
+  match:
+    some:
+    - file: package.json
+      field: ["dependencies", "@scullyio/scully"]
+    - file: package.json
+      field: ["devDependencies", "@scullyio/scully"]
+  sources:
+  - "https://scully.io/docs/learn/overview/"
+  - "https://github.com/vercel/vercel/blob/155eacfa16840e68ae54bc50ee72fc8e16733857/packages/frameworks/src/frameworks.ts"
+  commands:
+    build:
+      argv: ["scully"]
+      launcher: javascript-manager
+
+- id: ionic-cli
+  ecosystem: javascript
+  match:
+    some:
+    - file: package.json
+      field: ["dependencies", "@ionic/cli"]
+    - file: package.json
+      field: ["devDependencies", "@ionic/cli"]
+  sources:
+  - "https://ionicframework.com/docs/cli/commands/build"
+  - "https://github.com/vercel/vercel/blob/155eacfa16840e68ae54bc50ee72fc8e16733857/packages/frameworks/src/frameworks.ts"
+  - "https://ionicframework.com/docs/cli/commands/serve"
+  commands:
+    build:
+      argv: ["ionic", "build"]
+      launcher: javascript-manager
+    app_start:
+      default_port: 8100
+      argv: ["ionic", "serve"]
+      launcher: javascript-manager
+      when: *standalone_web_package
+
+- id: polymer-cli
+  ecosystem: javascript
+  match:
+    some:
+    - file: package.json
+      field: ["dependencies", "polymer-cli"]
+    - file: package.json
+      field: ["devDependencies", "polymer-cli"]
+  sources:
+  - "https://polymer-library.polymer-project.org/3.0/docs/tools/polymer-cli"
+  - "https://github.com/vercel/vercel/blob/155eacfa16840e68ae54bc50ee72fc8e16733857/packages/frameworks/src/frameworks.ts"
+  commands:
+    build:
+      argv: ["polymer", "build"]
+      launcher: javascript-manager
+
+- id: gridsome
+  ecosystem: javascript
+  match:
+    some:
+    - file: package.json
+      field: ["dependencies", "gridsome"]
+    - file: package.json
+      field: ["devDependencies", "gridsome"]
+  sources:
+  - "https://gridsome.org/docs/quick-start/"
+  - "https://github.com/vercel/vercel/blob/155eacfa16840e68ae54bc50ee72fc8e16733857/packages/frameworks/src/frameworks.ts"
+  - "https://gridsome.org/docs/quick-start/"
+  commands:
+    build:
+      argv: ["gridsome", "build"]
+      launcher: javascript-manager
+    app_start:
+      default_port: 8080
+      argv: ["gridsome", "develop"]
+      launcher: javascript-manager
+      when: *standalone_web_package
+
+- id: umi
+  ecosystem: javascript
+  match:
+    some:
+    - file: package.json
+      field: ["dependencies", "umi"]
+    - file: package.json
+      field: ["devDependencies", "umi"]
+  sources:
+  - "https://umijs.org/en-US/docs/api/commands"
+  - "https://github.com/vercel/vercel/blob/155eacfa16840e68ae54bc50ee72fc8e16733857/packages/frameworks/src/frameworks.ts"
+  - "https://umijs.org/en-US/docs/introduce/getting-started"
+  commands:
+    build:
+      argv: ["umi", "build"]
+      launcher: javascript-manager
+    app_start:
+      default_port: 8000
+      argv: ["umi", "dev"]
+      launcher: javascript-manager
+      when: *standalone_web_package
+
+- id: sapper
+  ecosystem: javascript
+  match:
+    some:
+    - file: package.json
+      field: ["dependencies", "sapper"]
+    - file: package.json
+      field: ["devDependencies", "sapper"]
+  sources:
+  - "https://sapper.svelte.dev/docs/"
+  - "https://github.com/vercel/vercel/blob/155eacfa16840e68ae54bc50ee72fc8e16733857/packages/frameworks/src/frameworks.ts"
+  - "https://sapper.svelte.dev/docs/"
+  commands:
+    build:
+      argv: ["sapper", "build"]
+      launcher: javascript-manager
+    app_start:
+      default_port: 3000
+      argv: ["sapper", "dev"]
+      launcher: javascript-manager
+      when: *standalone_web_package
+
+- id: saber
+  ecosystem: javascript
+  match:
+    some:
+    - file: package.json
+      field: ["dependencies", "saber"]
+    - file: package.json
+      field: ["devDependencies", "saber"]
+  sources:
+  - "https://saber.land/docs/commands.html"
+  - "https://github.com/vercel/vercel/blob/155eacfa16840e68ae54bc50ee72fc8e16733857/packages/frameworks/src/frameworks.ts"
+  commands:
+    build:
+      argv: ["saber", "build"]
+      launcher: javascript-manager
+
+- id: stencil
+  ecosystem: javascript
+  match:
+    some:
+    - file: package.json
+      field: ["dependencies", "@stencil/core"]
+    - file: package.json
+      field: ["devDependencies", "@stencil/core"]
+  sources:
+  - "https://stenciljs.com/docs/cli"
+  - "https://github.com/vercel/vercel/blob/155eacfa16840e68ae54bc50ee72fc8e16733857/packages/frameworks/src/frameworks.ts"
+  - "https://stenciljs.com/docs/dev-server"
+  commands:
+    build:
+      argv: ["stencil", "build"]
+      launcher: javascript-manager
+    app_start:
+      default_port: 3333
+      argv: ["stencil", "build", "--dev", "--watch", "--serve"]
+      launcher: javascript-manager
+      when: *standalone_web_package
+
+- id: redwood
+  ecosystem: javascript
+  match:
+    some:
+    - file: package.json
+      field: ["dependencies", "@redwoodjs/core"]
+    - file: package.json
+      field: ["devDependencies", "@redwoodjs/core"]
+  sources:
+  - "https://docs.redwoodjs.com/docs/cli-commands/"
+  - "https://github.com/vercel/vercel/blob/155eacfa16840e68ae54bc50ee72fc8e16733857/packages/frameworks/src/frameworks.ts"
+  - "https://docs.redwoodjs.com/docs/cli-commands/#dev"
+  commands:
+    build:
+      argv: ["yarn", "redwood", "build"]
+    app_start:
+      default_port: 8910
+      argv: ["yarn", "redwood", "dev"]
+      when: *standalone_web_package
+
+- id: brunch
+  ecosystem: documentation
+  match:
+    some:
+    - file: package.json
+      field: ["dependencies", "brunch"]
+    - file: package.json
+      field: ["devDependencies", "brunch"]
+  sources:
+  - "https://brunch.io/docs/commands"
+  - "https://github.com/vercel/vercel/blob/155eacfa16840e68ae54bc50ee72fc8e16733857/packages/frameworks/src/frameworks.ts"
+  commands:
+    build:
+      argv: ["brunch", "build"]
+      launcher: javascript-manager
+
+- id: vitepress
+  ecosystem: documentation
+  match:
+    some:
+    - file: package.json
+      field: ["dependencies", "vitepress"]
+    - file: package.json
+      field: ["devDependencies", "vitepress"]
+  sources:
+  - "https://vitepress.dev/reference/cli"
+  - "https://vitepress.dev/reference/cli#vitepress-dev"
+  - "https://github.com/vercel/vercel/blob/155eacfa16840e68ae54bc50ee72fc8e16733857/packages/frameworks/src/frameworks.ts"
+  commands:
+    build:
+      argv: ["vitepress", "build"]
+      launcher: javascript-manager
+    app_start:
+      default_port: 5173
+      argv: ["vitepress", "dev"]
+      launcher: javascript-manager
+      when: *standalone_web_package
+
+- id: vuepress
+  ecosystem: documentation
+  match:
+    some:
+    - file: package.json
+      field: ["dependencies", "vuepress"]
+    - file: package.json
+      field: ["devDependencies", "vuepress"]
+  sources:
+  - "https://vuepress.vuejs.org/reference/cli.html"
+  - "https://vuepress.vuejs.org/reference/cli.html"
+  - "https://github.com/vercel/vercel/blob/155eacfa16840e68ae54bc50ee72fc8e16733857/packages/frameworks/src/frameworks.ts"
+  commands:
+    build:
+      argv: ["vuepress", "build"]
+      launcher: javascript-manager
+    app_start:
+      default_port: 8080
+      argv: ["vuepress", "dev"]
+      launcher: javascript-manager
+      when: *standalone_web_package
+
+- id: parcel
+  ecosystem: javascript
+  match:
+    some:
+    - file: package.json
+      field: ["dependencies", "parcel"]
+    - file: package.json
+      field: ["devDependencies", "parcel"]
+    - file: .parcelrc
+  sources:
+  - "https://parceljs.org/features/cli/"
+  - "https://github.com/vercel/vercel/blob/155eacfa16840e68ae54bc50ee72fc8e16733857/packages/frameworks/src/frameworks.ts"
+  commands:
+    build:
+      argv: ["parcel", "build"]
+      launcher: javascript-manager
+
+- id: sanity
+  ecosystem: javascript
+  match:
+    some:
+    - file: package.json
+      field: ["dependencies", "sanity"]
+    - file: package.json
+      field: ["devDependencies", "sanity"]
+  sources:
+  - "https://www.sanity.io/docs/cli-reference"
+  - "https://github.com/vercel/vercel/blob/155eacfa16840e68ae54bc50ee72fc8e16733857/packages/frameworks/src/frameworks.ts"
+  - "https://www.sanity.io/docs/studio/cli-reference"
+  commands:
+    build:
+      argv: ["sanity", "build"]
+      launcher: javascript-manager
+    app_start:
+      default_port: 3333
+      argv: ["sanity", "dev"]
+      launcher: javascript-manager
+      when: *standalone_web_package
+
+- id: storybook
+  ecosystem: javascript
+  match:
+    some:
+    - file: package.json
+      field: ["dependencies", "storybook"]
+    - file: package.json
+      field: ["devDependencies", "storybook"]
+  sources:
+  - "https://storybook.js.org/docs/api/cli-options"
+  - "https://storybook.js.org/docs/api/cli-options#dev"
+  - "https://github.com/vercel/vercel/blob/155eacfa16840e68ae54bc50ee72fc8e16733857/packages/frameworks/src/frameworks.ts"
+  commands:
+    build:
+      argv: ["storybook", "build"]
+      launcher: javascript-manager
+    app_start:
+      default_port: 6006
+      argv: ["storybook", "dev"]
+      launcher: javascript-manager
+      when:
+        file: .storybook
+        directory: true
+
+- id: nitro
+  ecosystem: javascript
+  match:
+    some:
+    - file: package.json
+      field: ["dependencies", "nitropack"]
+    - file: package.json
+      field: ["devDependencies", "nitropack"]
+  sources:
+  - "https://nitro.build/guide/commands"
+  - "https://github.com/vercel/vercel/blob/155eacfa16840e68ae54bc50ee72fc8e16733857/packages/frameworks/src/frameworks.ts"
+  - "https://nitro.build/guide/commands"
+  commands:
+    build:
+      argv: ["nitro", "build"]
+      launcher: javascript-manager
+    app_start:
+      default_port: 3000
+      argv: ["nitro", "dev"]
+      launcher: javascript-manager
+      when: *standalone_web_package
+
+- id: nest
+  ecosystem: javascript
+  match:
+    some:
+    - file: package.json
+      field: ["dependencies", "@nestjs/cli"]
+    - file: package.json
+      field: ["devDependencies", "@nestjs/cli"]
+  sources:
+  - "https://docs.nestjs.com/cli/usages"
+  - "https://github.com/vercel/vercel/blob/155eacfa16840e68ae54bc50ee72fc8e16733857/packages/frameworks/src/frameworks.ts"
+  commands:
+    build:
+      argv: ["nest", "build"]
+      launcher: javascript-manager
+
+- id: mastra
+  ecosystem: javascript
+  match:
+    some:
+    - file: package.json
+      field: ["dependencies", "mastra"]
+    - file: package.json
+      field: ["devDependencies", "mastra"]
+  sources:
+  - "https://mastra.ai/reference/cli/mastra-build"
+  - "https://github.com/vercel/vercel/blob/155eacfa16840e68ae54bc50ee72fc8e16733857/packages/frameworks/src/frameworks.ts"
+  - "https://mastra.ai/reference/cli/mastra-dev"
+  commands:
+    build:
+      argv: ["mastra", "build"]
+      launcher: javascript-manager
+    app_start:
+      default_port: 4111
+      argv: ["mastra", "dev"]
+      launcher: javascript-manager
+      when: *standalone_web_package
+
+- id: middleman
+  ecosystem: documentation
+  match:
+    file: config.rb
+  when:
+    file: Gemfile
+    matches: "(?m)^gem +['\" ]middleman['\"]"
+  sources:
+  - "https://middlemanapp.com/basics/install/"
+  - "https://middlemanapp.com/basics/development-cycle/"
+  - "https://github.com/vercel/vercel/blob/155eacfa16840e68ae54bc50ee72fc8e16733857/packages/frameworks/src/frameworks.ts"
+  commands:
+    build:
+      argv: ["bundle", "exec", "middleman", "build"]
+    app_start:
+      default_port: 4567
+      argv: ["bundle", "exec", "middleman", "server"]
+
+- id: zola
+  ecosystem: documentation
+  match:
+    file: config.toml
+    field: [base_url]
+  when:
+    file: templates
+    directory: true
+  sources:
+  - "https://www.getzola.org/documentation/getting-started/cli-usage/"
+  - "https://www.getzola.org/documentation/getting-started/cli-usage/#serve"
+  - "https://github.com/vercel/vercel/blob/155eacfa16840e68ae54bc50ee72fc8e16733857/packages/frameworks/src/frameworks.ts"
+  commands:
+    build:
+      argv: ["zola", "build"]
+    app_start:
+      default_host: 127.0.0.1
+      default_port: 1111
+      argv: ["zola", "serve"]
+
+- id: taplo
+  ecosystem: auxiliary
+  match:
+    file: "{taplo.toml,.taplo.toml}"
+  sources:
+  - "https://taplo.tamasfe.dev/cli/usage/validation.html"
+  - "https://github.com/trunk-io/plugins/blob/98f3a4ee57b84aadd0d1878f5cb47e37a082069b/linters/taplo/plugin.yaml#L100"
+  commands:
+    lint:
+      argv: ["taplo", "check"]
+
+- id: cspell
+  ecosystem: auxiliary
+  match:
+    file: "{cspell.json,.cspell.json,cspell.config.js,cspell.config.cjs,cspell.config.yaml,cspell.config.yml}"
+  sources:
+  - "https://github.com/streetsidesoftware/cspell#usage"
+  - "https://github.com/trunk-io/plugins/blob/98f3a4ee57b84aadd0d1878f5cb47e37a082069b/linters/cspell/plugin.yaml#L26"
+  commands:
+    lint:
+      argv: ["cspell", "lint", "**/*"]
+      launcher: javascript-manager
+
+- id: regal
+  ecosystem: auxiliary
+  match:
+    file: .regal/config.yaml
+  sources:
+  - "https://github.com/open-policy-agent/regal#usage"
+  - "https://github.com/trunk-io/plugins/blob/98f3a4ee57b84aadd0d1878f5cb47e37a082069b/linters/regal/plugin.yaml#L29"
+  commands:
+    lint:
+      argv: ["regal", "lint", "."]
+
+- id: shellcheck
+  ecosystem: shell
+  match:
+    file: "{.shellcheckrc,shellcheckrc}"
+  when:
+    file: "*.sh"
+  sources:
+  - "https://github.com/koalaman/shellcheck#in-your-build-or-test-suites"
+  - "https://github.com/trunk-io/plugins/blob/98f3a4ee57b84aadd0d1878f5cb47e37a082069b/linters/shellcheck/plugin.yaml#L41"
+  commands:
+    lint:
+      argv: ["sh", "-c", "shellcheck ./*.sh"]
+
+- id: npm-package-json-lint
+  ecosystem: javascript
+  match:
+    file: "{.npmpackagejsonlintrc.json,.npmpackagejsonlintrc.yml}"
+  sources:
+  - "https://npmpackagejsonlint.org/docs/cli"
+  - "https://github.com/oxsecurity/megalinter/blob/6aae8ebd172753fb03a204d6b79230bdaa725279/megalinter/descriptors/json.megalinter-descriptor.yml#L148"
+  commands:
+    lint:
+      argv: ["npmPkgJsonLint", "."]
+      launcher: javascript-manager
+
+- id: pmd
+  ecosystem: jvm
+  match:
+    file: "pmd-ruleset.xml"
+  sources:
+  - "https://docs.pmd-code.org/latest/pmd_userdocs_installation.html"
+  - "https://github.com/oxsecurity/megalinter/blob/6aae8ebd172753fb03a204d6b79230bdaa725279/megalinter/descriptors/java.megalinter-descriptor.yml#L144"
+  commands:
+    lint:
+      argv: ["pmd", "check", "-R", "pmd-ruleset.xml", "-d", "src"]
+
+- id: secretlint
+  ecosystem: auxiliary
+  match:
+    file: "{.secretlintrc,.secretlintrc.json,.secretlintrc.yaml,.secretlintrc.yml}"
+  sources:
+  - "https://github.com/secretlint/secretlint#usage"
+  - "https://github.com/oxsecurity/megalinter/blob/6aae8ebd172753fb03a204d6b79230bdaa725279/megalinter/descriptors/repository.megalinter-descriptor.yml#L913"
+  commands:
+    lint:
+      argv: ["secretlint", "**/*"]
+      launcher: javascript-manager
+
+- id: aube
+  ecosystem: javascript
+  match:
+    some:
+    - file: aube-lock.yaml
+    - file: package.json
+      field: [packageManager]
+      prefix: aube@
+  sources:
+  - "https://aube.en.dev/cli/exec"
+  - "https://aube.en.dev/usage"
+  - "https://github.com/antfu-collective/package-manager-detector/blob/ce3353c33b3a70e55f1e009b862ba797fc0ed8eb/src/constants.ts"
+  exclusive: javascript-manager
+  supersedes: [node-manifest]
+  commands:
+    install:
+      argv: ["aube", "install"]
+    build:
+      origin: declared
+      argv: [aube, run]
+      when: *node_build_script
+      append: *node_build_args
+    test:
+      origin: declared
+      argv: [aube, run]
+      when: *node_test_script
+      append: *node_test_args
+    lint:
+      origin: declared
+      argv: [aube, run]
+      when: *node_lint_script
+      append: *node_lint_args
+    app_start:
+      origin: declared
+      argv: [aube, run]
+      when: *node_dev_script
+      append: *node_dev_args
+    fast_test:
+      origin: declared
+      argv: [aube, run]
+      when: *node_fast_script
+      append: *node_fast_args
+
+- id: upm
+  ecosystem: javascript
+  match:
+    some:
+    - file: upm.lock
+    - file: package.json
+      field: [packageManager]
+      prefix: upm@
+  sources:
+  - "https://github.com/unjs/upm#executing-packages"
+  - "https://github.com/unjs/upm#get-started"
+  - "https://github.com/antfu-collective/package-manager-detector/blob/ce3353c33b3a70e55f1e009b862ba797fc0ed8eb/src/constants.ts"
+  exclusive: javascript-manager
+  supersedes: [node-manifest]
+  commands:
+    install:
+      argv: ["upm", "install"]
+    build:
+      origin: declared
+      argv: [upm, run]
+      when: *node_build_script
+      append: *node_build_args
+    test:
+      origin: declared
+      argv: [upm, run]
+      when: *node_test_script
+      append: *node_test_args
+    lint:
+      origin: declared
+      argv: [upm, run]
+      when: *node_lint_script
+      append: *node_lint_args
+    app_start:
+      origin: declared
+      argv: [upm, run]
+      when: *node_dev_script
+      append: *node_dev_args
+    fast_test:
+      origin: declared
+      argv: [upm, run]
+      when: *node_fast_script
+      append: *node_fast_args
+
+- id: vlt
+  ecosystem: javascript
+  match:
+    some:
+    - file: vlt-lock.json
+    - file: package.json
+      field: [packageManager]
+      prefix: vlt@
+  sources:
+  - "https://github.com/vltpkg/vltpkg/blob/7838e96debbe6e1efc4c95660809555bbff71f3d/src/cli-sdk/src/commands/exec.ts"
+  - "https://docs.vlt.sh/cli/install"
+  - "https://github.com/antfu-collective/package-manager-detector/blob/ce3353c33b3a70e55f1e009b862ba797fc0ed8eb/src/constants.ts"
+  exclusive: javascript-manager
+  supersedes: [node-manifest]
+  commands:
+    install:
+      argv: ["vlt", "install"]
+    build:
+      origin: declared
+      argv: [vlt, run]
+      when: *node_build_script
+      append: *node_build_args
+    test:
+      origin: declared
+      argv: [vlt, run]
+      when: *node_test_script
+      append: *node_test_args
+    lint:
+      origin: declared
+      argv: [vlt, run]
+      when: *node_lint_script
+      append: *node_lint_args
+    app_start:
+      origin: declared
+      argv: [vlt, run]
+      when: *node_dev_script
+      append: *node_dev_args
+    fast_test:
+      origin: declared
+      argv: [vlt, run]
+      when: *node_fast_script
+      append: *node_fast_args
+
+- id: flask-dev
+  ecosystem: python
+  match:
+    some:
+    - file: app.py
+      matches: "(?m)^from flask import "
+    - file: wsgi.py
+      matches: "(?m)^from flask import "
+  sources:
+  - "https://flask.palletsprojects.com/en/stable/server/"
+  commands:
+    app_start:
+      default_host: 127.0.0.1
+      default_port: 5000
+      argv: ["flask", "run", "--debug"]
+
+- id: fastapi-dev
+  ecosystem: python
+  match:
+    file: main.py
+    matches: "(?m)^from fastapi import "
+  sources:
+  - "https://fastapi.tiangolo.com/fastapi-cli/"
+  commands:
+    app_start:
+      default_host: 127.0.0.1
+      default_port: 8000
+      argv: ["fastapi", "dev"]
+
+- id: procfile-dev
+  ecosystem: orchestration
+  match:
+    file: Procfile.dev
+    matches: '(?m)^web:[ \t]*\S'
+  sources:
+  - "https://ddollar.github.io/foreman/"
+  - "https://guides.rubyonrails.org/working_with_javascript_in_rails.html"
+  supersedes: [procfile-local]
+  commands:
+    app_start:
+      origin: declared
+      argv: ["foreman", "start", "-f", "Procfile.dev", "web"]
+
+- id: procfile-local
+  ecosystem: orchestration
+  match:
+    file: Procfile
+    matches: '(?m)^web:[ \t]*(?:npm run dev|pnpm run dev|yarn dev|bin/rails server|python manage.py runserver|flask run --debug)(?:[ \t]|$)'
+  sources:
+  - "https://ddollar.github.io/foreman/"
+  - "https://devcenter.heroku.com/articles/procfile"
+  commands:
+    app_start:
+      origin: declared
+      argv: ["foreman", "start", "web"]
+
+- id: mypy
+  ecosystem: python
+  match:
+    some:
+    - file: "{mypy.ini,.mypy.ini}"
+    - file: pyproject.toml
+      field: [tool, mypy]
+  sources:
+  - "https://mypy.readthedocs.io/en/stable/running_mypy.html"
+  commands:
+    build:
+      type_check: true
+      argv: ["mypy", "."]
+
+- id: pyright
+  ecosystem: python
+  match:
+    some:
+    - file: pyrightconfig.json
+    - file: pyproject.toml
+      field: [tool, pyright]
+  sources:
+  - "https://microsoft.github.io/pyright/#/command-line"
+  commands:
+    build:
+      type_check: true
+      argv: ["pyright"]
+
+- id: phpstan
+  ecosystem: php
+  match:
+    file: "{phpstan.neon,phpstan.neon.dist,phpstan.dist.neon}"
+  sources:
+  - "https://phpstan.org/user-guide/getting-started"
+  commands:
+    build:
+      type_check: true
+      argv: ["phpstan", "analyse"]
+
+- id: psalm
+  ecosystem: php
+  match:
+    file: "{psalm.xml,psalm.xml.dist}"
+  sources:
+  - "https://psalm.dev/docs/running_psalm/"
+  commands:
+    build:
+      type_check: true
+      argv: ["psalm"]
+
+- id: deno-dev-task
+  ecosystem: javascript
+  match:
+    some:
+    - file: "{deno.json,deno.jsonc}"
+      field: [tasks, dev]
+      matches: "\\S"
+    - file: "{deno.json,deno.jsonc}"
+      field: [tasks, dev, command]
+      matches: "\\S"
+    - file: "{deno.json,deno.jsonc}"
+      field: [tasks, dev, dependencies]
+  sources:
+  - "https://docs.deno.com/runtime/reference/cli/task/"
+  commands:
+    app_start:
+      origin: declared
+      argv: [deno, task, dev]
+
+- id: perlcritic
+  ecosystem: perl
+  match:
+    file: .perlcriticrc
+  sources:
+  - "https://metacpan.org/dist/Perl-Critic/view/bin/perlcritic"
+  - "https://github.com/trunk-io/plugins/blob/98f3a4ee57b84aadd0d1878f5cb47e37a082069b/linters/perlcritic/plugin.yaml#L21"
+  commands:
+    lint:
+      argv: ["perlcritic", "."]
+
+- id: htmlhint
+  ecosystem: auxiliary
+  match:
+    file: .htmlhintrc
+  sources:
+  - "https://htmlhint.com/docs/user-guide/usage/cli"
+  - "https://github.com/oxsecurity/megalinter/blob/6aae8ebd172753fb03a204d6b79230bdaa725279/megalinter/descriptors/html.megalinter-descriptor.yml#L83"
+  commands:
+    lint:
+      argv: ["htmlhint", "**/*.html"]
+      launcher: javascript-manager
+
+- id: jscpd
+  ecosystem: auxiliary
+  match:
+    file: .jscpd.json
+  sources:
+  - "https://jscpd.dev/getting-started/cli/"
+  - "https://github.com/oxsecurity/megalinter/blob/6aae8ebd172753fb03a204d6b79230bdaa725279/megalinter/descriptors/copypaste.megalinter-descriptor.yml#L12"
+  commands:
+    lint:
+      argv: ["jscpd", "."]
+      launcher: javascript-manager
+
+- id: coffeelint
+  ecosystem: coffeescript
+  match:
+    file: coffeelint.json
+  sources:
+  - "https://coffeelint.github.io/"
+  - "https://github.com/oxsecurity/megalinter/blob/6aae8ebd172753fb03a204d6b79230bdaa725279/megalinter/descriptors/coffee.megalinter-descriptor.yml#L12"
+  commands:
+    lint:
+      argv: ["coffeelint", "."]
+
+- id: cargo-nextest
+  ecosystem: rust
+  match:
+    file: .config/nextest.toml
+  when:
+    file: Cargo.toml
+  sources:
+  - "https://nexte.st/docs/running/"
+  - "https://nexte.st/docs/configuration/"
+  commands:
+    test:
+      argv: [cargo, nextest, run]
+      append: *cargo_workspace_flag
+
+- id: hatch-static-analysis
+  ecosystem: python
+  match:
+    some:
+    - file: hatch.toml
+      field: [envs, hatch-static-analysis]
+    - file: pyproject.toml
+      field: [tool, hatch, envs, hatch-static-analysis]
+  sources:
+  - "https://hatch.pypa.io/latest/cli/reference/#hatch-fmt"
+  commands:
+    lint:
+      argv: [hatch, fmt, "--check", "--linter"]
+
+- id: android-gradle
+  ecosystem: jvm
+  match:
+    some:
+    - file: AndroidManifest.xml
+    - file: src/main/AndroidManifest.xml
+    - file: app/src/main/AndroidManifest.xml
+  when:
+    file: "{settings.gradle,settings.gradle.kts,build.gradle,build.gradle.kts,gradlew}"
+  sources:
+  - "https://developer.android.com/build/building-cmdline"
+  - "https://developer.android.com/studio/test/command-line"
+  - "https://developer.android.com/studio/write/lint#run_lint_using_the_standalone_tool"
+  - "https://gitlab.com/gitlab-org/gitlab/-/blob/ee99128441051fb9c8929f99cfe675cb3d0e1c86/lib/gitlab/ci/templates/Android.gitlab-ci.yml#L64-L87"
+  supersedes: [gradle]
+  variants:
+  - id: wrapper
+    match:
+      file: gradlew
+    commands:
+      build:
+        argv: [./gradlew, assembleDebug]
+      test:
+        argv: [./gradlew, test]
+      fast_test:
+        argv: [./gradlew, testDebugUnitTest]
+      lint:
+        argv: [./gradlew, lintDebug]
+  commands:
+    build:
+      argv: [gradle, assembleDebug]
+    test:
+      argv: [gradle, test]
+    fast_test:
+      argv: [gradle, testDebugUnitTest]
+    lint:
+      argv: [gradle, lintDebug]
+
+- id: hatch-docs-server
+  ecosystem: documentation
+  match:
+    some:
+    - file: hatch.toml
+      field: [envs, docs, scripts, serve]
+      matches: '(?i)\bmkdocs[ \t]+serve\b'
+    - file: pyproject.toml
+      field: [tool, hatch, envs, docs, scripts, serve]
+      matches: '(?i)\bmkdocs[ \t]+serve\b'
+  sources:
+  - "https://hatch.pypa.io/latest/environment/#scripts"
+  - "https://www.mkdocs.org/user-guide/cli/#mkdocs-serve"
+  commands:
+    app_start:
+      origin: declared
+      argv: [hatch, run, "docs:serve"]

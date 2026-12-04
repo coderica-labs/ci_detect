@@ -1,0 +1,8 @@
+{
+  // Run the declared task and its prerequisite.
+  "tasks": {
+    "bundle": "deno --version",
+    "build": {"dependencies": ["bundle"]},
+    "test": {"command": "deno test", "dependencies": ["build"]},
+  },
+}

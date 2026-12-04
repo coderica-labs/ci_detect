@@ -1,0 +1,2 @@
+[envs.docs.scripts]
+serve = "mkdocs serve --dev-addr localhost:8000"

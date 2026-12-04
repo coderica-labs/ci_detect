@@ -1,0 +1,1 @@
+{"scripts":{"compile":"tsc","test:unit":"jest","test:lint":"eslint ."}}

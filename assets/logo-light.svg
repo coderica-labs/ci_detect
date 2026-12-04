@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 84" width="340" height="168" role="img" aria-label="ci_detect">
+  <title>ci_detect</title>
+  <polyline points="12,26 32,44 12,62" fill="none" stroke="#c96f00" stroke-opacity="0.28" stroke-width="8" stroke-linecap="square" stroke-linejoin="miter"/>
+  <polyline points="32,26 52,44 32,62" fill="none" stroke="#c96f00" stroke-opacity="0.6" stroke-width="8" stroke-linecap="square" stroke-linejoin="miter"/>
+  <polyline points="52,24 74,44 52,64" fill="none" stroke="#c96f00" stroke-width="10" stroke-linecap="square" stroke-linejoin="miter"/>
+  <path d="M127.3 32.7 A16 16 0 1 0 127.3 55.3" fill="none" stroke="#101425" stroke-width="10" stroke-linecap="butt"/>
+  <line x1="152" y1="28" x2="152" y2="60" stroke="#101425" stroke-width="10" stroke-linecap="butt"/>
+  <rect x="147" y="9" width="10" height="10" fill="#101425"/>
+</svg>

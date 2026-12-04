@@ -1,0 +1,345 @@
+# Acknowledgements
+
+The catalogue’s declarations and evaluator are original. The rules cite each tool’s own documentation first. The pinned files below supplied the facts or design cues used in the package.
+
+## Vercel frameworks and fs-detectors
+
+Rule structure, supersession, command fields and general ecosystem markers. Licence [Apache-2.0](https://github.com/vercel/vercel/blob/155eacfa16840e68ae54bc50ee72fc8e16733857/LICENSE).
+
+- [packages/frameworks/src/frameworks.ts](https://github.com/vercel/vercel/blob/155eacfa16840e68ae54bc50ee72fc8e16733857/packages/frameworks/src/frameworks.ts)
+- [packages/frameworks/src/types.ts](https://github.com/vercel/vercel/blob/155eacfa16840e68ae54bc50ee72fc8e16733857/packages/frameworks/src/types.ts)
+- [packages/fs-detectors/src/detect-framework.ts](https://github.com/vercel/vercel/blob/155eacfa16840e68ae54bc50ee72fc8e16733857/packages/fs-detectors/src/detect-framework.ts)
+
+## Suss
+
+Separate phases, project cwd, evidence and conflict output. Manager and language-provider conventions. Licence [Apache-2.0](https://github.com/superplanehq/suss/blob/c706a485b31e8fc59925cdab60101645d3f35d9a/LICENSE).
+
+- [provider/golang/golang.go](https://github.com/superplanehq/suss/blob/c706a485b31e8fc59925cdab60101645d3f35d9a/provider/golang/golang.go)
+- [provider/makefile/makefile.go](https://github.com/superplanehq/suss/blob/c706a485b31e8fc59925cdab60101645d3f35d9a/provider/makefile/makefile.go)
+- [provider/node/manager.go](https://github.com/superplanehq/suss/blob/c706a485b31e8fc59925cdab60101645d3f35d9a/provider/node/manager.go)
+- [provider/node/node.go](https://github.com/superplanehq/suss/blob/c706a485b31e8fc59925cdab60101645d3f35d9a/provider/node/node.go)
+- [provider/node/scripts.go](https://github.com/superplanehq/suss/blob/c706a485b31e8fc59925cdab60101645d3f35d9a/provider/node/scripts.go)
+- [provider/node/workspace.go](https://github.com/superplanehq/suss/blob/c706a485b31e8fc59925cdab60101645d3f35d9a/provider/node/workspace.go)
+- [provider/python/manager.go](https://github.com/superplanehq/suss/blob/c706a485b31e8fc59925cdab60101645d3f35d9a/provider/python/manager.go)
+- [provider/python/python.go](https://github.com/superplanehq/suss/blob/c706a485b31e8fc59925cdab60101645d3f35d9a/provider/python/python.go)
+- [provider/python/tools.go](https://github.com/superplanehq/suss/blob/c706a485b31e8fc59925cdab60101645d3f35d9a/provider/python/tools.go)
+- [provider/rust/rust.go](https://github.com/superplanehq/suss/blob/c706a485b31e8fc59925cdab60101645d3f35d9a/provider/rust/rust.go)
+- [provider/php/parse.go](https://github.com/superplanehq/suss/blob/c706a485b31e8fc59925cdab60101645d3f35d9a/provider/php/parse.go)
+- [provider/python/commands.go](https://github.com/superplanehq/suss/blob/c706a485b31e8fc59925cdab60101645d3f35d9a/provider/python/commands.go)
+
+## BuildAnchor
+
+Static manifest indicators, manager and test invocation conventions, and module-local cwd. Licence [Apache-2.0](https://github.com/tensilestream/buildanchor/blob/bf2fe35cd4b621e77280ac7aad9e0d046593971a/LICENSE).
+
+- [src/buildanchor/build_truth/adapters/dotnet.py](https://github.com/tensilestream/buildanchor/blob/bf2fe35cd4b621e77280ac7aad9e0d046593971a/src/buildanchor/build_truth/adapters/dotnet.py)
+- [src/buildanchor/build_truth/adapters/go.py](https://github.com/tensilestream/buildanchor/blob/bf2fe35cd4b621e77280ac7aad9e0d046593971a/src/buildanchor/build_truth/adapters/go.py)
+- [src/buildanchor/build_truth/adapters/jvm.py](https://github.com/tensilestream/buildanchor/blob/bf2fe35cd4b621e77280ac7aad9e0d046593971a/src/buildanchor/build_truth/adapters/jvm.py)
+- [src/buildanchor/build_truth/adapters/node.py](https://github.com/tensilestream/buildanchor/blob/bf2fe35cd4b621e77280ac7aad9e0d046593971a/src/buildanchor/build_truth/adapters/node.py)
+- [src/buildanchor/build_truth/adapters/python.py](https://github.com/tensilestream/buildanchor/blob/bf2fe35cd4b621e77280ac7aad9e0d046593971a/src/buildanchor/build_truth/adapters/python.py)
+- [src/buildanchor/build_truth/adapters/rust.py](https://github.com/tensilestream/buildanchor/blob/bf2fe35cd4b621e77280ac7aad9e0d046593971a/src/buildanchor/build_truth/adapters/rust.py)
+- [src/buildanchor/build_truth/core/build_systems.py](https://github.com/tensilestream/buildanchor/blob/bf2fe35cd4b621e77280ac7aad9e0d046593971a/src/buildanchor/build_truth/core/build_systems.py)
+- [src/buildanchor/build_truth/core/toolchain.py](https://github.com/tensilestream/buildanchor/blob/bf2fe35cd4b621e77280ac7aad9e0d046593971a/src/buildanchor/build_truth/core/toolchain.py)
+
+## projectdetect
+
+Local project markers and the case for independent roots. Licence [MIT](https://github.com/richardwooding/projectdetect/blob/55cccc8f31614e69afa4a3272c7592846bb01a45/LICENSE).
+
+- [builtins.go](https://github.com/richardwooding/projectdetect/blob/55cccc8f31614e69afa4a3272c7592846bb01a45/builtins.go)
+
+## Netlify build-info
+
+Package-manager lockfile and script launcher table. Licence [MIT](https://github.com/netlify/build/blob/33d74df3817de0bc8b237e82f2d7b10b4983c93c/LICENSE).
+
+- [packages/build-info/src/package-managers/detect-package-manager.ts](https://github.com/netlify/build/blob/33d74df3817de0bc8b237e82f2d7b10b4983c93c/packages/build-info/src/package-managers/detect-package-manager.ts)
+
+## Railpack
+
+Manager install conventions, workspace markers and platform provider comparisons. Licence [MIT](https://github.com/railwayapp/railpack/blob/dbe1ebea9bf3af6626bf9a9df88990fba4e0b4c2/LICENSE).
+
+- [core/providers/cpp/cmake.go](https://github.com/railwayapp/railpack/blob/dbe1ebea9bf3af6626bf9a9df88990fba4e0b4c2/core/providers/cpp/cmake.go)
+- [core/providers/cpp/meson.go](https://github.com/railwayapp/railpack/blob/dbe1ebea9bf3af6626bf9a9df88990fba4e0b4c2/core/providers/cpp/meson.go)
+- [core/providers/deno/deno.go](https://github.com/railwayapp/railpack/blob/dbe1ebea9bf3af6626bf9a9df88990fba4e0b4c2/core/providers/deno/deno.go)
+- [core/providers/dotnet/dotnet.go](https://github.com/railwayapp/railpack/blob/dbe1ebea9bf3af6626bf9a9df88990fba4e0b4c2/core/providers/dotnet/dotnet.go)
+- [core/providers/elixir/elixir.go](https://github.com/railwayapp/railpack/blob/dbe1ebea9bf3af6626bf9a9df88990fba4e0b4c2/core/providers/elixir/elixir.go)
+- [core/providers/gleam/gleam.go](https://github.com/railwayapp/railpack/blob/dbe1ebea9bf3af6626bf9a9df88990fba4e0b4c2/core/providers/gleam/gleam.go)
+- [core/providers/golang/golang.go](https://github.com/railwayapp/railpack/blob/dbe1ebea9bf3af6626bf9a9df88990fba4e0b4c2/core/providers/golang/golang.go)
+- [core/providers/java/java.go](https://github.com/railwayapp/railpack/blob/dbe1ebea9bf3af6626bf9a9df88990fba4e0b4c2/core/providers/java/java.go)
+- [core/providers/node/nx.go](https://github.com/railwayapp/railpack/blob/dbe1ebea9bf3af6626bf9a9df88990fba4e0b4c2/core/providers/node/nx.go)
+- [core/providers/node/package_manager.go](https://github.com/railwayapp/railpack/blob/dbe1ebea9bf3af6626bf9a9df88990fba4e0b4c2/core/providers/node/package_manager.go)
+- [core/providers/node/turbo.go](https://github.com/railwayapp/railpack/blob/dbe1ebea9bf3af6626bf9a9df88990fba4e0b4c2/core/providers/node/turbo.go)
+- [core/providers/php/php.go](https://github.com/railwayapp/railpack/blob/dbe1ebea9bf3af6626bf9a9df88990fba4e0b4c2/core/providers/php/php.go)
+- [core/providers/python/dependencies.go](https://github.com/railwayapp/railpack/blob/dbe1ebea9bf3af6626bf9a9df88990fba4e0b4c2/core/providers/python/dependencies.go)
+- [core/providers/python/python.go](https://github.com/railwayapp/railpack/blob/dbe1ebea9bf3af6626bf9a9df88990fba4e0b4c2/core/providers/python/python.go)
+- [core/providers/ruby/ruby.go](https://github.com/railwayapp/railpack/blob/dbe1ebea9bf3af6626bf9a9df88990fba4e0b4c2/core/providers/ruby/ruby.go)
+- [core/providers/rust/rust.go](https://github.com/railwayapp/railpack/blob/dbe1ebea9bf3af6626bf9a9df88990fba4e0b4c2/core/providers/rust/rust.go)
+- [core/providers/zig/zig.go](https://github.com/railwayapp/railpack/blob/dbe1ebea9bf3af6626bf9a9df88990fba4e0b4c2/core/providers/zig/zig.go)
+
+## Nixpacks
+
+Language and manager manifests, package tools and build defaults compared against their documentation. Licence [MIT](https://github.com/railwayapp/nixpacks/blob/144b4f9ab1c3943af4dfe76d3c79d91263f5b465/LICENSE).
+
+- [src/providers/clojure.rs](https://github.com/railwayapp/nixpacks/blob/144b4f9ab1c3943af4dfe76d3c79d91263f5b465/src/providers/clojure.rs)
+- [src/providers/crystal.rs](https://github.com/railwayapp/nixpacks/blob/144b4f9ab1c3943af4dfe76d3c79d91263f5b465/src/providers/crystal.rs)
+- [src/providers/csharp.rs](https://github.com/railwayapp/nixpacks/blob/144b4f9ab1c3943af4dfe76d3c79d91263f5b465/src/providers/csharp.rs)
+- [src/providers/dart.rs](https://github.com/railwayapp/nixpacks/blob/144b4f9ab1c3943af4dfe76d3c79d91263f5b465/src/providers/dart.rs)
+- [src/providers/deno.rs](https://github.com/railwayapp/nixpacks/blob/144b4f9ab1c3943af4dfe76d3c79d91263f5b465/src/providers/deno.rs)
+- [src/providers/elixir.rs](https://github.com/railwayapp/nixpacks/blob/144b4f9ab1c3943af4dfe76d3c79d91263f5b465/src/providers/elixir.rs)
+- [src/providers/fsharp.rs](https://github.com/railwayapp/nixpacks/blob/144b4f9ab1c3943af4dfe76d3c79d91263f5b465/src/providers/fsharp.rs)
+- [src/providers/gleam/mod.rs](https://github.com/railwayapp/nixpacks/blob/144b4f9ab1c3943af4dfe76d3c79d91263f5b465/src/providers/gleam/mod.rs)
+- [src/providers/go.rs](https://github.com/railwayapp/nixpacks/blob/144b4f9ab1c3943af4dfe76d3c79d91263f5b465/src/providers/go.rs)
+- [src/providers/haskell.rs](https://github.com/railwayapp/nixpacks/blob/144b4f9ab1c3943af4dfe76d3c79d91263f5b465/src/providers/haskell.rs)
+- [src/providers/java.rs](https://github.com/railwayapp/nixpacks/blob/144b4f9ab1c3943af4dfe76d3c79d91263f5b465/src/providers/java.rs)
+- [src/providers/node/mod.rs](https://github.com/railwayapp/nixpacks/blob/144b4f9ab1c3943af4dfe76d3c79d91263f5b465/src/providers/node/mod.rs)
+- [src/providers/node/nx.rs](https://github.com/railwayapp/nixpacks/blob/144b4f9ab1c3943af4dfe76d3c79d91263f5b465/src/providers/node/nx.rs)
+- [src/providers/node/turborepo.rs](https://github.com/railwayapp/nixpacks/blob/144b4f9ab1c3943af4dfe76d3c79d91263f5b465/src/providers/node/turborepo.rs)
+- [src/providers/php/mod.rs](https://github.com/railwayapp/nixpacks/blob/144b4f9ab1c3943af4dfe76d3c79d91263f5b465/src/providers/php/mod.rs)
+- [src/providers/python.rs](https://github.com/railwayapp/nixpacks/blob/144b4f9ab1c3943af4dfe76d3c79d91263f5b465/src/providers/python.rs)
+- [src/providers/ruby.rs](https://github.com/railwayapp/nixpacks/blob/144b4f9ab1c3943af4dfe76d3c79d91263f5b465/src/providers/ruby.rs)
+- [src/providers/rust.rs](https://github.com/railwayapp/nixpacks/blob/144b4f9ab1c3943af4dfe76d3c79d91263f5b465/src/providers/rust.rs)
+- [src/providers/scala.rs](https://github.com/railwayapp/nixpacks/blob/144b4f9ab1c3943af4dfe76d3c79d91263f5b465/src/providers/scala.rs)
+- [src/providers/swift.rs](https://github.com/railwayapp/nixpacks/blob/144b4f9ab1c3943af4dfe76d3c79d91263f5b465/src/providers/swift.rs)
+- [src/providers/zig.rs](https://github.com/railwayapp/nixpacks/blob/144b4f9ab1c3943af4dfe76d3c79d91263f5b465/src/providers/zig.rs)
+
+## package-manager-detector
+
+Lockfile names for npm, Yarn, pnpm, Bun and Deno. Licence [MIT](https://github.com/antfu-collective/package-manager-detector/blob/ce3353c33b3a70e55f1e009b862ba797fc0ed8eb/LICENSE).
+
+- [src/constants.ts](https://github.com/antfu-collective/package-manager-detector/blob/ce3353c33b3a70e55f1e009b862ba797fc0ed8eb/src/constants.ts)
+
+## Corepack
+
+The fallback from packageManager to devEngines.packageManager and exact
+pin evidence. Licence [MIT](https://github.com/nodejs/corepack/blob/d4dcb1f89741603e776bba9d457425750fa26987/LICENSE.md).
+[Declaration parsing and precedence](https://github.com/nodejs/corepack/blob/d4dcb1f89741603e776bba9d457425750fa26987/sources/specUtils.ts#L248) · [Supported names](https://github.com/nodejs/corepack/blob/d4dcb1f89741603e776bba9d457425750fa26987/sources/types.ts#L4)
+
+## Go libraries
+
+- Doublestar v4.8.1 for workspace path patterns. [MIT](https://github.com/bmatcuk/doublestar/blob/v4.8.1/LICENSE)
+- go-toml v2.2.4 for TOML manifests. [MIT](https://github.com/pelletier/go-toml/blob/v2.2.4/LICENSE)
+- HuJSON at b80ff77dac4f for JSONC normalization. [BSD-3-Clause](https://github.com/tailscale/hujson/blob/b80ff77dac4f/LICENSE)
+- go-yaml v3.0.1 for YAML manifests and catalogues. [MIT and Apache-2.0](https://github.com/go-yaml/yaml/blob/v3.0.1/LICENSE)
+
+## Additional sources
+
+### Travis CI build defaults
+
+Default autotools, Perl, R, Julia, Ant, Nix, Ruby, CocoaPods and JVM commands. [Licence MIT](https://github.com/travis-ci/travis-build/blob/370b4fee92354aeec39c083d74d33f257d61be43/LICENSE)
+
+- [lib/travis/build/script/c.rb#L25-L27](https://github.com/travis-ci/travis-build/blob/370b4fee92354aeec39c083d74d33f257d61be43/lib/travis/build/script/c.rb#L25-L27)
+- [lib/travis/build/script/d.rb#L64](https://github.com/travis-ci/travis-build/blob/370b4fee92354aeec39c083d74d33f257d61be43/lib/travis/build/script/d.rb#L64)
+- [lib/travis/build/script/julia.rb#L90-L100](https://github.com/travis-ci/travis-build/blob/370b4fee92354aeec39c083d74d33f257d61be43/lib/travis/build/script/julia.rb#L90-L100)
+- [lib/travis/build/script/nix.rb#L60](https://github.com/travis-ci/travis-build/blob/370b4fee92354aeec39c083d74d33f257d61be43/lib/travis/build/script/nix.rb#L60)
+- [lib/travis/build/script/objective_c.rb#L72-L90](https://github.com/travis-ci/travis-build/blob/370b4fee92354aeec39c083d74d33f257d61be43/lib/travis/build/script/objective_c.rb#L72-L90)
+- [lib/travis/build/script/perl.rb#L33-L45](https://github.com/travis-ci/travis-build/blob/370b4fee92354aeec39c083d74d33f257d61be43/lib/travis/build/script/perl.rb#L33-L45)
+- [lib/travis/build/script/r.rb#L232](https://github.com/travis-ci/travis-build/blob/370b4fee92354aeec39c083d74d33f257d61be43/lib/travis/build/script/r.rb#L232)
+- [lib/travis/build/script/ruby.rb#L24-L30](https://github.com/travis-ci/travis-build/blob/370b4fee92354aeec39c083d74d33f257d61be43/lib/travis/build/script/ruby.rb#L24-L30)
+- [lib/travis/build/script/shared/jvm.rb#L23-L50](https://github.com/travis-ci/travis-build/blob/370b4fee92354aeec39c083d74d33f257d61be43/lib/travis/build/script/shared/jvm.rb#L23-L50)
+- [lib/travis/build/script/shared/jvm.rb#L38-L40](https://github.com/travis-ci/travis-build/blob/370b4fee92354aeec39c083d74d33f257d61be43/lib/travis/build/script/shared/jvm.rb#L38-L40)
+- [lib/travis/build/script/shared/jvm.rb#L51-L52](https://github.com/travis-ci/travis-build/blob/370b4fee92354aeec39c083d74d33f257d61be43/lib/travis/build/script/shared/jvm.rb#L51-L52)
+- [lib/travis/build/script/smalltalk.rb#L70](https://github.com/travis-ci/travis-build/blob/370b4fee92354aeec39c083d74d33f257d61be43/lib/travis/build/script/smalltalk.rb#L70)
+
+### GitHub Actions starter workflows
+
+Command families for Ada, Ant, autotools, Conda, D, Xcode, Laravel, Cabal and Erlang. [Licence MIT](https://github.com/actions/starter-workflows/blob/e3c451d60f119b71caebf13c98ac45da6e15b4b7/LICENSE)
+
+- [ci/ada.yml#L24](https://github.com/actions/starter-workflows/blob/e3c451d60f119b71caebf13c98ac45da6e15b4b7/ci/ada.yml#L24)
+- [ci/ant.yml#L25](https://github.com/actions/starter-workflows/blob/e3c451d60f119b71caebf13c98ac45da6e15b4b7/ci/ant.yml#L25)
+- [ci/c-cpp.yml#L17-L23](https://github.com/actions/starter-workflows/blob/e3c451d60f119b71caebf13c98ac45da6e15b4b7/ci/c-cpp.yml#L17-L23)
+- [ci/d.yml#L28-L32](https://github.com/actions/starter-workflows/blob/e3c451d60f119b71caebf13c98ac45da6e15b4b7/ci/d.yml#L28-L32)
+- [ci/erlang.yml#L26](https://github.com/actions/starter-workflows/blob/e3c451d60f119b71caebf13c98ac45da6e15b4b7/ci/erlang.yml#L26)
+- [ci/haskell.yml#L41-L43](https://github.com/actions/starter-workflows/blob/e3c451d60f119b71caebf13c98ac45da6e15b4b7/ci/haskell.yml#L41-L43)
+- [ci/laravel.yml#L35](https://github.com/actions/starter-workflows/blob/e3c451d60f119b71caebf13c98ac45da6e15b4b7/ci/laravel.yml#L35)
+- [ci/objective-c-xcode.yml#L19-L30](https://github.com/actions/starter-workflows/blob/e3c451d60f119b71caebf13c98ac45da6e15b4b7/ci/objective-c-xcode.yml#L19-L30)
+- [ci/python-package-conda.yml#L23](https://github.com/actions/starter-workflows/blob/e3c451d60f119b71caebf13c98ac45da6e15b4b7/ci/python-package-conda.yml#L23)
+
+### Trunk plugins
+
+Lint configuration and repository markers. The command argv comes from the documented whole-project forms. [Licence MIT](https://github.com/trunk-io/plugins/blob/98f3a4ee57b84aadd0d1878f5cb47e37a082069b/LICENSE)
+
+- [linters/actionlint/plugin.yaml#L38](https://github.com/trunk-io/plugins/blob/98f3a4ee57b84aadd0d1878f5cb47e37a082069b/linters/actionlint/plugin.yaml#L38)
+- [linters/ansible-lint/plugin.yaml#L37](https://github.com/trunk-io/plugins/blob/98f3a4ee57b84aadd0d1878f5cb47e37a082069b/linters/ansible-lint/plugin.yaml#L37)
+- [linters/biome/plugin.yaml#L48](https://github.com/trunk-io/plugins/blob/98f3a4ee57b84aadd0d1878f5cb47e37a082069b/linters/biome/plugin.yaml#L48)
+- [linters/buf/plugin.yaml#L34](https://github.com/trunk-io/plugins/blob/98f3a4ee57b84aadd0d1878f5cb47e37a082069b/linters/buf/plugin.yaml#L34)
+- [linters/clippy/plugin.yaml#L25](https://github.com/trunk-io/plugins/blob/98f3a4ee57b84aadd0d1878f5cb47e37a082069b/linters/clippy/plugin.yaml#L25)
+- [linters/codespell/plugin.yaml#L13](https://github.com/trunk-io/plugins/blob/98f3a4ee57b84aadd0d1878f5cb47e37a082069b/linters/codespell/plugin.yaml#L13)
+- [linters/cspell/plugin.yaml#L26](https://github.com/trunk-io/plugins/blob/98f3a4ee57b84aadd0d1878f5cb47e37a082069b/linters/cspell/plugin.yaml#L26)
+- [linters/dart/plugin.yaml#L27](https://github.com/trunk-io/plugins/blob/98f3a4ee57b84aadd0d1878f5cb47e37a082069b/linters/dart/plugin.yaml#L27)
+- [linters/deno/plugin.yaml#L17](https://github.com/trunk-io/plugins/blob/98f3a4ee57b84aadd0d1878f5cb47e37a082069b/linters/deno/plugin.yaml#L17)
+- [linters/detekt/plugin.yaml#L35](https://github.com/trunk-io/plugins/blob/98f3a4ee57b84aadd0d1878f5cb47e37a082069b/linters/detekt/plugin.yaml#L35)
+- [linters/djlint/plugin.yaml#L32](https://github.com/trunk-io/plugins/blob/98f3a4ee57b84aadd0d1878f5cb47e37a082069b/linters/djlint/plugin.yaml#L32)
+- [linters/eslint/plugin.yaml#L18](https://github.com/trunk-io/plugins/blob/98f3a4ee57b84aadd0d1878f5cb47e37a082069b/linters/eslint/plugin.yaml#L18)
+- [linters/flake8/plugin.yaml#L26](https://github.com/trunk-io/plugins/blob/98f3a4ee57b84aadd0d1878f5cb47e37a082069b/linters/flake8/plugin.yaml#L26)
+- [linters/golangci-lint/plugin.yaml#L58](https://github.com/trunk-io/plugins/blob/98f3a4ee57b84aadd0d1878f5cb47e37a082069b/linters/golangci-lint/plugin.yaml#L58)
+- [linters/hadolint/plugin.yaml#L63](https://github.com/trunk-io/plugins/blob/98f3a4ee57b84aadd0d1878f5cb47e37a082069b/linters/hadolint/plugin.yaml#L63)
+- [linters/ktlint/plugin.yaml#L42](https://github.com/trunk-io/plugins/blob/98f3a4ee57b84aadd0d1878f5cb47e37a082069b/linters/ktlint/plugin.yaml#L42)
+- [linters/ls-lint/plugin.yaml#L22](https://github.com/trunk-io/plugins/blob/98f3a4ee57b84aadd0d1878f5cb47e37a082069b/linters/ls-lint/plugin.yaml#L22)
+- [linters/markdownlint-cli2/plugin.yaml#L28](https://github.com/trunk-io/plugins/blob/98f3a4ee57b84aadd0d1878f5cb47e37a082069b/linters/markdownlint-cli2/plugin.yaml#L28)
+- [linters/markdownlint/plugin.yaml#L23](https://github.com/trunk-io/plugins/blob/98f3a4ee57b84aadd0d1878f5cb47e37a082069b/linters/markdownlint/plugin.yaml#L23)
+- [linters/oxlint/plugin.yaml#L37](https://github.com/trunk-io/plugins/blob/98f3a4ee57b84aadd0d1878f5cb47e37a082069b/linters/oxlint/plugin.yaml#L37)
+- [linters/psscriptanalyzer/plugin.yaml#L61](https://github.com/trunk-io/plugins/blob/98f3a4ee57b84aadd0d1878f5cb47e37a082069b/linters/psscriptanalyzer/plugin.yaml#L61)
+- [linters/pylint/plugin.yaml#L24](https://github.com/trunk-io/plugins/blob/98f3a4ee57b84aadd0d1878f5cb47e37a082069b/linters/pylint/plugin.yaml#L24)
+- [linters/regal/plugin.yaml#L29](https://github.com/trunk-io/plugins/blob/98f3a4ee57b84aadd0d1878f5cb47e37a082069b/linters/regal/plugin.yaml#L29)
+- [linters/remark-lint/plugin.yaml#L16](https://github.com/trunk-io/plugins/blob/98f3a4ee57b84aadd0d1878f5cb47e37a082069b/linters/remark-lint/plugin.yaml#L16)
+- [linters/rubocop/plugin.yaml#L7](https://github.com/trunk-io/plugins/blob/98f3a4ee57b84aadd0d1878f5cb47e37a082069b/linters/rubocop/plugin.yaml#L7)
+- [linters/ruff/plugin.yaml#L68](https://github.com/trunk-io/plugins/blob/98f3a4ee57b84aadd0d1878f5cb47e37a082069b/linters/ruff/plugin.yaml#L68)
+- [linters/rumdl/plugin.yaml#L47](https://github.com/trunk-io/plugins/blob/98f3a4ee57b84aadd0d1878f5cb47e37a082069b/linters/rumdl/plugin.yaml#L47)
+- [linters/shellcheck/plugin.yaml#L41](https://github.com/trunk-io/plugins/blob/98f3a4ee57b84aadd0d1878f5cb47e37a082069b/linters/shellcheck/plugin.yaml#L41)
+- [linters/sqlfluff/plugin.yaml#L16](https://github.com/trunk-io/plugins/blob/98f3a4ee57b84aadd0d1878f5cb47e37a082069b/linters/sqlfluff/plugin.yaml#L16)
+- [linters/standardrb/plugin.yaml#L29](https://github.com/trunk-io/plugins/blob/98f3a4ee57b84aadd0d1878f5cb47e37a082069b/linters/standardrb/plugin.yaml#L29)
+- [linters/stylelint/plugin.yaml#L34](https://github.com/trunk-io/plugins/blob/98f3a4ee57b84aadd0d1878f5cb47e37a082069b/linters/stylelint/plugin.yaml#L34)
+- [linters/swiftlint/plugin.yaml#L33](https://github.com/trunk-io/plugins/blob/98f3a4ee57b84aadd0d1878f5cb47e37a082069b/linters/swiftlint/plugin.yaml#L33)
+- [linters/taplo/plugin.yaml#L100](https://github.com/trunk-io/plugins/blob/98f3a4ee57b84aadd0d1878f5cb47e37a082069b/linters/taplo/plugin.yaml#L100)
+- [linters/tflint/plugin.yaml#L48](https://github.com/trunk-io/plugins/blob/98f3a4ee57b84aadd0d1878f5cb47e37a082069b/linters/tflint/plugin.yaml#L48)
+- [linters/vale/plugin.yaml#L44](https://github.com/trunk-io/plugins/blob/98f3a4ee57b84aadd0d1878f5cb47e37a082069b/linters/vale/plugin.yaml#L44)
+- [linters/yamllint/plugin.yaml#L23](https://github.com/trunk-io/plugins/blob/98f3a4ee57b84aadd0d1878f5cb47e37a082069b/linters/yamllint/plugin.yaml#L23)
+- [linters/zizmor/plugin.yaml#L23](https://github.com/trunk-io/plugins/blob/98f3a4ee57b84aadd0d1878f5cb47e37a082069b/linters/zizmor/plugin.yaml#L23)
+
+### MegaLinter
+
+Configuration and tool-identification facts only. The catalogue uses original rules and commands checked against each tool’s documentation. No upstream code, tables or wording were copied. [Licence AGPL-3.0](https://github.com/oxsecurity/megalinter/blob/6aae8ebd172753fb03a204d6b79230bdaa725279/LICENSE)
+
+- [megalinter/descriptors/c.megalinter-descriptor.yml#L16](https://github.com/oxsecurity/megalinter/blob/6aae8ebd172753fb03a204d6b79230bdaa725279/megalinter/descriptors/c.megalinter-descriptor.yml#L16)
+- [megalinter/descriptors/c.megalinter-descriptor.yml#L40](https://github.com/oxsecurity/megalinter/blob/6aae8ebd172753fb03a204d6b79230bdaa725279/megalinter/descriptors/c.megalinter-descriptor.yml#L40)
+- [megalinter/descriptors/clojure.megalinter-descriptor.yml#L18](https://github.com/oxsecurity/megalinter/blob/6aae8ebd172753fb03a204d6b79230bdaa725279/megalinter/descriptors/clojure.megalinter-descriptor.yml#L18)
+- [megalinter/descriptors/editorconfig.megalinter-descriptor.yml#L9](https://github.com/oxsecurity/megalinter/blob/6aae8ebd172753fb03a204d6b79230bdaa725279/megalinter/descriptors/editorconfig.megalinter-descriptor.yml#L9)
+- [megalinter/descriptors/elixir.megalinter-descriptor.yml](https://github.com/oxsecurity/megalinter/blob/6aae8ebd172753fb03a204d6b79230bdaa725279/megalinter/descriptors/elixir.megalinter-descriptor.yml)
+- [megalinter/descriptors/gherkin.megalinter-descriptor.yml#L14](https://github.com/oxsecurity/megalinter/blob/6aae8ebd172753fb03a204d6b79230bdaa725279/megalinter/descriptors/gherkin.megalinter-descriptor.yml#L14)
+- [megalinter/descriptors/go.megalinter-descriptor.yml#L193](https://github.com/oxsecurity/megalinter/blob/6aae8ebd172753fb03a204d6b79230bdaa725279/megalinter/descriptors/go.megalinter-descriptor.yml#L193)
+- [megalinter/descriptors/groovy.megalinter-descriptor.yml#L17](https://github.com/oxsecurity/megalinter/blob/6aae8ebd172753fb03a204d6b79230bdaa725279/megalinter/descriptors/groovy.megalinter-descriptor.yml#L17)
+- [megalinter/descriptors/java.megalinter-descriptor.yml#L144](https://github.com/oxsecurity/megalinter/blob/6aae8ebd172753fb03a204d6b79230bdaa725279/megalinter/descriptors/java.megalinter-descriptor.yml#L144)
+- [megalinter/descriptors/javascript.megalinter-descriptor.yml#L258](https://github.com/oxsecurity/megalinter/blob/6aae8ebd172753fb03a204d6b79230bdaa725279/megalinter/descriptors/javascript.megalinter-descriptor.yml#L258)
+- [megalinter/descriptors/json.megalinter-descriptor.yml#L148](https://github.com/oxsecurity/megalinter/blob/6aae8ebd172753fb03a204d6b79230bdaa725279/megalinter/descriptors/json.megalinter-descriptor.yml#L148)
+- [megalinter/descriptors/kubernetes.megalinter-descriptor.yml#L268-L270](https://github.com/oxsecurity/megalinter/blob/6aae8ebd172753fb03a204d6b79230bdaa725279/megalinter/descriptors/kubernetes.megalinter-descriptor.yml#L268-L270)
+- [megalinter/descriptors/lua.megalinter-descriptor.yml#L12](https://github.com/oxsecurity/megalinter/blob/6aae8ebd172753fb03a204d6b79230bdaa725279/megalinter/descriptors/lua.megalinter-descriptor.yml#L12)
+- [megalinter/descriptors/php.megalinter-descriptor.yml#L37](https://github.com/oxsecurity/megalinter/blob/6aae8ebd172753fb03a204d6b79230bdaa725279/megalinter/descriptors/php.megalinter-descriptor.yml#L37)
+- [megalinter/descriptors/protobuf.megalinter-descriptor.yml#L11](https://github.com/oxsecurity/megalinter/blob/6aae8ebd172753fb03a204d6b79230bdaa725279/megalinter/descriptors/protobuf.megalinter-descriptor.yml#L11)
+- [megalinter/descriptors/r.megalinter-descriptor.yml#L12](https://github.com/oxsecurity/megalinter/blob/6aae8ebd172753fb03a204d6b79230bdaa725279/megalinter/descriptors/r.megalinter-descriptor.yml#L12)
+- [megalinter/descriptors/repository.megalinter-descriptor.yml#L913](https://github.com/oxsecurity/megalinter/blob/6aae8ebd172753fb03a204d6b79230bdaa725279/megalinter/descriptors/repository.megalinter-descriptor.yml#L913)
+- [megalinter/descriptors/robotframework.megalinter-descriptor.yml#L9](https://github.com/oxsecurity/megalinter/blob/6aae8ebd172753fb03a204d6b79230bdaa725279/megalinter/descriptors/robotframework.megalinter-descriptor.yml#L9)
+- [megalinter/descriptors/scala.megalinter-descriptor.yml#L19](https://github.com/oxsecurity/megalinter/blob/6aae8ebd172753fb03a204d6b79230bdaa725279/megalinter/descriptors/scala.megalinter-descriptor.yml#L19)
+- [megalinter/descriptors/spell.megalinter-descriptor.yml#L587](https://github.com/oxsecurity/megalinter/blob/6aae8ebd172753fb03a204d6b79230bdaa725279/megalinter/descriptors/spell.megalinter-descriptor.yml#L587)
+
+### Renovate
+
+Package-manager, task and project marker facts only. The rules are original. No upstream code, tables or wording were copied. [Licence AGPL-3.0](https://github.com/renovatebot/renovate/blob/ae534ed7941fe42efedd11f3a8d8416734e5431b/LICENSE)
+
+- [lib/modules/manager/ansible-galaxy/index.ts](https://github.com/renovatebot/renovate/blob/ae534ed7941fe42efedd11f3a8d8416734e5431b/lib/modules/manager/ansible-galaxy/index.ts)
+- [lib/modules/manager/batect/index.ts](https://github.com/renovatebot/renovate/blob/ae534ed7941fe42efedd11f3a8d8416734e5431b/lib/modules/manager/batect/index.ts)
+- [lib/modules/manager/bazelisk/index.ts](https://github.com/renovatebot/renovate/blob/ae534ed7941fe42efedd11f3a8d8416734e5431b/lib/modules/manager/bazelisk/index.ts)
+- [lib/modules/manager/carthage/index.ts](https://github.com/renovatebot/renovate/blob/ae534ed7941fe42efedd11f3a8d8416734e5431b/lib/modules/manager/carthage/index.ts)
+- [lib/modules/manager/jsonnet-bundler/index.ts](https://github.com/renovatebot/renovate/blob/ae534ed7941fe42efedd11f3a8d8416734e5431b/lib/modules/manager/jsonnet-bundler/index.ts)
+- [lib/modules/manager/mint/index.ts](https://github.com/renovatebot/renovate/blob/ae534ed7941fe42efedd11f3a8d8416734e5431b/lib/modules/manager/mint/index.ts)
+- [lib/modules/manager/paket/index.ts](https://github.com/renovatebot/renovate/blob/ae534ed7941fe42efedd11f3a8d8416734e5431b/lib/modules/manager/paket/index.ts)
+- [lib/modules/manager/puppet/index.ts](https://github.com/renovatebot/renovate/blob/ae534ed7941fe42efedd11f3a8d8416734e5431b/lib/modules/manager/puppet/index.ts)
+- [lib/modules/manager/terraform/index.ts](https://github.com/renovatebot/renovate/blob/ae534ed7941fe42efedd11f3a8d8416734e5431b/lib/modules/manager/terraform/index.ts)
+- [lib/modules/manager/xcodegen/index.ts](https://github.com/renovatebot/renovate/blob/ae534ed7941fe42efedd11f3a8d8416734e5431b/lib/modules/manager/xcodegen/index.ts)
+
+### Super-Linter
+
+Markers for pre-commit, textlint and Snakemake. [Licence MIT](https://github.com/super-linter/super-linter/blob/2ceff9bf7a7d19b102e71af6206fb0fd879f942e/LICENSE)
+
+- [lib/functions/linterCommands.sh#L216](https://github.com/super-linter/super-linter/blob/2ceff9bf7a7d19b102e71af6206fb0fd879f942e/lib/functions/linterCommands.sh#L216)
+- [lib/functions/linterCommands.sh#L231](https://github.com/super-linter/super-linter/blob/2ceff9bf7a7d19b102e71af6206fb0fd879f942e/lib/functions/linterCommands.sh#L231)
+- [lib/functions/linterCommands.sh#L267](https://github.com/super-linter/super-linter/blob/2ceff9bf7a7d19b102e71af6206fb0fd879f942e/lib/functions/linterCommands.sh#L267)
+
+### Paketo Conda buildpack
+
+Conda environment manifest names. [Licence Apache-2.0](https://github.com/paketo-buildpacks/conda-env-update/blob/44009e340c13465485f90c3b0f5441ad72b4a1f1/LICENSE)
+
+- [detect.go](https://github.com/paketo-buildpacks/conda-env-update/blob/44009e340c13465485f90c3b0f5441ad72b4a1f1/detect.go)
+
+### CodeQL autobuild
+
+Root build script and legacy Go dependency-manager markers. [Licence MIT](https://github.com/github/codeql/blob/da92276d2923354ffac1e02e4c0a2fe5a7bb92d6/LICENSE)
+
+- [csharp/autobuilder/Semmle.Autobuild.Shared/BuildCommandAutoRule.cs#L34-L95](https://github.com/github/codeql/blob/da92276d2923354ffac1e02e4c0a2fe5a7bb92d6/csharp/autobuilder/Semmle.Autobuild.Shared/BuildCommandAutoRule.cs#L34-L95)
+- [go/extractor/cli/go-autobuilder/go-autobuilder.go#L414-L418](https://github.com/github/codeql/blob/da92276d2923354ffac1e02e4c0a2fe5a7bb92d6/go/extractor/cli/go-autobuilder/go-autobuilder.go#L414-L418)
+- [go/extractor/cli/go-autobuilder/go-autobuilder.go#L422-L423](https://github.com/github/codeql/blob/da92276d2923354ffac1e02e4c0a2fe5a7bb92d6/go/extractor/cli/go-autobuilder/go-autobuilder.go#L422-L423)
+
+### Heroku Ruby buildpack
+
+RSpec, Rails and Rake test markers and conventional selection order. [Licence MIT](https://github.com/heroku/heroku-buildpack-ruby/blob/1057d6620f694858ae1efad3795c2151621126fd/LICENSE)
+
+- [bin/support/ruby_test.rb#L41-L46](https://github.com/heroku/heroku-buildpack-ruby/blob/1057d6620f694858ae1efad3795c2151621126fd/bin/support/ruby_test.rb#L41-L46)
+- [bin/support/ruby_test.rb#L47-L48](https://github.com/heroku/heroku-buildpack-ruby/blob/1057d6620f694858ae1efad3795c2151621126fd/bin/support/ruby_test.rb#L47-L48)
+- [bin/support/ruby_test.rb#L49-L53](https://github.com/heroku/heroku-buildpack-ruby/blob/1057d6620f694858ae1efad3795c2151621126fd/bin/support/ruby_test.rb#L49-L53)
+
+### Heroku Go buildpack
+
+golangci-lint configuration evidence. [Licence MIT](https://github.com/heroku/heroku-buildpack-go/blob/2ea11639a747a21e5080a7f48c30bae6f6db2c94/LICENSE)
+
+- [bin/test#L49-L51](https://github.com/heroku/heroku-buildpack-go/blob/2ea11639a747a21e5080a7f48c30bae6f6db2c94/bin/test#L49-L51)
+
+### Heroku Gradle buildpack
+
+Convention of running the Gradle verification lifecycle task. [Licence MIT](https://github.com/heroku/heroku-buildpack-gradle/blob/c5b7a87b889be7a8f3757a44c5eb822bed1bcd52/LICENSE)
+
+- [bin/test](https://github.com/heroku/heroku-buildpack-gradle/blob/c5b7a87b889be7a8f3757a44c5eb822bed1bcd52/bin/test)
+
+### Heroku PHP buildpack
+
+Composer-managed PHP test-runner identities. [Licence MIT](https://github.com/heroku/heroku-buildpack-php/blob/8fc1ca154079aa9e5ac0a9ef000c43ab3b18462d/LICENSE)
+
+- [bin/test#L25-L51](https://github.com/heroku/heroku-buildpack-php/blob/8fc1ca154079aa9e5ac0a9ef000c43ab3b18462d/bin/test#L25-L51)
+
+### GitLab CI templates
+
+Django, MATLAB, LaTeX and the Go, Gradle and Maven command conventions. [Licence MIT for these files](https://gitlab.com/gitlab-org/gitlab/-/blob/ee99128441051fb9c8929f99cfe675cb3d0e1c86/LICENSE)
+
+- [lib/gitlab/ci/templates/Django.gitlab-ci.yml#L65-L74](https://gitlab.com/gitlab-org/gitlab/-/blob/ee99128441051fb9c8929f99cfe675cb3d0e1c86/lib/gitlab/ci/templates/Django.gitlab-ci.yml#L65-L74)
+- [lib/gitlab/ci/templates/Go.gitlab-ci.yml#L19-L21](https://gitlab.com/gitlab-org/gitlab/-/blob/ee99128441051fb9c8929f99cfe675cb3d0e1c86/lib/gitlab/ci/templates/Go.gitlab-ci.yml#L19-L21)
+- [lib/gitlab/ci/templates/Gradle.gitlab-ci.yml#L20-L30](https://gitlab.com/gitlab-org/gitlab/-/blob/ee99128441051fb9c8929f99cfe675cb3d0e1c86/lib/gitlab/ci/templates/Gradle.gitlab-ci.yml#L20-L30)
+- [lib/gitlab/ci/templates/LaTeX.gitlab-ci.yml#L21](https://gitlab.com/gitlab-org/gitlab/-/blob/ee99128441051fb9c8929f99cfe675cb3d0e1c86/lib/gitlab/ci/templates/LaTeX.gitlab-ci.yml#L21)
+- [lib/gitlab/ci/templates/MATLAB.gitlab-ci.yml#L119-L121](https://gitlab.com/gitlab-org/gitlab/-/blob/ee99128441051fb9c8929f99cfe675cb3d0e1c86/lib/gitlab/ci/templates/MATLAB.gitlab-ci.yml#L119-L121)
+- [lib/gitlab/ci/templates/Maven.gitlab-ci.yml#L57](https://gitlab.com/gitlab-org/gitlab/-/blob/ee99128441051fb9c8929f99cfe675cb3d0e1c86/lib/gitlab/ci/templates/Maven.gitlab-ci.yml#L57)
+- [Android.gitlab-ci.yml](https://gitlab.com/gitlab-org/gitlab/-/blob/ee99128441051fb9c8929f99cfe675cb3d0e1c86/lib/gitlab/ci/templates/Android.gitlab-ci.yml#L64-L87)
+
+### Visual Studio Code task detection
+
+TypeScript project references, Gulp, Grunt and Jake entry points. [Licence MIT](https://github.com/microsoft/vscode/blob/06da2aa90a61e6ecc0dcdefb5d17d56093c2b2e2/LICENSE)
+
+- [extensions/grunt/src/main.ts#L104-L142](https://github.com/microsoft/vscode/blob/06da2aa90a61e6ecc0dcdefb5d17d56093c2b2e2/extensions/grunt/src/main.ts#L104-L142)
+- [extensions/gulp/src/main.ts#L133](https://github.com/microsoft/vscode/blob/06da2aa90a61e6ecc0dcdefb5d17d56093c2b2e2/extensions/gulp/src/main.ts#L133)
+- [extensions/jake/src/main.ts#L104-L141](https://github.com/microsoft/vscode/blob/06da2aa90a61e6ecc0dcdefb5d17d56093c2b2e2/extensions/jake/src/main.ts#L104-L141)
+- [extensions/typescript-language-features/src/task/taskProvider.ts#L266-L279](https://github.com/microsoft/vscode/blob/06da2aa90a61e6ecc0dcdefb5d17d56093c2b2e2/extensions/typescript-language-features/src/task/taskProvider.ts#L266-L279)
+
+### Starship
+
+Markers for language, toolchain and task manifests. [Licence ISC](https://github.com/starship/starship/blob/64e9fea1d5423ba3fb4e3c043411a1a03b17cb28/LICENSE)
+
+- [src/configs/daml.rs](https://github.com/starship/starship/blob/64e9fea1d5423ba3fb4e3c043411a1a03b17cb28/src/configs/daml.rs)
+- [src/configs/fortran.rs](https://github.com/starship/starship/blob/64e9fea1d5423ba3fb4e3c043411a1a03b17cb28/src/configs/fortran.rs)
+- [src/configs/mise.rs](https://github.com/starship/starship/blob/64e9fea1d5423ba3fb4e3c043411a1a03b17cb28/src/configs/mise.rs)
+- [src/configs/nim.rs](https://github.com/starship/starship/blob/64e9fea1d5423ba3fb4e3c043411a1a03b17cb28/src/configs/nim.rs)
+- [src/configs/ocaml.rs](https://github.com/starship/starship/blob/64e9fea1d5423ba3fb4e3c043411a1a03b17cb28/src/configs/ocaml.rs)
+- [src/configs/perl.rs](https://github.com/starship/starship/blob/64e9fea1d5423ba3fb4e3c043411a1a03b17cb28/src/configs/perl.rs)
+- [src/configs/pixi.rs](https://github.com/starship/starship/blob/64e9fea1d5423ba3fb4e3c043411a1a03b17cb28/src/configs/pixi.rs)
+- [src/configs/purescript.rs](https://github.com/starship/starship/blob/64e9fea1d5423ba3fb4e3c043411a1a03b17cb28/src/configs/purescript.rs)
+- [src/configs/quarto.rs](https://github.com/starship/starship/blob/64e9fea1d5423ba3fb4e3c043411a1a03b17cb28/src/configs/quarto.rs)
+- [src/configs/raku.rs](https://github.com/starship/starship/blob/64e9fea1d5423ba3fb4e3c043411a1a03b17cb28/src/configs/raku.rs)
+- [src/configs/v.rs](https://github.com/starship/starship/blob/64e9fea1d5423ba3fb4e3c043411a1a03b17cb28/src/configs/v.rs)
+- [src/configs/xmake.rs](https://github.com/starship/starship/blob/64e9fea1d5423ba3fb4e3c043411a1a03b17cb28/src/configs/xmake.rs)
+
+### repo2docker
+
+Julia project environment setup. [Licence BSD-3-Clause](https://github.com/jupyterhub/repo2docker/blob/6d928bce54d755b05b5e5bf7363444ba783319f4/LICENSE)
+
+- [repo2docker/buildpacks/julia/julia_project.py#L180](https://github.com/jupyterhub/repo2docker/blob/6d928bce54d755b05b5e5bf7363444ba783319f4/repo2docker/buildpacks/julia/julia_project.py#L180)
+
+### Bitrise project detection
+
+Fastlane file and lane declarations. [Licence MIT](https://github.com/bitrise-io/bitrise-init/blob/213241370aabacff724c897e7244c545787910ca/LICENSE)
+
+- [scanners/fastlane/utility.go#L18-L87](https://github.com/bitrise-io/bitrise-init/blob/213241370aabacff724c897e7244c545787910ca/scanners/fastlane/utility.go#L18-L87)
+
+### CircleCI Python orb
+
+Python test fallback conventions. [Licence MIT](https://github.com/CircleCI-Public/python-orb/blob/d44ba4496d51ec651c92cf961c3ebc9cedbc6bae/LICENSE)
+
+- [src/scripts/auto-test-command.sh](https://github.com/CircleCI-Public/python-orb/blob/d44ba4496d51ec651c92cf961c3ebc9cedbc6bae/src/scripts/auto-test-command.sh)
+
+### Paketo Clojure Tools buildpack
+
+The conventional tools.build alias and launcher. [Licence Apache-2.0](https://github.com/paketo-buildpacks/clojure-tools/blob/fc4df02e48293b1154f31e8754a1389eedddda42/LICENSE)
+
+- [buildpack.toml](https://github.com/paketo-buildpacks/clojure-tools/blob/fc4df02e48293b1154f31e8754a1389eedddda42/buildpack.toml#L36-L50)

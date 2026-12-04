@@ -1,0 +1,3042 @@
+{
+  "node-manifest": {
+    "rule": "node-manifest",
+    "variant": "",
+    "install": [
+      "npm",
+      "install"
+    ],
+    "lint": [
+      "npm",
+      "run",
+      "lint"
+    ]
+  },
+  "npm": {
+    "rule": "npm",
+    "variant": "",
+    "install": [
+      "npm",
+      "install"
+    ],
+    "build": [
+      "npm",
+      "run",
+      "build"
+    ],
+    "test": []
+  },
+  "npm-lock": {
+    "rule": "npm",
+    "variant": "locked",
+    "install": [
+      "npm",
+      "ci"
+    ],
+    "test": [
+      "npm",
+      "run",
+      "test"
+    ]
+  },
+  "pnpm": {
+    "rule": "pnpm",
+    "variant": "",
+    "install": [
+      "pnpm",
+      "install"
+    ]
+  },
+  "pnpm-lock": {
+    "rule": "pnpm",
+    "variant": "locked",
+    "install": [
+      "pnpm",
+      "install",
+      "--frozen-lockfile"
+    ]
+  },
+  "yarn-classic": {
+    "rule": "yarn",
+    "variant": "classic",
+    "install": [
+      "yarn",
+      "install"
+    ]
+  },
+  "yarn-classic-lock": {
+    "rule": "yarn",
+    "variant": "classic",
+    "install": [
+      "yarn",
+      "install",
+      "--frozen-lockfile"
+    ],
+    "test": [
+      "yarn",
+      "run",
+      "test"
+    ]
+  },
+  "yarn-berry": {
+    "rule": "yarn",
+    "variant": "berry",
+    "install": [
+      "yarn",
+      "install"
+    ]
+  },
+  "yarn-berry-lock": {
+    "rule": "yarn",
+    "variant": "berry",
+    "install": [
+      "yarn",
+      "install",
+      "--immutable"
+    ]
+  },
+  "bun": {
+    "rule": "bun",
+    "variant": "",
+    "install": [
+      "bun",
+      "install"
+    ],
+    "lint": [
+      "bun",
+      "x",
+      "eslint",
+      "."
+    ]
+  },
+  "bun-text": {
+    "rule": "bun",
+    "variant": "text-lock",
+    "install": [
+      "bun",
+      "install",
+      "--frozen-lockfile"
+    ],
+    "test": [
+      "bun",
+      "run",
+      "test"
+    ]
+  },
+  "bun-binary": {
+    "rule": "bun",
+    "variant": "binary-lock",
+    "install": [
+      "bun",
+      "install",
+      "--frozen-lockfile"
+    ]
+  },
+  "deno": {
+    "rule": "deno",
+    "variant": "",
+    "install": [
+      "deno",
+      "install"
+    ],
+    "test": [
+      "deno",
+      "test"
+    ],
+    "lint": [
+      "deno",
+      "lint"
+    ]
+  },
+  "deno-tasks": {
+    "rule": "deno",
+    "variant": "test-task",
+    "build": [
+      "deno",
+      "task",
+      "build"
+    ],
+    "test": [
+      "deno",
+      "task",
+      "test"
+    ]
+  },
+  "turbo": {
+    "rule": "turbo",
+    "variant": "",
+    "test": [
+      "npx",
+      "turbo",
+      "run",
+      "test"
+    ]
+  },
+  "nx": {
+    "rule": "nx",
+    "variant": "",
+    "build": [],
+    "test": [],
+    "lint": [
+      "pnpm",
+      "exec",
+      "nx",
+      "run-many",
+      "-t",
+      "lint"
+    ]
+  },
+  "jest": {
+    "rule": "jest",
+    "variant": "",
+    "test": [
+      "npx",
+      "jest"
+    ]
+  },
+  "vitest": {
+    "rule": "vitest",
+    "variant": "",
+    "test": [
+      "npx",
+      "vitest",
+      "run"
+    ],
+    "fastTest": []
+  },
+  "python": {
+    "rule": "python",
+    "variant": "requirements",
+    "install": [
+      "python",
+      "-m",
+      "pip",
+      "install",
+      "-r",
+      "requirements.txt"
+    ],
+    "test": [
+      "python",
+      "-m",
+      "pytest"
+    ]
+  },
+  "pytest": {
+    "rule": "pytest",
+    "variant": "",
+    "test": [
+      "python",
+      "-m",
+      "pytest"
+    ]
+  },
+  "poetry": {
+    "rule": "poetry",
+    "variant": "",
+    "install": [
+      "poetry",
+      "install"
+    ],
+    "build": [
+      "poetry",
+      "build"
+    ],
+    "test": [
+      "poetry",
+      "run",
+      "pytest"
+    ]
+  },
+  "uv": {
+    "rule": "uv",
+    "variant": "",
+    "install": [
+      "uv",
+      "sync",
+      "--locked"
+    ],
+    "test": [
+      "uv",
+      "run",
+      "pytest"
+    ]
+  },
+  "pipenv-unlocked": {
+    "rule": "pipenv",
+    "variant": "",
+    "install": [
+      "pipenv",
+      "install"
+    ]
+  },
+  "pipenv": {
+    "rule": "pipenv",
+    "variant": "locked",
+    "install": [
+      "pipenv",
+      "sync"
+    ]
+  },
+  "pdm": {
+    "rule": "pdm",
+    "variant": "",
+    "install": [
+      "pdm",
+      "install"
+    ],
+    "test": [
+      "pdm",
+      "run",
+      "pytest"
+    ]
+  },
+  "pdm-lock": {
+    "rule": "pdm",
+    "variant": "locked",
+    "install": [
+      "pdm",
+      "sync"
+    ]
+  },
+  "dotnet-sdk": {
+    "rule": "dotnet",
+    "variant": "",
+    "build": [],
+    "test": []
+  },
+  "go": {
+    "rule": "go",
+    "variant": "",
+    "install": [
+      "go",
+      "mod",
+      "download"
+    ],
+    "build": [
+      "go",
+      "build",
+      "./..."
+    ],
+    "test": [
+      "go",
+      "test",
+      "./..."
+    ],
+    "fastTest": [
+      "go",
+      "test",
+      "-short",
+      "./..."
+    ]
+  },
+  "go-workspace": {
+    "rule": "go-workspace",
+    "variant": "",
+    "build": [],
+    "test": []
+  },
+  "cargo": {
+    "rule": "cargo",
+    "variant": "",
+    "install": [],
+    "build": [
+      "cargo",
+      "build"
+    ],
+    "test": [
+      "cargo",
+      "test"
+    ]
+  },
+  "dotnet": {
+    "rule": "dotnet",
+    "variant": "solution",
+    "build": [
+      "dotnet",
+      "build",
+      "./Example Space.slnx"
+    ],
+    "test": [
+      "dotnet",
+      "test",
+      "./Example Space.slnx"
+    ]
+  },
+  "dotnet-project": {
+    "rule": "dotnet",
+    "variant": "project",
+    "install": [
+      "dotnet",
+      "restore",
+      "./Sample.csproj"
+    ]
+  },
+  "maven": {
+    "rule": "maven",
+    "variant": "",
+    "build": [
+      "mvn",
+      "-B",
+      "package",
+      "-DskipTests"
+    ],
+    "test": [
+      "mvn",
+      "-B",
+      "verify"
+    ]
+  },
+  "maven-wrapper": {
+    "rule": "maven",
+    "variant": "wrapper",
+    "build": [
+      "./mvnw",
+      "-B",
+      "package",
+      "-DskipTests"
+    ],
+    "test": [
+      "./mvnw",
+      "-B",
+      "verify"
+    ],
+    "fastTest": [
+      "./mvnw",
+      "-B",
+      "test"
+    ]
+  },
+  "gradle": {
+    "rule": "gradle",
+    "variant": "",
+    "build": [
+      "gradle",
+      "assemble"
+    ],
+    "test": [
+      "gradle",
+      "check"
+    ]
+  },
+  "make": {
+    "rule": "make",
+    "variant": "build-target",
+    "build": [
+      "make",
+      "-f",
+      "./GNUmakefile",
+      "build"
+    ],
+    "test": [
+      "make",
+      "-f",
+      "./GNUmakefile",
+      "test"
+    ]
+  },
+  "cmake": {
+    "rule": "cmake",
+    "variant": "",
+    "build": [
+      "sh",
+      "-c",
+      "cmake -S . -B build && cmake --build build"
+    ],
+    "test": [
+      "ctest",
+      "--test-dir",
+      "build"
+    ],
+    "install": []
+  },
+  "ninja": {
+    "rule": "ninja",
+    "variant": "",
+    "build": [
+      "ninja"
+    ],
+    "test": [
+      "ninja",
+      "test"
+    ]
+  },
+  "bazel": {
+    "rule": "bazel",
+    "variant": "",
+    "build": [
+      "bazel",
+      "build",
+      "//..."
+    ],
+    "test": [
+      "bazel",
+      "test",
+      "//..."
+    ]
+  },
+  "taskfile": {
+    "rule": "taskfile",
+    "variant": "",
+    "build": [
+      "task",
+      "--taskfile",
+      "./Taskfile.yml",
+      "build"
+    ],
+    "test": []
+  },
+  "scala-sbt": {
+    "rule": "scala-sbt",
+    "variant": "",
+    "build": [
+      "sbt",
+      "compile"
+    ],
+    "test": [
+      "sbt",
+      "test"
+    ]
+  },
+  "elixir-mix": {
+    "rule": "elixir-mix",
+    "variant": "",
+    "test": [
+      "mix",
+      "test"
+    ]
+  },
+  "swiftpm": {
+    "rule": "swiftpm",
+    "variant": "",
+    "test": [
+      "swift",
+      "test"
+    ]
+  },
+  "composer": {
+    "rule": "composer",
+    "variant": "",
+    "test": [
+      "composer",
+      "exec",
+      "--",
+      "phpunit"
+    ]
+  },
+  "composer-script": {
+    "rule": "composer",
+    "variant": "test-script",
+    "test": [
+      "composer",
+      "run-script",
+      "test"
+    ]
+  },
+  "bundler": {
+    "rule": "bundler",
+    "variant": "",
+    "test": [
+      "bundle",
+      "exec",
+      "rake",
+      "test"
+    ]
+  },
+  "dart": {
+    "rule": "dart",
+    "variant": "",
+    "install": [
+      "dart",
+      "pub",
+      "get"
+    ],
+    "test": [
+      "dart",
+      "test"
+    ],
+    "lint": [
+      "dart",
+      "analyze"
+    ]
+  },
+  "flutter": {
+    "rule": "dart",
+    "variant": "flutter",
+    "test": [
+      "flutter",
+      "test"
+    ]
+  },
+  "flutter-sdk-dev-dependency": {
+    "rule": "dart",
+    "variant": "flutter",
+    "install": [
+      "flutter",
+      "pub",
+      "get"
+    ],
+    "test": [
+      "flutter",
+      "test"
+    ],
+    "lint": [
+      "flutter",
+      "analyze"
+    ]
+  },
+  "haskell-stack": {
+    "rule": "haskell-stack",
+    "variant": "",
+    "test": [
+      "stack",
+      "test"
+    ]
+  },
+  "haskell-cabal": {
+    "rule": "haskell-cabal",
+    "variant": "",
+    "test": [
+      "cabal",
+      "test",
+      "all"
+    ],
+    "build": [
+      "cabal",
+      "build",
+      "all"
+    ]
+  },
+  "zig": {
+    "rule": "zig",
+    "variant": "declared-test",
+    "test": [
+      "zig",
+      "build",
+      "test"
+    ]
+  },
+  "just": {
+    "rule": "just",
+    "variant": "",
+    "test": [
+      "just",
+      "--justfile",
+      "./justfile",
+      "test"
+    ]
+  },
+  "meson": {
+    "rule": "meson",
+    "variant": "",
+    "build": [
+      "sh",
+      "-c",
+      "meson setup --reconfigure build && meson compile -C build"
+    ],
+    "test": [
+      "meson",
+      "test",
+      "-C",
+      "build"
+    ],
+    "install": []
+  },
+  "gleam": {
+    "rule": "gleam",
+    "variant": "",
+    "test": [
+      "gleam",
+      "test"
+    ]
+  },
+  "crystal-shards": {
+    "rule": "crystal-shards",
+    "variant": "",
+    "test": [
+      "crystal",
+      "spec"
+    ]
+  },
+  "leiningen": {
+    "rule": "leiningen",
+    "variant": "",
+    "test": [
+      "lein",
+      "test"
+    ]
+  },
+  "clojure-cli": {
+    "rule": "clojure-cli",
+    "variant": "",
+    "install": [
+      "clojure",
+      "-P"
+    ]
+  },
+  "rebar3": {
+    "rule": "rebar3",
+    "variant": "",
+    "test": [
+      "rebar3",
+      "eunit"
+    ]
+  },
+  "dune": {
+    "rule": "dune",
+    "variant": "",
+    "test": [
+      "dune",
+      "runtest"
+    ]
+  },
+  "yarn-dev-engines": {
+    "rule": "yarn",
+    "variant": "berry",
+    "version": "4.6.0",
+    "install": [
+      "yarn",
+      "install"
+    ]
+  },
+  "cargo-workspace": {
+    "rule": "cargo",
+    "variant": "",
+    "build": [
+      "cargo",
+      "build",
+      "--workspace"
+    ],
+    "test": [
+      "cargo",
+      "test",
+      "--workspace"
+    ],
+    "install": [
+      "cargo",
+      "fetch"
+    ]
+  },
+  "gradle-wrapper": {
+    "rule": "gradle",
+    "variant": "wrapper",
+    "build": [
+      "./gradlew",
+      "assemble"
+    ],
+    "test": [
+      "./gradlew",
+      "check"
+    ],
+    "fastTest": [
+      "./gradlew",
+      "test"
+    ]
+  },
+  "make-all": {
+    "rule": "make",
+    "variant": "all-target",
+    "build": [
+      "make",
+      "-f",
+      "./Makefile",
+      "all"
+    ],
+    "test": [
+      "make",
+      "-f",
+      "./Makefile",
+      "test"
+    ]
+  },
+  "pip-package": {
+    "rule": "python",
+    "variant": "",
+    "install": [
+      "python",
+      "-m",
+      "pip",
+      "install",
+      "."
+    ],
+    "build": [
+      "python",
+      "-m",
+      "build"
+    ]
+  },
+  "hatch": {
+    "rule": "hatch",
+    "variant": "",
+    "install": [
+      "hatch",
+      "env",
+      "create",
+      "default"
+    ],
+    "build": [
+      "hatch",
+      "build"
+    ],
+    "test": [
+      "hatch",
+      "test"
+    ]
+  },
+  "nox": {
+    "rule": "nox",
+    "variant": "",
+    "test": [
+      "python",
+      "-m",
+      "nox",
+      "-s",
+      "tests"
+    ]
+  },
+  "rye": {
+    "rule": "rye",
+    "variant": "",
+    "install": [
+      "rye",
+      "sync",
+      "--no-lock"
+    ],
+    "test": [
+      "rye",
+      "test"
+    ]
+  },
+  "tox": {
+    "rule": "tox",
+    "variant": "",
+    "test": [
+      "tox",
+      "-e",
+      "test"
+    ]
+  },
+  "unittest-root": {
+    "rule": "unittest",
+    "variant": "root",
+    "test": [
+      "python",
+      "-m",
+      "unittest",
+      "discover"
+    ]
+  },
+  "unittest-tests": {
+    "rule": "unittest",
+    "variant": "tests-directory",
+    "test": [
+      "python",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tests"
+    ]
+  },
+  "uv-workspace": {
+    "rule": "uv",
+    "variant": "",
+    "install": [
+      "uv",
+      "sync"
+    ]
+  },
+  "composer-custom-bin": {
+    "rule": "composer",
+    "variant": "",
+    "test": [
+      "composer",
+      "exec",
+      "--",
+      "phpunit"
+    ]
+  },
+  "rebar3-common-test": {
+    "rule": "rebar3",
+    "variant": "common-test",
+    "test": [
+      "rebar3",
+      "do",
+      "eunit,",
+      "ct"
+    ]
+  },
+  "tox-lint": {
+    "rule": "tox",
+    "variant": "",
+    "lint": [
+      "tox",
+      "-e",
+      "lint"
+    ]
+  },
+  "tox-pytest-without-test-environment": {
+    "rule": "tox",
+    "variant": "pytest-without-test-environment",
+    "test": [
+      "python",
+      "-m",
+      "pytest"
+    ]
+  },
+  "pytest-dependency": {
+    "rule": "pytest",
+    "variant": "",
+    "test": [
+      "python",
+      "-m",
+      "pytest"
+    ]
+  },
+  "python-unittest-default": {
+    "rule": "python",
+    "variant": "",
+    "test": [
+      "python",
+      "-m",
+      "unittest",
+      "discover"
+    ]
+  },
+  "python-tests-directory": {
+    "rule": "python",
+    "variant": "",
+    "test": [
+      "python",
+      "-m",
+      "pytest"
+    ]
+  },
+  "django": {
+    "rule": "django",
+    "variant": "",
+    "test": [
+      "python",
+      "manage.py",
+      "test"
+    ],
+    "lint": [
+      "python",
+      "manage.py",
+      "check"
+    ],
+    "appStart": [
+      "python",
+      "manage.py",
+      "runserver"
+    ]
+  },
+  "rails": {
+    "rule": "rails",
+    "variant": "",
+    "test": [
+      "bin/rails",
+      "test"
+    ]
+  },
+  "rspec": {
+    "rule": "rspec",
+    "variant": "",
+    "test": [
+      "rspec"
+    ],
+    "fastTest": [
+      "rspec",
+      "--fail-fast"
+    ]
+  },
+  "rspec-binstub": {
+    "rule": "rspec",
+    "variant": "binstub",
+    "test": [
+      "bin/rspec"
+    ],
+    "fastTest": [
+      "bin/rspec",
+      "--fail-fast"
+    ]
+  },
+  "rspec-bundler": {
+    "rule": "rspec",
+    "variant": "bundler",
+    "test": [
+      "bundle",
+      "exec",
+      "rspec"
+    ],
+    "fastTest": [
+      "bundle",
+      "exec",
+      "rspec",
+      "--fail-fast"
+    ]
+  },
+  "rake": {
+    "rule": "rake",
+    "variant": "",
+    "test": [
+      "rake"
+    ]
+  },
+  "rake-binstub": {
+    "rule": "rake",
+    "variant": "default-binstub",
+    "test": [
+      "bin/rake"
+    ]
+  },
+  "laravel": {
+    "rule": "laravel",
+    "variant": "",
+    "test": [
+      "php",
+      "artisan",
+      "test"
+    ]
+  },
+  "phpunit": {
+    "rule": "phpunit",
+    "variant": "composer-binary",
+    "test": [
+      "composer",
+      "exec",
+      "--",
+      "phpunit"
+    ]
+  },
+  "pest": {
+    "rule": "pest",
+    "variant": "composer-binary",
+    "test": [
+      "composer",
+      "exec",
+      "--",
+      "pest"
+    ]
+  },
+  "codeception": {
+    "rule": "codeception",
+    "variant": "composer-binary",
+    "test": [
+      "composer",
+      "exec",
+      "--",
+      "codecept",
+      "run"
+    ]
+  },
+  "behat": {
+    "rule": "behat",
+    "variant": "composer-binary",
+    "test": [
+      "composer",
+      "exec",
+      "--",
+      "behat"
+    ]
+  },
+  "phpspec": {
+    "rule": "phpspec",
+    "variant": "composer-binary",
+    "test": [
+      "composer",
+      "exec",
+      "--",
+      "phpspec",
+      "run"
+    ]
+  },
+  "atoum": {
+    "rule": "atoum",
+    "variant": "composer-binary",
+    "test": [
+      "composer",
+      "exec",
+      "--",
+      "atoum"
+    ]
+  },
+  "kahlan": {
+    "rule": "kahlan",
+    "variant": "composer-binary",
+    "test": [
+      "composer",
+      "exec",
+      "--",
+      "kahlan"
+    ]
+  },
+  "peridot": {
+    "rule": "peridot",
+    "variant": "composer-binary",
+    "test": [
+      "composer",
+      "exec",
+      "--",
+      "peridot"
+    ]
+  },
+  "xcode": {
+    "rule": "xcode",
+    "variant": "",
+    "build": [
+      "xcodebuild",
+      "-project",
+      "./Sample.xcodeproj",
+      "build"
+    ]
+  },
+  "xcode-workspace": {
+    "rule": "xcode-workspace",
+    "variant": "",
+    "build": []
+  },
+  "autotools": {
+    "rule": "autotools",
+    "variant": "",
+    "install": [],
+    "build": [
+      "sh",
+      "-c",
+      "autoreconf -fi && ./configure && make"
+    ],
+    "test": [
+      "make",
+      "check"
+    ]
+  },
+  "autotools-configure": {
+    "rule": "autotools",
+    "variant": "configure-ready",
+    "install": [],
+    "build": [
+      "sh",
+      "-c",
+      "./configure && make"
+    ]
+  },
+  "rush": {
+    "rule": "rush",
+    "variant": "",
+    "install": [
+      "rush",
+      "install"
+    ],
+    "build": [
+      "rush",
+      "build"
+    ],
+    "test": [
+      "rush",
+      "test"
+    ]
+  },
+  "mill": {
+    "rule": "mill",
+    "variant": "",
+    "build": [
+      "mill",
+      "__.compile"
+    ],
+    "test": [
+      "mill",
+      "__.test"
+    ]
+  },
+  "mill-launcher": {
+    "rule": "mill",
+    "variant": "launcher",
+    "build": [
+      "./mill",
+      "__.compile"
+    ]
+  },
+  "perl": {
+    "rule": "perl",
+    "variant": "",
+    "install": [
+      "cpanm",
+      "--installdeps",
+      "."
+    ],
+    "test": [
+      "prove",
+      "-lr",
+      "t"
+    ]
+  },
+  "perl-module-build": {
+    "rule": "perl",
+    "variant": "module-build",
+    "test": [
+      "sh",
+      "-c",
+      "perl Build.PL && ./Build test"
+    ]
+  },
+  "perl-make-maker": {
+    "rule": "perl",
+    "variant": "make-maker",
+    "test": [
+      "sh",
+      "-c",
+      "perl Makefile.PL && make test"
+    ]
+  },
+  "r-package": {
+    "rule": "r-package",
+    "variant": "",
+    "install": [
+      "Rscript",
+      "-e",
+      "pak::local_install_deps()"
+    ],
+    "build": [
+      "R",
+      "CMD",
+      "build",
+      "."
+    ],
+    "test": [
+      "R",
+      "CMD",
+      "check",
+      "--no-manual",
+      "."
+    ]
+  },
+  "ant": {
+    "rule": "ant",
+    "variant": "",
+    "build": [
+      "ant"
+    ],
+    "test": [
+      "ant",
+      "test"
+    ]
+  },
+  "julia": {
+    "rule": "julia",
+    "variant": "",
+    "install": [
+      "julia",
+      "--project=.",
+      "-e",
+      "using Pkg; Pkg.instantiate()"
+    ],
+    "build": [
+      "julia",
+      "--project=.",
+      "-e",
+      "using Pkg; Pkg.build()"
+    ],
+    "test": [
+      "julia",
+      "--project=.",
+      "-e",
+      "using Pkg; Pkg.test()"
+    ]
+  },
+  "conda": {
+    "rule": "conda",
+    "variant": "",
+    "install": [
+      "conda",
+      "env",
+      "update",
+      "--file",
+      "./environment.yml"
+    ]
+  },
+  "typescript": {
+    "rule": "typescript",
+    "variant": "",
+    "build": [
+      "npx",
+      "tsc",
+      "-p",
+      "tsconfig.json"
+    ]
+  },
+  "typescript-references": {
+    "rule": "typescript",
+    "variant": "references",
+    "build": [
+      "npx",
+      "tsc",
+      "-b",
+      "tsconfig.json"
+    ]
+  },
+  "gulp": {
+    "rule": "gulp",
+    "variant": "",
+    "build": [
+      "npx",
+      "gulp"
+    ]
+  },
+  "grunt": {
+    "rule": "grunt",
+    "variant": "",
+    "build": [
+      "npx",
+      "grunt"
+    ]
+  },
+  "jake": {
+    "rule": "jake",
+    "variant": "",
+    "build": [
+      "npx",
+      "jake"
+    ]
+  },
+  "cocoapods": {
+    "rule": "cocoapods",
+    "variant": "",
+    "install": [
+      "pod",
+      "install"
+    ]
+  },
+  "raku": {
+    "rule": "raku",
+    "variant": "",
+    "install": [
+      "zef",
+      "install",
+      "--deps-only",
+      "."
+    ],
+    "test": [
+      "zef",
+      "test",
+      "."
+    ]
+  },
+  "dub": {
+    "rule": "dub",
+    "variant": "",
+    "build": [
+      "dub",
+      "build"
+    ],
+    "test": [
+      "dub",
+      "test"
+    ]
+  },
+  "nimble": {
+    "rule": "nimble",
+    "variant": "",
+    "install": [
+      "nimble",
+      "install",
+      "-d"
+    ],
+    "build": [
+      "nimble",
+      "build"
+    ],
+    "test": [
+      "nimble",
+      "test"
+    ]
+  },
+  "spago": {
+    "rule": "spago",
+    "variant": "",
+    "install": [
+      "spago",
+      "install"
+    ],
+    "build": [
+      "spago",
+      "build"
+    ],
+    "test": [
+      "spago",
+      "test"
+    ]
+  },
+  "fortran-fpm": {
+    "rule": "fortran-fpm",
+    "variant": "",
+    "build": [
+      "fpm",
+      "build"
+    ],
+    "test": [
+      "fpm",
+      "test"
+    ]
+  },
+  "v": {
+    "rule": "v",
+    "variant": "",
+    "install": [
+      "v",
+      "install"
+    ],
+    "build": [
+      "v",
+      "."
+    ],
+    "test": [
+      "v",
+      "test",
+      "."
+    ]
+  },
+  "xmake": {
+    "rule": "xmake",
+    "variant": "",
+    "build": [
+      "xmake"
+    ],
+    "test": [
+      "xmake",
+      "test"
+    ]
+  },
+  "conan": {
+    "rule": "conan",
+    "variant": "",
+    "install": [
+      "conan",
+      "install",
+      ".",
+      "--build=missing"
+    ]
+  },
+  "vcpkg": {
+    "rule": "vcpkg",
+    "variant": "",
+    "install": [
+      "vcpkg",
+      "install"
+    ]
+  },
+  "opam": {
+    "rule": "opam",
+    "variant": "",
+    "install": [
+      "opam",
+      "install",
+      ".",
+      "--deps-only",
+      "--with-test"
+    ]
+  },
+  "luarocks": {
+    "rule": "luarocks",
+    "variant": "",
+    "install": [
+      "luarocks",
+      "install",
+      "--only-deps",
+      "./sample-1.0-1.rockspec"
+    ],
+    "build": [
+      "luarocks",
+      "make"
+    ]
+  },
+  "busted": {
+    "rule": "busted",
+    "variant": "",
+    "test": [
+      "busted"
+    ]
+  },
+  "nix-flake": {
+    "rule": "nix-flake",
+    "variant": "",
+    "build": [
+      "nix",
+      "build"
+    ],
+    "test": [
+      "nix",
+      "flake",
+      "check"
+    ]
+  },
+  "nix-build": {
+    "rule": "nix-build",
+    "variant": "",
+    "build": [
+      "nix-build"
+    ]
+  },
+  "helm": {
+    "rule": "helm",
+    "variant": "",
+    "install": [
+      "helm",
+      "dependency",
+      "build"
+    ],
+    "build": [
+      "helm",
+      "package",
+      "."
+    ],
+    "lint": [
+      "helm",
+      "lint",
+      "."
+    ]
+  },
+  "kustomize": {
+    "rule": "kustomize",
+    "variant": "",
+    "build": [
+      "kustomize",
+      "build",
+      "."
+    ]
+  },
+  "quarto": {
+    "rule": "quarto",
+    "variant": "",
+    "build": [
+      "quarto",
+      "render"
+    ]
+  },
+  "daml": {
+    "rule": "daml",
+    "variant": "",
+    "build": [
+      "daml",
+      "build"
+    ],
+    "test": [
+      "daml",
+      "test"
+    ]
+  },
+  "smithy": {
+    "rule": "smithy",
+    "variant": "",
+    "build": [
+      "smithy",
+      "build"
+    ]
+  },
+  "terraform": {
+    "rule": "terraform",
+    "variant": "",
+    "install": [
+      "terraform",
+      "init",
+      "-backend=false"
+    ],
+    "test": [
+      "terraform",
+      "test"
+    ],
+    "lint": [
+      "terraform",
+      "validate"
+    ]
+  },
+  "hugo": {
+    "rule": "hugo",
+    "variant": "",
+    "build": [
+      "hugo"
+    ]
+  },
+  "mkdocs": {
+    "rule": "mkdocs",
+    "variant": "",
+    "build": [
+      "mkdocs",
+      "build"
+    ]
+  },
+  "matlab-build": {
+    "rule": "matlab-build",
+    "variant": "",
+    "build": [
+      "matlab",
+      "-batch",
+      "buildtool"
+    ]
+  },
+  "latexmk": {
+    "rule": "latexmk",
+    "variant": "",
+    "build": [
+      "latexmk",
+      "-pdf"
+    ]
+  },
+  "mise-tasks": {
+    "rule": "mise-tasks",
+    "variant": "",
+    "test": [
+      "mise",
+      "run",
+      "test"
+    ]
+  },
+  "devbox": {
+    "rule": "devbox",
+    "variant": "",
+    "test": [
+      "devbox",
+      "run",
+      "test"
+    ]
+  },
+  "pixi": {
+    "rule": "pixi",
+    "variant": "",
+    "test": [
+      "pixi",
+      "run",
+      "test"
+    ]
+  },
+  "vite": {
+    "rule": "vite",
+    "variant": "",
+    "build": [
+      "npx",
+      "vite",
+      "build"
+    ],
+    "appStart": [
+      "npx",
+      "vite"
+    ]
+  },
+  "next": {
+    "rule": "next",
+    "variant": "",
+    "build": [
+      "npx",
+      "next",
+      "build"
+    ]
+  },
+  "astro": {
+    "rule": "astro",
+    "variant": "",
+    "build": [
+      "npx",
+      "astro",
+      "build"
+    ]
+  },
+  "nuxt": {
+    "rule": "nuxt",
+    "variant": "",
+    "build": [
+      "npx",
+      "nuxt",
+      "build"
+    ]
+  },
+  "angular": {
+    "rule": "angular",
+    "variant": "",
+    "build": [
+      "npx",
+      "ng",
+      "build"
+    ],
+    "test": [
+      "npx",
+      "ng",
+      "test",
+      "--watch=false"
+    ]
+  },
+  "create-react-app": {
+    "rule": "create-react-app",
+    "variant": "",
+    "build": [
+      "npx",
+      "react-scripts",
+      "build"
+    ],
+    "test": [
+      "npx",
+      "react-scripts",
+      "test",
+      "--watchAll=false"
+    ]
+  },
+  "expo": {
+    "rule": "expo",
+    "variant": "",
+    "build": [
+      "npx",
+      "expo",
+      "export"
+    ]
+  },
+  "sveltekit": {
+    "rule": "sveltekit",
+    "variant": "",
+    "build": [
+      "npx",
+      "vite",
+      "build"
+    ]
+  },
+  "react-router": {
+    "rule": "react-router",
+    "variant": "",
+    "build": [
+      "npx",
+      "react-router",
+      "build"
+    ]
+  },
+  "tanstack-start": {
+    "rule": "tanstack-start",
+    "variant": "",
+    "build": [
+      "npx",
+      "vite",
+      "build"
+    ]
+  },
+  "gatsby": {
+    "rule": "gatsby",
+    "variant": "",
+    "build": [
+      "npx",
+      "gatsby",
+      "build"
+    ]
+  },
+  "docusaurus": {
+    "rule": "docusaurus",
+    "variant": "",
+    "build": [
+      "npx",
+      "docusaurus",
+      "build"
+    ]
+  },
+  "eleventy": {
+    "rule": "eleventy",
+    "variant": "",
+    "build": [
+      "npx",
+      "eleventy"
+    ]
+  },
+  "webpack": {
+    "rule": "webpack",
+    "variant": "",
+    "build": [
+      "npx",
+      "webpack"
+    ]
+  },
+  "remix": {
+    "rule": "remix",
+    "variant": "",
+    "build": [
+      "npx",
+      "remix",
+      "vite:build"
+    ]
+  },
+  "remix-classic": {
+    "rule": "remix",
+    "variant": "classic",
+    "build": [
+      "npx",
+      "remix",
+      "build"
+    ]
+  },
+  "jekyll": {
+    "rule": "jekyll",
+    "variant": "",
+    "build": [
+      "bundle",
+      "exec",
+      "jekyll",
+      "build"
+    ]
+  },
+  "pelican": {
+    "rule": "pelican",
+    "variant": "",
+    "build": [
+      "pelican",
+      "content"
+    ]
+  },
+  "zig-source": {
+    "rule": "zig-source",
+    "variant": "",
+    "test": [
+      "zig",
+      "test",
+      "./lib.zig"
+    ]
+  },
+  "go-dep": {
+    "rule": "go-dep",
+    "variant": "",
+    "install": [
+      "dep",
+      "ensure"
+    ]
+  },
+  "go-dep-locked": {
+    "rule": "go-dep",
+    "variant": "locked",
+    "install": [
+      "dep",
+      "ensure",
+      "-vendor-only"
+    ]
+  },
+  "glide": {
+    "rule": "glide",
+    "variant": "",
+    "install": [
+      "glide",
+      "install"
+    ]
+  },
+  "ada": {
+    "rule": "ada",
+    "variant": "",
+    "build": [
+      "gprbuild",
+      "-P",
+      "./sample.gpr",
+      "-p"
+    ]
+  },
+  "elm": {
+    "rule": "elm",
+    "variant": "",
+    "build": [
+      "elm",
+      "make",
+      "./src/Main.elm"
+    ],
+    "test": [
+      "elm-test"
+    ]
+  },
+  "haxe": {
+    "rule": "haxe",
+    "variant": "",
+    "install": [
+      "haxelib",
+      "install",
+      "./build.hxml"
+    ],
+    "build": [
+      "haxe",
+      "./build.hxml"
+    ]
+  },
+  "smalltalk": {
+    "rule": "smalltalk",
+    "variant": "",
+    "test": [
+      "smalltalkci"
+    ]
+  },
+  "carthage": {
+    "rule": "carthage",
+    "variant": "",
+    "install": [
+      "carthage",
+      "bootstrap",
+      "--use-xcframeworks"
+    ]
+  },
+  "mint": {
+    "rule": "mint",
+    "variant": "",
+    "install": [
+      "mint",
+      "bootstrap"
+    ]
+  },
+  "paket": {
+    "rule": "paket",
+    "variant": "",
+    "install": [
+      "dotnet",
+      "paket",
+      "restore"
+    ]
+  },
+  "jsonnet-bundler": {
+    "rule": "jsonnet-bundler",
+    "variant": "",
+    "install": [
+      "jb",
+      "install"
+    ]
+  },
+  "r10k": {
+    "rule": "r10k",
+    "variant": "",
+    "install": [
+      "r10k",
+      "puppetfile",
+      "install"
+    ]
+  },
+  "opentofu": {
+    "rule": "opentofu",
+    "variant": "",
+    "install": [
+      "tofu",
+      "init",
+      "-backend=false"
+    ],
+    "test": [
+      "tofu",
+      "test"
+    ],
+    "lint": [
+      "tofu",
+      "validate"
+    ]
+  },
+  "xcodegen": {
+    "rule": "xcodegen",
+    "variant": "",
+    "install": [
+      "xcodegen",
+      "generate"
+    ]
+  },
+  "batect": {
+    "rule": "batect",
+    "variant": "",
+    "test": [
+      "./batect",
+      "test"
+    ]
+  },
+  "fastlane": {
+    "rule": "fastlane",
+    "variant": "",
+    "test": [
+      "fastlane",
+      "test"
+    ]
+  },
+  "ansible-galaxy": {
+    "rule": "ansible-galaxy",
+    "variant": "",
+    "install": [
+      "ansible-galaxy",
+      "install",
+      "-r",
+      "./requirements.yml"
+    ]
+  },
+  "bazelisk": {
+    "rule": "bazel",
+    "variant": "bazelisk",
+    "build": [
+      "bazelisk",
+      "build",
+      "//..."
+    ]
+  },
+  "make-default": {
+    "rule": "make",
+    "variant": "",
+    "build": [
+      "make",
+      "-f",
+      "./Makefile"
+    ]
+  },
+  "eslint": {
+    "rule": "eslint",
+    "variant": "",
+    "lint": [
+      "npx",
+      "eslint",
+      "."
+    ]
+  },
+  "biome": {
+    "rule": "biome",
+    "variant": "",
+    "lint": [
+      "npx",
+      "biome",
+      "lint",
+      "."
+    ]
+  },
+  "oxlint": {
+    "rule": "oxlint",
+    "variant": "",
+    "lint": [
+      "npx",
+      "oxlint"
+    ]
+  },
+  "stylelint": {
+    "rule": "stylelint",
+    "variant": "",
+    "lint": [
+      "npx",
+      "stylelint",
+      "**/*.{css,scss}"
+    ]
+  },
+  "ruff": {
+    "rule": "ruff",
+    "variant": "",
+    "lint": [
+      "ruff",
+      "check",
+      "."
+    ]
+  },
+  "flake8": {
+    "rule": "flake8",
+    "variant": "",
+    "lint": [
+      "flake8"
+    ]
+  },
+  "pylint": {
+    "rule": "pylint",
+    "variant": "",
+    "lint": [
+      "pylint",
+      "--recursive=y",
+      "."
+    ]
+  },
+  "standard-js": {
+    "rule": "standard-js",
+    "variant": "",
+    "lint": [
+      "npx",
+      "standard"
+    ]
+  },
+  "golangci-lint": {
+    "rule": "golangci-lint",
+    "variant": "",
+    "lint": [
+      "golangci-lint",
+      "run"
+    ]
+  },
+  "markdownlint-cli2": {
+    "rule": "markdownlint-cli2",
+    "variant": "",
+    "lint": [
+      "npx",
+      "markdownlint-cli2",
+      "**/*.md",
+      "#node_modules"
+    ]
+  },
+  "markdownlint": {
+    "rule": "markdownlint",
+    "variant": "",
+    "lint": [
+      "npx",
+      "markdownlint",
+      "."
+    ]
+  },
+  "rubocop": {
+    "rule": "rubocop",
+    "variant": "",
+    "lint": [
+      "rubocop"
+    ]
+  },
+  "standardrb": {
+    "rule": "standardrb",
+    "variant": "",
+    "lint": [
+      "standardrb"
+    ]
+  },
+  "swiftlint": {
+    "rule": "swiftlint",
+    "variant": "",
+    "lint": [
+      "swiftlint",
+      "lint"
+    ]
+  },
+  "yamllint": {
+    "rule": "yamllint",
+    "variant": "",
+    "lint": [
+      "yamllint",
+      "."
+    ]
+  },
+  "sqlfluff": {
+    "rule": "sqlfluff",
+    "variant": "",
+    "lint": [
+      "sqlfluff",
+      "lint",
+      "."
+    ]
+  },
+  "tflint": {
+    "rule": "tflint",
+    "variant": "",
+    "lint": [
+      "tflint",
+      "--recursive"
+    ]
+  },
+  "vale": {
+    "rule": "vale",
+    "variant": "",
+    "lint": [
+      "vale",
+      "."
+    ]
+  },
+  "ansible-lint": {
+    "rule": "ansible-lint",
+    "variant": "",
+    "lint": [
+      "ansible-lint"
+    ]
+  },
+  "buf": {
+    "rule": "buf",
+    "variant": "",
+    "lint": [
+      "buf",
+      "lint"
+    ]
+  },
+  "codespell": {
+    "rule": "codespell",
+    "variant": "",
+    "lint": [
+      "codespell"
+    ]
+  },
+  "remark-lint": {
+    "rule": "remark-lint",
+    "variant": "",
+    "lint": [
+      "npx",
+      "remark",
+      ".",
+      "--frail"
+    ]
+  },
+  "djlint": {
+    "rule": "djlint",
+    "variant": "",
+    "lint": [
+      "djlint",
+      ".",
+      "--lint"
+    ]
+  },
+  "zizmor": {
+    "rule": "zizmor",
+    "variant": "",
+    "lint": [
+      "zizmor",
+      "."
+    ]
+  },
+  "rumdl": {
+    "rule": "rumdl",
+    "variant": "",
+    "lint": [
+      "rumdl",
+      "check",
+      "."
+    ]
+  },
+  "ls-lint": {
+    "rule": "ls-lint",
+    "variant": "",
+    "lint": [
+      "ls-lint"
+    ]
+  },
+  "typos": {
+    "rule": "typos",
+    "variant": "",
+    "lint": [
+      "typos"
+    ]
+  },
+  "clj-kondo": {
+    "rule": "clj-kondo",
+    "variant": "",
+    "lint": [
+      "clj-kondo",
+      "--lint",
+      "src",
+      "test"
+    ]
+  },
+  "cppcheck": {
+    "rule": "cppcheck",
+    "variant": "",
+    "lint": [
+      "cppcheck",
+      "--project=compile_commands.json"
+    ]
+  },
+  "cpplint": {
+    "rule": "cpplint",
+    "variant": "",
+    "lint": [
+      "cpplint",
+      "--recursive",
+      "."
+    ]
+  },
+  "luacheck": {
+    "rule": "luacheck",
+    "variant": "",
+    "lint": [
+      "luacheck",
+      "."
+    ]
+  },
+  "lintr": {
+    "rule": "lintr",
+    "variant": "",
+    "lint": [
+      "Rscript",
+      "-e",
+      "if (length(lintr::lint_package())) quit(status = 1L)"
+    ]
+  },
+  "protolint": {
+    "rule": "protolint",
+    "variant": "",
+    "lint": [
+      "protolint",
+      "lint",
+      "."
+    ]
+  },
+  "revive": {
+    "rule": "revive",
+    "variant": "",
+    "lint": [
+      "revive",
+      "./..."
+    ]
+  },
+  "robocop": {
+    "rule": "robocop",
+    "variant": "",
+    "lint": [
+      "robocop",
+      "check"
+    ]
+  },
+  "gherkin-lint": {
+    "rule": "gherkin-lint",
+    "variant": "",
+    "lint": [
+      "npx",
+      "gherkin-lint"
+    ]
+  },
+  "textlint": {
+    "rule": "textlint",
+    "variant": "",
+    "lint": [
+      "npx",
+      "textlint",
+      "."
+    ]
+  },
+  "snakemake-lint": {
+    "rule": "snakemake-lint",
+    "variant": "",
+    "lint": [
+      "snakemake",
+      "--lint"
+    ]
+  },
+  "phpcs": {
+    "rule": "phpcs",
+    "variant": "",
+    "lint": [
+      "phpcs",
+      "."
+    ]
+  },
+  "groovylint": {
+    "rule": "groovylint",
+    "variant": "",
+    "lint": [
+      "npx",
+      "npm-groovy-lint"
+    ]
+  },
+  "editorconfig-checker": {
+    "rule": "editorconfig-checker",
+    "variant": "",
+    "lint": [
+      "editorconfig-checker"
+    ]
+  },
+  "scalafix": {
+    "rule": "scalafix",
+    "variant": "",
+    "lint": [
+      "sbt",
+      "scalafixAll --check"
+    ]
+  },
+  "credo": {
+    "rule": "credo",
+    "variant": "",
+    "lint": [
+      "mix",
+      "credo"
+    ]
+  },
+  "actionlint": {
+    "rule": "actionlint",
+    "variant": "",
+    "lint": [
+      "actionlint"
+    ]
+  },
+  "pre-commit": {
+    "rule": "pre-commit",
+    "variant": "",
+    "lint": [
+      "pre-commit",
+      "run",
+      "--all-files"
+    ]
+  },
+  "ktlint": {
+    "rule": "ktlint",
+    "variant": "",
+    "lint": [
+      "ktlint"
+    ]
+  },
+  "detekt": {
+    "rule": "detekt",
+    "variant": "",
+    "lint": [
+      "detekt",
+      "--input",
+      "."
+    ]
+  },
+  "hadolint": {
+    "rule": "hadolint",
+    "variant": "",
+    "lint": [
+      "hadolint",
+      "Dockerfile"
+    ]
+  },
+  "psscriptanalyzer": {
+    "rule": "psscriptanalyzer",
+    "variant": "",
+    "lint": [
+      "pwsh",
+      "-NoProfile",
+      "-Command",
+      "Invoke-ScriptAnalyzer -Path . -Recurse -Settings PSScriptAnalyzerSettings.psd1 -EnableExit"
+    ]
+  },
+  "build-script": {
+    "rule": "build-script",
+    "variant": "",
+    "build": [
+      "sh",
+      "./build.sh"
+    ]
+  },
+  "deno-lint-task": {
+    "rule": "deno-lint-task",
+    "variant": ""
+  },
+  "node-script-aliases": {
+    "rule": "node-manifest",
+    "variant": "",
+    "build": [
+      "npm",
+      "run",
+      "compile"
+    ],
+    "test": [
+      "npm",
+      "run",
+      "test:unit"
+    ],
+    "lint": [
+      "npm",
+      "run",
+      "test:lint"
+    ]
+  },
+  "typescript-no-emit": {
+    "rule": "typescript",
+    "variant": "check-only",
+    "build": [
+      "npx",
+      "tsc",
+      "-p",
+      "tsconfig.json",
+      "--noEmit"
+    ]
+  },
+  "blitz": {
+    "rule": "blitz",
+    "variant": "",
+    "build": [
+      "npx",
+      "blitz",
+      "build"
+    ]
+  },
+  "hexo": {
+    "rule": "hexo",
+    "variant": "",
+    "build": [
+      "npx",
+      "hexo",
+      "generate"
+    ]
+  },
+  "preact-cli": {
+    "rule": "preact-cli",
+    "variant": "",
+    "build": [
+      "npx",
+      "preact",
+      "build"
+    ]
+  },
+  "solidstart": {
+    "rule": "solidstart",
+    "variant": "",
+    "build": [
+      "npx",
+      "vinxi",
+      "build"
+    ]
+  },
+  "dojo-cli": {
+    "rule": "dojo-cli",
+    "variant": "",
+    "build": [
+      "npx",
+      "dojo",
+      "build",
+      "app"
+    ]
+  },
+  "ember-cli": {
+    "rule": "ember-cli",
+    "variant": "",
+    "build": [
+      "npx",
+      "ember",
+      "build"
+    ]
+  },
+  "vue-cli": {
+    "rule": "vue-cli",
+    "variant": "",
+    "build": [
+      "npx",
+      "vue-cli-service",
+      "build"
+    ]
+  },
+  "scully": {
+    "rule": "scully",
+    "variant": "",
+    "build": [
+      "npx",
+      "scully"
+    ]
+  },
+  "ionic-cli": {
+    "rule": "ionic-cli",
+    "variant": "",
+    "build": [
+      "npx",
+      "ionic",
+      "build"
+    ]
+  },
+  "polymer-cli": {
+    "rule": "polymer-cli",
+    "variant": "",
+    "build": [
+      "npx",
+      "polymer",
+      "build"
+    ]
+  },
+  "gridsome": {
+    "rule": "gridsome",
+    "variant": "",
+    "build": [
+      "npx",
+      "gridsome",
+      "build"
+    ]
+  },
+  "umi": {
+    "rule": "umi",
+    "variant": "",
+    "build": [
+      "npx",
+      "umi",
+      "build"
+    ]
+  },
+  "sapper": {
+    "rule": "sapper",
+    "variant": "",
+    "build": [
+      "npx",
+      "sapper",
+      "build"
+    ]
+  },
+  "saber": {
+    "rule": "saber",
+    "variant": "",
+    "build": [
+      "npx",
+      "saber",
+      "build"
+    ]
+  },
+  "stencil": {
+    "rule": "stencil",
+    "variant": "",
+    "build": [
+      "npx",
+      "stencil",
+      "build"
+    ]
+  },
+  "redwood": {
+    "rule": "redwood",
+    "variant": "",
+    "build": [
+      "yarn",
+      "redwood",
+      "build"
+    ]
+  },
+  "brunch": {
+    "rule": "brunch",
+    "variant": "",
+    "build": [
+      "npx",
+      "brunch",
+      "build"
+    ]
+  },
+  "vitepress": {
+    "rule": "vitepress",
+    "variant": "",
+    "build": [
+      "npx",
+      "vitepress",
+      "build"
+    ]
+  },
+  "vuepress": {
+    "rule": "vuepress",
+    "variant": "",
+    "build": [
+      "npx",
+      "vuepress",
+      "build"
+    ]
+  },
+  "parcel": {
+    "rule": "parcel",
+    "variant": "",
+    "build": [
+      "npx",
+      "parcel",
+      "build"
+    ]
+  },
+  "sanity": {
+    "rule": "sanity",
+    "variant": "",
+    "build": [
+      "npx",
+      "sanity",
+      "build"
+    ]
+  },
+  "storybook": {
+    "rule": "storybook",
+    "variant": "",
+    "build": [
+      "npx",
+      "storybook",
+      "build"
+    ],
+    "appStart": []
+  },
+  "nitro": {
+    "rule": "nitro",
+    "variant": "",
+    "build": [
+      "npx",
+      "nitro",
+      "build"
+    ]
+  },
+  "nest": {
+    "rule": "nest",
+    "variant": "",
+    "build": [
+      "npx",
+      "nest",
+      "build"
+    ]
+  },
+  "mastra": {
+    "rule": "mastra",
+    "variant": "",
+    "build": [
+      "npx",
+      "mastra",
+      "build"
+    ]
+  },
+  "middleman": {
+    "rule": "middleman",
+    "variant": "",
+    "build": [
+      "bundle",
+      "exec",
+      "middleman",
+      "build"
+    ]
+  },
+  "zola": {
+    "rule": "zola",
+    "variant": "",
+    "build": [
+      "zola",
+      "build"
+    ]
+  },
+  "taplo": {
+    "rule": "taplo",
+    "variant": "",
+    "lint": [
+      "taplo",
+      "check"
+    ]
+  },
+  "cspell": {
+    "rule": "cspell",
+    "variant": "",
+    "lint": [
+      "npx",
+      "cspell",
+      "lint",
+      "**/*"
+    ]
+  },
+  "regal": {
+    "rule": "regal",
+    "variant": "",
+    "lint": [
+      "regal",
+      "lint",
+      "."
+    ]
+  },
+  "shellcheck": {
+    "rule": "shellcheck",
+    "variant": "",
+    "lint": [
+      "sh",
+      "-c",
+      "shellcheck ./*.sh"
+    ]
+  },
+  "npm-package-json-lint": {
+    "rule": "npm-package-json-lint",
+    "variant": "",
+    "lint": [
+      "npx",
+      "npmPkgJsonLint",
+      "."
+    ]
+  },
+  "pmd": {
+    "rule": "pmd",
+    "variant": "",
+    "lint": [
+      "pmd",
+      "check",
+      "-R",
+      "pmd-ruleset.xml",
+      "-d",
+      "src"
+    ]
+  },
+  "secretlint": {
+    "rule": "secretlint",
+    "variant": "",
+    "lint": [
+      "npx",
+      "secretlint",
+      "**/*"
+    ]
+  },
+  "aube": {
+    "rule": "aube",
+    "variant": "",
+    "install": [
+      "aube",
+      "install"
+    ],
+    "build": [
+      "aube",
+      "run",
+      "build"
+    ]
+  },
+  "upm": {
+    "rule": "upm",
+    "variant": "",
+    "install": [
+      "upm",
+      "install"
+    ],
+    "build": [
+      "upm",
+      "run",
+      "build"
+    ]
+  },
+  "vlt": {
+    "rule": "vlt",
+    "variant": "",
+    "install": [
+      "vlt",
+      "install"
+    ],
+    "build": [
+      "vlt",
+      "run",
+      "build"
+    ]
+  },
+  "node-dev-fast": {
+    "rule": "node-manifest",
+    "variant": "",
+    "appStart": [
+      "npm",
+      "run",
+      "dev"
+    ],
+    "fastTest": [
+      "npm",
+      "run",
+      "test:fast"
+    ],
+    "test": [
+      "npm",
+      "run",
+      "test"
+    ]
+  },
+  "node-production-start": {
+    "rule": "node-manifest",
+    "variant": "",
+    "appStart": [],
+    "fastTest": [],
+    "test": [
+      "npm",
+      "run",
+      "test:unit"
+    ]
+  },
+  "make-fast-test": {
+    "rule": "make",
+    "variant": "",
+    "fastTest": [
+      "make",
+      "-f",
+      "./Makefile",
+      "test-fast"
+    ]
+  },
+  "taskfile-fast-test": {
+    "rule": "taskfile",
+    "variant": "",
+    "fastTest": [
+      "task",
+      "test:unit"
+    ]
+  },
+  "flask-dev": {
+    "rule": "flask-dev",
+    "variant": "",
+    "appStart": [
+      "flask",
+      "run",
+      "--debug"
+    ]
+  },
+  "fastapi-dev": {
+    "rule": "fastapi-dev",
+    "variant": "",
+    "appStart": [
+      "fastapi",
+      "dev"
+    ]
+  },
+  "procfile-dev": {
+    "rule": "procfile-dev",
+    "variant": "",
+    "appStart": [
+      "foreman",
+      "start",
+      "-f",
+      "Procfile.dev",
+      "web"
+    ]
+  },
+  "procfile-local": {
+    "rule": "procfile-local",
+    "variant": "",
+    "appStart": [
+      "foreman",
+      "start",
+      "web"
+    ]
+  },
+  "mypy": {
+    "rule": "mypy",
+    "variant": "",
+    "build": [
+      "mypy",
+      "."
+    ]
+  },
+  "pyright": {
+    "rule": "pyright",
+    "variant": "",
+    "build": [
+      "pyright"
+    ]
+  },
+  "phpstan": {
+    "rule": "phpstan",
+    "variant": "",
+    "build": [
+      "phpstan",
+      "analyse"
+    ]
+  },
+  "psalm": {
+    "rule": "psalm",
+    "variant": "",
+    "build": [
+      "psalm"
+    ]
+  },
+  "type-check-behind-build": {
+    "rule": "typescript",
+    "variant": "",
+    "build": [
+      "npm",
+      "run",
+      "build"
+    ]
+  },
+  "nox-fast": {
+    "rule": "nox",
+    "variant": "",
+    "fastTest": [
+      "python",
+      "-m",
+      "nox",
+      "-s",
+      "unit_tests"
+    ]
+  },
+  "tox-unit": {
+    "rule": "tox",
+    "variant": "",
+    "fastTest": [
+      "tox",
+      "-e",
+      "unit"
+    ]
+  },
+  "deno-dev-task": {
+    "rule": "deno-dev-task",
+    "variant": "",
+    "appStart": [
+      "deno",
+      "task",
+      "dev"
+    ]
+  },
+  "perlcritic": {
+    "rule": "perlcritic",
+    "variant": "",
+    "lint": [
+      "perlcritic",
+      "."
+    ]
+  },
+  "htmlhint": {
+    "rule": "htmlhint",
+    "variant": "",
+    "lint": [
+      "npx",
+      "htmlhint",
+      "**/*.html"
+    ]
+  },
+  "jscpd": {
+    "rule": "jscpd",
+    "variant": "",
+    "lint": [
+      "npx",
+      "jscpd",
+      "."
+    ]
+  },
+  "coffeelint": {
+    "rule": "coffeelint",
+    "variant": "",
+    "lint": [
+      "coffeelint",
+      "."
+    ]
+  },
+  "cargo-nextest": {
+    "rule": "cargo-nextest",
+    "variant": ""
+  },
+  "hatch-static-analysis": {
+    "rule": "hatch-static-analysis",
+    "variant": "",
+    "lint": [
+      "hatch",
+      "fmt",
+      "--check",
+      "--linter"
+    ]
+  },
+  "android-gradle": {
+    "rule": "android-gradle",
+    "variant": "",
+    "build": [
+      "gradle",
+      "assembleDebug"
+    ],
+    "test": [
+      "gradle",
+      "test"
+    ],
+    "fastTest": [
+      "gradle",
+      "testDebugUnitTest"
+    ],
+    "lint": [
+      "gradle",
+      "lintDebug"
+    ]
+  },
+  "android-gradle-wrapper": {
+    "rule": "android-gradle",
+    "variant": "wrapper",
+    "build": [
+      "./gradlew",
+      "assembleDebug"
+    ],
+    "test": [
+      "./gradlew",
+      "test"
+    ],
+    "fastTest": [
+      "./gradlew",
+      "testDebugUnitTest"
+    ],
+    "lint": [
+      "./gradlew",
+      "lintDebug"
+    ]
+  },
+  "jest-yarn-exec": {
+    "rule": "jest",
+    "variant": "",
+    "test": [
+      "yarn",
+      "exec",
+      "jest"
+    ],
+    "fastTest": []
+  },
+  "mkdocs-uv-docs": {
+    "rule": "mkdocs",
+    "variant": "uv-docs",
+    "appStart": [
+      "uv",
+      "run",
+      "--only-group=docs",
+      "mkdocs",
+      "serve"
+    ]
+  },
+  "hatch-docs-server": {
+    "rule": "hatch-docs-server",
+    "variant": "",
+    "appStart": [
+      "hatch",
+      "run",
+      "docs:serve"
+    ]
+  }
+}

@@ -1,0 +1,1 @@
+-module(smoke_SUITE).

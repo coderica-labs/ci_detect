@@ -1,0 +1,1 @@
+{"scripts":{"dev":"vite --port 4000","start":"next start","test":"jest","test:fast":"jest --bail"}}

@@ -1,0 +1,4 @@
+[tool.rye]
+managed = true
+[tool.pytest.ini_options]
+addopts = "-q"
