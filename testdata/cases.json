@@ -3038,5 +3038,21 @@
       "run",
       "docs:serve"
     ]
+  },
+  "make-help-first": {
+    "rule": "make",
+    "variant": "",
+    "build": [],
+    "test": [
+      "make",
+      "-f",
+      "./Makefile",
+      "test"
+    ]
+  },
+  "make-default-goal-help": {
+    "rule": "make",
+    "variant": "",
+    "build": []
   }
 }
