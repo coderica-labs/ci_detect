@@ -1847,8 +1847,25 @@ rules:
         capture:
           manifest: *make_file
   commands:
+    # A bare make runs the default goal. When that goal is help -- set by
+    # .DEFAULT_GOAL, or help is the first target while .DEFAULT_GOAL is not
+    # set -- it prints usage and builds nothing, so no build is proposed.
+    # Lines make does not read as a first target (blank, comments, recipes,
+    # special targets, $-expanded lines, assignments, define blocks and
+    # directives) may precede it.
     build:
       argv: [make, "-f", "${manifest}"]
+      when:
+        not:
+          some:
+          - file: "{GNUmakefile,makefile,Makefile}"
+            matches: '(?m)^[ \t]*\.DEFAULT_GOAL[ \t]*(?::{1,3}|[?+!])?=[ \t]*help[ \t]*(?:#.*)?$'
+          - every:
+            - not:
+                file: "{GNUmakefile,makefile,Makefile}"
+                matches: '(?m)^[ \t]*\.DEFAULT_GOAL[ \t]*(?::{1,3}|[?+!])?='
+            - file: "{GNUmakefile,makefile,Makefile}"
+              matches: '\A(?:(?:[ \t]*|[ \t]*#[^\n]*|\t[^\n]*|[.$][^\n]*|[^\n:#= \t]+[ \t]*(?::{1,3}|[?+!])?=[^\n]*|define(?:[ \t][^\n]*)?\n(?:[^\n]*\n)*?[ \t]*endef[^\n]*|(?:-include|include|sinclude|ifeq|ifneq|ifdef|ifndef|else|endif|export|unexport|override|undefine|vpath)(?:[ \t][^\n]*)?)\r?\n)*help(?:[ \t]+[A-Za-z0-9_.-]+)*[ \t]*:(?:[^=]|\z)'
       capture:
         manifest: *make_file
     test:
