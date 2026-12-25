@@ -1849,6 +1849,17 @@ rules:
   commands:
     build:
       argv: [make, "-f", "${manifest}"]
+      when:
+        not:
+          some:
+          - file: "{GNUmakefile,makefile,Makefile}"
+            matches: '(?m)^\.DEFAULT_GOAL[ \t]*(?:::|:|\?)?=[ \t]*help[ \t\r]*$'
+          - every:
+            - file: "{GNUmakefile,makefile,Makefile}"
+              matches: '\A(?:(?:[\t#.][^\n]*|[^:\n]*|[^:=\n]*=[^\n]*|[^:\n]*:+=[^\n]*)\n)*help(?:[ \t]+[A-Za-z0-9_.-]+)*[ \t]*:(?:[^=]|\z)'
+            - not:
+                file: "{GNUmakefile,makefile,Makefile}"
+                matches: '(?m)^\.DEFAULT_GOAL[ \t]*(?:::|:|\?)?='
       capture:
         manifest: *make_file
     test:

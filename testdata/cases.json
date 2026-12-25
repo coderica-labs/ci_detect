@@ -1971,6 +1971,31 @@
       "./Makefile"
     ]
   },
+  "make-help-default": {
+    "rule": "make",
+    "variant": "",
+    "build": [],
+    "test": [
+      "make",
+      "-f",
+      "./Makefile",
+      "test"
+    ]
+  },
+  "make-default-goal-help": {
+    "rule": "make",
+    "variant": "",
+    "build": []
+  },
+  "make-default-goal-override": {
+    "rule": "make",
+    "variant": "",
+    "build": [
+      "make",
+      "-f",
+      "./Makefile"
+    ]
+  },
   "eslint": {
     "rule": "eslint",
     "variant": "",
