@@ -948,6 +948,14 @@
       "test"
     ]
   },
+  "rails-setup": {
+    "rule": "rails",
+    "variant": "",
+    "install": [
+      "bin/setup",
+      "--skip-server"
+    ]
+  },
   "rspec": {
     "rule": "rspec",
     "variant": "",

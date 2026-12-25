@@ -2396,7 +2396,18 @@ rules:
   - "https://guides.rubyonrails.org/testing.html"
   - "https://guides.rubyonrails.org/command_line.html#bin-rails-server"
   - "https://github.com/heroku/heroku-buildpack-ruby/blob/1057d6620f694858ae1efad3795c2151621126fd/bin/support/ruby_test.rb#L47-L48"
+  - "https://github.com/rails/rails/blob/24b33779f469e9271d594c8460f24876a6f910c1/railties/lib/rails/generators/rails/app/templates/bin/setup.tt"
   commands:
+    install:
+      origin: declared
+      argv: [bin/setup]
+      when:
+        file: bin/setup
+      append:
+      - when:
+          file: bin/setup
+          matches: "--skip-server"
+        argv: ["--skip-server"]
     test:
       argv: ["bin/rails", "test"]
     app_start:
