@@ -523,6 +523,15 @@
       "phpunit"
     ]
   },
+  "composer-dev-script": {
+    "rule": "composer",
+    "variant": "",
+    "appStart": [
+      "composer",
+      "run-script",
+      "dev"
+    ]
+  },
   "composer-script": {
     "rule": "composer",
     "variant": "test-script",
