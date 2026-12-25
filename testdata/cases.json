@@ -2296,6 +2296,17 @@
       "."
     ]
   },
+  "pint": {
+    "rule": "pint",
+    "variant": "composer-binary",
+    "lint": [
+      "composer",
+      "exec",
+      "--",
+      "pint",
+      "--test"
+    ]
+  },
   "groovylint": {
     "rule": "groovylint",
     "variant": "",

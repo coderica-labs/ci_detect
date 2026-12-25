@@ -162,6 +162,7 @@ ecosystems:
     - kahlan
     - peridot
     - phpcs
+    - pint
     - phpstan
     - psalm
   swift:
@@ -4501,6 +4502,29 @@ rules:
   commands:
     lint:
       argv: [phpcs, .]
+
+- id: pint
+  ecosystem: php
+  match:
+    some:
+    - file: composer.json
+      field: [require-dev, laravel/pint]
+    - file: composer.json
+      field: [require, laravel/pint]
+    - file: pint.json
+  sources:
+  - "https://laravel.com/docs/pint"
+  - "https://getcomposer.org/doc/03-cli.md#exec"
+  variants:
+  - id: composer-binary
+    match:
+      file: composer.json
+    commands:
+      lint:
+        argv: ["composer", "exec", "--", "pint", "--test"]
+  commands:
+    lint:
+      argv: ["pint", "--test"]
 
 - id: groovylint
   ecosystem: jvm
