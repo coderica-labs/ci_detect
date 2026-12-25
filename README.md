@@ -120,6 +120,10 @@ script for that slot. A named script can preserve choices a tool default
 cannot, such as an alternate suite or workspace scope. Django's system
 check is a lint proposal because it diagnoses invalid settings, model
 definitions and registrations without running behavioral tests.
+An Odoo addon, identified by its `__manifest__.py`, gets no generic
+Python proposals and no test proposal. Its tests run inside an Odoo
+server against a database the caller chooses, and the module name is
+the addon's directory name, which no evidence field supplies.
 
 The Deno install proposal uses Deno 2 semantics. Workspace membership
 comes from declared member lists in supported manifest formats. Go use
