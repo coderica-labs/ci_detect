@@ -3038,5 +3038,13 @@
       "run",
       "docs:serve"
     ]
+  },
+  "odoo-addon": {
+    "rule": "odoo-addon",
+    "variant": "",
+    "install": [],
+    "build": [],
+    "test": [],
+    "fast_test": []
   }
 }

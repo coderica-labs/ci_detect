@@ -2362,6 +2362,16 @@ rules:
       default_port: 8000
       argv: ["python", "manage.py", "runserver"]
 
+- id: odoo-addon
+  ecosystem: python
+  match:
+    file: __manifest__.py
+  sources:
+  - "https://www.odoo.com/documentation/19.0/developer/reference/backend/module.html"
+  - "https://www.odoo.com/documentation/19.0/developer/reference/backend/testing.html"
+  - "https://www.odoo.com/documentation/19.0/developer/reference/cli.html"
+  supersedes: [python, pytest]
+
 - id: rails
   ecosystem: ruby
   match:
