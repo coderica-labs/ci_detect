@@ -1009,8 +1009,10 @@ rules:
         - not: *node_build_script
         - some:
           - file: "{turbo.json,turbo.jsonc}"
+            format: jsonc
             field: [tasks, build]
           - file: "{turbo.json,turbo.jsonc}"
+            format: jsonc
             field: [pipeline, build]
     test:
       origin: declared
@@ -1021,8 +1023,10 @@ rules:
         - not: *node_test_script
         - some:
           - file: "{turbo.json,turbo.jsonc}"
+            format: jsonc
             field: [tasks, test]
           - file: "{turbo.json,turbo.jsonc}"
+            format: jsonc
             field: [pipeline, test]
     lint:
       origin: declared
@@ -1033,8 +1037,10 @@ rules:
         - not: *node_lint_script
         - some:
           - file: "{turbo.json,turbo.jsonc}"
+            format: jsonc
             field: [tasks, lint]
           - file: "{turbo.json,turbo.jsonc}"
+            format: jsonc
             field: [pipeline, lint]
 
 - id: nx

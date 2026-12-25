@@ -172,6 +172,16 @@
       "test"
     ]
   },
+  "turbo-comments": {
+    "rule": "turbo",
+    "variant": "",
+    "test": [
+      "npx",
+      "turbo",
+      "run",
+      "test"
+    ]
+  },
   "nx": {
     "rule": "nx",
     "variant": "",
