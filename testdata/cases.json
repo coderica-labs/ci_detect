@@ -1996,6 +1996,16 @@
       "./Makefile"
     ]
   },
+  "make-setup": {
+    "rule": "make",
+    "variant": "",
+    "install": [
+      "make",
+      "-f",
+      "./Makefile",
+      "setup"
+    ]
+  },
   "eslint": {
     "rule": "eslint",
     "variant": "",
