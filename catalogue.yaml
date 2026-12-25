@@ -317,6 +317,7 @@ ecosystems:
     - pre-commit
     - taskfile
     - just
+    - script-bootstrap
     - make
     - build-script
     - bazel
@@ -1902,6 +1903,17 @@ rules:
         target:
           file: "{GNUmakefile,makefile,Makefile}"
           matches: '(?m)^(?:[A-Za-z0-9_.-]+[ 	]+)*(test-fast|fast-test|quick-test|test-quick|test-unit|unit-test|test-short)(?:[ 	]+[A-Za-z0-9_.-]+)*[ 	]*:(?:[^=]|$)'
+
+- id: script-bootstrap
+  ecosystem: orchestration
+  match:
+    file: script/bootstrap
+  sources:
+  - "https://github.com/github/scripts-to-rule-them-all/blob/2e68071ef33c5c6f0d525db00997cd333ff93e8d/README.md"
+  commands:
+    install:
+      origin: declared
+      argv: [script/bootstrap]
 
 - id: cmake
   ecosystem: native

@@ -956,6 +956,13 @@
       "--skip-server"
     ]
   },
+  "script-bootstrap": {
+    "rule": "script-bootstrap",
+    "variant": "",
+    "install": [
+      "script/bootstrap"
+    ]
+  },
   "rspec": {
     "rule": "rspec",
     "variant": "",
