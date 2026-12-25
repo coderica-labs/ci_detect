@@ -2,6 +2,7 @@ package cidetect
 
 import (
 	"encoding/json"
+	"errors"
 	"fmt"
 	"io"
 	"maps"
@@ -61,6 +62,7 @@ type tree struct {
 	fileLinks   map[string]string
 	count       int
 	bytesRead   int
+	issues      []Issue
 	cache       map[documentKey]parsedDocument
 }
 
@@ -68,12 +70,14 @@ func (t *tree) walk(name, git string, depth int, ignore []string) error {
 	if depth > t.limits.Depth {
 		return fmt.Errorf("directory depth limit %d exceeded at %q", t.limits.Depth, name)
 	}
+	current := &directory{path: name, git: git}
+	t.directories[name] = current
+	t.order = append(t.order, name)
 	dir, err := t.root.Open(name)
 	if err != nil {
-		return err
+		return t.unreadable(name, err)
 	}
 	var children []string
-	current := &directory{path: name, git: git}
 	for {
 		entries, readErr := dir.ReadDir(128)
 		t.count += len(entries)
@@ -106,13 +110,25 @@ func (t *tree) walk(name, git string, depth int, ignore []string) error {
 	}
 	slices.Sort(children)
 	current.children = children
-	t.directories[name] = current
-	t.order = append(t.order, name)
 	for _, child := range children {
 		if err := t.walk(path.Join(name, child), current.git, depth+1, ignore); err != nil {
 			return err
 		}
 	}
+	return nil
+}
+
+// An unreadable directory below the root stays indexed with no entries, so
+// rules still see it exist, and its path becomes an issue.
+func (t *tree) unreadable(name string, err error) error {
+	if name == "." {
+		return err
+	}
+	var pathErr *os.PathError
+	if errors.As(err, &pathErr) {
+		err = pathErr.Err
+	}
+	t.issues = append(t.issues, Issue{name, "directory not scanned: " + err.Error()})
 	return nil
 }
 

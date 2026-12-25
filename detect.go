@@ -133,6 +133,9 @@ func (c *Catalogue) detect(rootPath string, limits Limits, observe func(Project)
 	}
 	t.indexFileLinks()
 	s := scan{tree: t, issues: make(map[Issue]bool), sources: t.countSources(c.extensions)}
+	for _, issue := range t.issues {
+		s.issues[issue] = true
+	}
 	members := make(map[string][]membership)
 	for _, name := range t.order {
 		dir := t.directories[name]

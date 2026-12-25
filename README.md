@@ -100,7 +100,8 @@ A relative file link may supply evidence when its target is a regular file
 already indexed in the same Git root. The report uses the link path to preserve
 the checkout's actual invocation. The walk counts entries across the whole scan. The defaults are 100,000
 entries and 32 directory levels below the root. Exceeding either fails the
-scan. Structured and text parsing default to 2 MiB per file and 64 MiB
+scan. An unreadable directory below the root is an issue with its path, and
+the scan continues without its contents. Structured and text parsing default to 2 MiB per file and 64 MiB
 of total reads. A failed
 evidence read is an issue with its file. Rules can see only indexed regular
 files from the same Git root. The engine uses rooted filesystem operations
@@ -171,7 +172,7 @@ that carry a relative path resolve from that command’s cwd.
 | Report | `version` | Integer wire version, currently 2. This is independent of the catalogue’s grammar version. |
 | Report | `projects` | Project records in parent-before-child directory order, including the scan root. |
 | Report | `git_roots` | Directories with a Git marker, in traversal order. |
-| Report | `issues` | Evidence read or interpretation issues, ordered by file and message. |
+| Report | `issues` | Directory read, evidence read or interpretation issues, ordered by file and message. |
 | Project | `directory` | Project directory. |
 | Project | `git_root` | Nearest Git root, including the project itself if applicable. Omitted outside recognized Git roots. |
 | Project | `workspaces` | Workspaces declared by this project. |
@@ -205,7 +206,7 @@ that carry a relative path resolve from that command’s cwd.
 | Conflict | `subject` | Exclusive group, rule ID, or rule and capture name, according to the kind. |
 | Conflict | `options` | The competing rule IDs, variant IDs, or owning rule ID for a capture. Competing captured paths appear in the evidence. |
 | Conflict | `evidence` | Observations that support the competing alternatives. |
-| Issue | `file`, `message` | Affected file and human-readable detail. |
+| Issue | `file`, `message` | Affected file or directory and human-readable detail. |
 
 Evidence lists retain the observed value for a structured file and field
 once. For example, a packageManager value of pnpm@10.19.0 remains that full
