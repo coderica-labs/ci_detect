@@ -523,6 +523,15 @@
       "phpunit"
     ]
   },
+  "composer-dev-script": {
+    "rule": "composer",
+    "variant": "",
+    "appStart": [
+      "composer",
+      "run-script",
+      "dev"
+    ]
+  },
   "composer-script": {
     "rule": "composer",
     "variant": "test-script",
@@ -2296,6 +2305,17 @@
       "."
     ]
   },
+  "pint": {
+    "rule": "pint",
+    "variant": "composer-binary",
+    "lint": [
+      "composer",
+      "exec",
+      "--",
+      "pint",
+      "--test"
+    ]
+  },
   "groovylint": {
     "rule": "groovylint",
     "variant": "",
@@ -2872,6 +2892,17 @@
     "rule": "phpstan",
     "variant": "",
     "build": [
+      "phpstan",
+      "analyse"
+    ]
+  },
+  "phpstan-composer": {
+    "rule": "phpstan",
+    "variant": "composer-binary",
+    "build": [
+      "composer",
+      "exec",
+      "--",
       "phpstan",
       "analyse"
     ]

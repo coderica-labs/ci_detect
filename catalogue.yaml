@@ -162,6 +162,7 @@ ecosystems:
     - kahlan
     - peridot
     - phpcs
+    - pint
     - phpstan
     - psalm
   swift:
@@ -2047,6 +2048,7 @@ rules:
   sources:
   - "https://getcomposer.org/doc/articles/scripts.md"
   - "https://getcomposer.org/doc/06-config.md#bin-dir"
+  - "https://laravel.com/docs/installation#creating-a-laravel-project"
   - "https://docs.phpunit.de/en/12.5/textui.html"
   - "https://github.com/railwayapp/railpack/blob/dbe1ebea9bf3af6626bf9a9df88990fba4e0b4c2/core/providers/php/php.go"
   - "https://github.com/railwayapp/nixpacks/blob/144b4f9ab1c3943af4dfe76d3c79d91263f5b465/src/providers/php/mod.rs"
@@ -2070,6 +2072,12 @@ rules:
       when:
         file: composer.json
         field: [scripts, lint]
+    app_start:
+      origin: declared
+      argv: ["composer", "run-script", "dev"]
+      when:
+        file: composer.json
+        field: [scripts, dev]
 
 - id: bundler
   ecosystem: ruby
@@ -4502,6 +4510,29 @@ rules:
     lint:
       argv: [phpcs, .]
 
+- id: pint
+  ecosystem: php
+  match:
+    some:
+    - file: composer.json
+      field: [require-dev, laravel/pint]
+    - file: composer.json
+      field: [require, laravel/pint]
+    - file: pint.json
+  sources:
+  - "https://laravel.com/docs/pint"
+  - "https://getcomposer.org/doc/03-cli.md#exec"
+  variants:
+  - id: composer-binary
+    match:
+      file: composer.json
+    commands:
+      lint:
+        argv: ["composer", "exec", "--", "pint", "--test"]
+  commands:
+    lint:
+      argv: ["pint", "--test"]
+
 - id: groovylint
   ecosystem: jvm
   match:
@@ -5482,6 +5513,15 @@ rules:
     file: "{phpstan.neon,phpstan.neon.dist,phpstan.dist.neon}"
   sources:
   - "https://phpstan.org/user-guide/getting-started"
+  - "https://getcomposer.org/doc/03-cli.md#exec"
+  variants:
+  - id: composer-binary
+    match:
+      file: composer.json
+    commands:
+      build:
+        type_check: true
+        argv: ["composer", "exec", "--", "phpstan", "analyse"]
   commands:
     build:
       type_check: true
