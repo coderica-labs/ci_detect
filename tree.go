@@ -22,7 +22,7 @@ import (
 // default. Exceeding a discovery limit aborts the scan rather than returning a
 // misleading inventory. An oversized manifest is reported as an evidence issue.
 type Limits struct {
-	Entries       int // default 100,000 directory entries
+	Entries       int // default 500,000 directory entries
 	Depth         int // default 32 directory levels below the root
 	ManifestBytes int // default 2 MiB per parsed file
 	ReadBytes     int // default 64 MiB total
@@ -33,7 +33,7 @@ func (l Limits) defaults() (Limits, error) {
 		value    *int
 		fallback int
 	}{
-		{&l.Entries, 100_000}, {&l.Depth, 32},
+		{&l.Entries, 500_000}, {&l.Depth, 32},
 		{&l.ManifestBytes, 2 << 20}, {&l.ReadBytes, 64 << 20},
 	} {
 		if *field.value < 0 {

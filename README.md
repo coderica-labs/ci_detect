@@ -98,7 +98,7 @@ limits and malformed evidence appear as errors or issues.
 The walk skips Git metadata, directory links and ignored directory basenames.
 A relative file link may supply evidence when its target is a regular file
 already indexed in the same Git root. The report uses the link path to preserve
-the checkout's actual invocation. The walk counts entries across the whole scan. The defaults are 100,000
+the checkout's actual invocation. The walk counts entries across the whole scan. The defaults are 500,000
 entries and 32 directory levels below the root. Exceeding either fails the
 scan. An unreadable directory below the root is an issue with its path, and
 the scan continues without its contents. Structured and text parsing default to 2 MiB per file and 64 MiB
