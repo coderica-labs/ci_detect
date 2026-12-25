@@ -1,0 +1,6 @@
+{
+  // Tasks shared by every package
+  "tasks": {
+    "test": {}
+  }
+}

@@ -317,6 +317,7 @@ ecosystems:
     - pre-commit
     - taskfile
     - just
+    - script-bootstrap
     - make
     - build-script
     - bazel
@@ -1009,8 +1010,10 @@ rules:
         - not: *node_build_script
         - some:
           - file: "{turbo.json,turbo.jsonc}"
+            format: jsonc
             field: [tasks, build]
           - file: "{turbo.json,turbo.jsonc}"
+            format: jsonc
             field: [pipeline, build]
     test:
       origin: declared
@@ -1021,8 +1024,10 @@ rules:
         - not: *node_test_script
         - some:
           - file: "{turbo.json,turbo.jsonc}"
+            format: jsonc
             field: [tasks, test]
           - file: "{turbo.json,turbo.jsonc}"
+            format: jsonc
             field: [pipeline, test]
     lint:
       origin: declared
@@ -1033,8 +1038,10 @@ rules:
         - not: *node_lint_script
         - some:
           - file: "{turbo.json,turbo.jsonc}"
+            format: jsonc
             field: [tasks, lint]
           - file: "{turbo.json,turbo.jsonc}"
+            format: jsonc
             field: [pipeline, lint]
 
 - id: nx
@@ -1822,6 +1829,7 @@ rules:
   - "https://github.com/superplanehq/suss/blob/c706a485b31e8fc59925cdab60101645d3f35d9a/provider/makefile/makefile.go"
   - "https://github.com/tensilestream/buildanchor/blob/bf2fe35cd4b621e77280ac7aad9e0d046593971a/src/buildanchor/build_truth/core/build_systems.py"
   - "https://github.com/richardwooding/projectdetect/blob/55cccc8f31614e69afa4a3272c7592846bb01a45/builtins.go"
+  - "https://github.com/github/scripts-to-rule-them-all/blob/2e68071ef33c5c6f0d525db00997cd333ff93e8d/README.md"
   variants:
   - id: all-target
     match:
@@ -1847,8 +1855,27 @@ rules:
         capture:
           manifest: *make_file
   commands:
+    install:
+      origin: declared
+      argv: [make, "-f", "${manifest}", "${target}"]
+      capture:
+        manifest: *make_file
+        target:
+          file: "{GNUmakefile,makefile,Makefile}"
+          matches: '(?m)^(?:[A-Za-z0-9_.-]+[ \t]+)*(setup|bootstrap)(?:[ \t]+[A-Za-z0-9_.-]+)*[ \t]*:(?:[^=]|$)'
     build:
       argv: [make, "-f", "${manifest}"]
+      when:
+        not:
+          some:
+          - file: "{GNUmakefile,makefile,Makefile}"
+            matches: '(?m)^\.DEFAULT_GOAL[ \t]*(?:::|:|\?)?=[ \t]*help[ \t\r]*$'
+          - every:
+            - file: "{GNUmakefile,makefile,Makefile}"
+              matches: '\A(?:(?:[\t#.][^\n]*|[^:\n]*|[^:=\n]*=[^\n]*|[^:\n]*:+=[^\n]*)\n)*help(?:[ \t]+[A-Za-z0-9_.-]+)*[ \t]*:(?:[^=]|\z)'
+            - not:
+                file: "{GNUmakefile,makefile,Makefile}"
+                matches: '(?m)^\.DEFAULT_GOAL[ \t]*(?:::|:|\?)?='
       capture:
         manifest: *make_file
     test:
@@ -1876,6 +1903,17 @@ rules:
         target:
           file: "{GNUmakefile,makefile,Makefile}"
           matches: '(?m)^(?:[A-Za-z0-9_.-]+[ 	]+)*(test-fast|fast-test|quick-test|test-quick|test-unit|unit-test|test-short)(?:[ 	]+[A-Za-z0-9_.-]+)*[ 	]*:(?:[^=]|$)'
+
+- id: script-bootstrap
+  ecosystem: orchestration
+  match:
+    file: script/bootstrap
+  sources:
+  - "https://github.com/github/scripts-to-rule-them-all/blob/2e68071ef33c5c6f0d525db00997cd333ff93e8d/README.md"
+  commands:
+    install:
+      origin: declared
+      argv: [script/bootstrap]
 
 - id: cmake
   ecosystem: native
@@ -2370,7 +2408,18 @@ rules:
   - "https://guides.rubyonrails.org/testing.html"
   - "https://guides.rubyonrails.org/command_line.html#bin-rails-server"
   - "https://github.com/heroku/heroku-buildpack-ruby/blob/1057d6620f694858ae1efad3795c2151621126fd/bin/support/ruby_test.rb#L47-L48"
+  - "https://github.com/rails/rails/blob/24b33779f469e9271d594c8460f24876a6f910c1/railties/lib/rails/generators/rails/app/templates/bin/setup.tt"
   commands:
+    install:
+      origin: declared
+      argv: [bin/setup]
+      when:
+        file: bin/setup
+      append:
+      - when:
+          file: bin/setup
+          matches: "--skip-server"
+        argv: ["--skip-server"]
     test:
       argv: ["bin/rails", "test"]
     app_start:

@@ -172,6 +172,16 @@
       "test"
     ]
   },
+  "turbo-comments": {
+    "rule": "turbo",
+    "variant": "",
+    "test": [
+      "npx",
+      "turbo",
+      "run",
+      "test"
+    ]
+  },
   "nx": {
     "rule": "nx",
     "variant": "",
@@ -936,6 +946,21 @@
     "test": [
       "bin/rails",
       "test"
+    ]
+  },
+  "rails-setup": {
+    "rule": "rails",
+    "variant": "",
+    "install": [
+      "bin/setup",
+      "--skip-server"
+    ]
+  },
+  "script-bootstrap": {
+    "rule": "script-bootstrap",
+    "variant": "",
+    "install": [
+      "script/bootstrap"
     ]
   },
   "rspec": {
@@ -1969,6 +1994,41 @@
       "make",
       "-f",
       "./Makefile"
+    ]
+  },
+  "make-help-default": {
+    "rule": "make",
+    "variant": "",
+    "build": [],
+    "test": [
+      "make",
+      "-f",
+      "./Makefile",
+      "test"
+    ]
+  },
+  "make-default-goal-help": {
+    "rule": "make",
+    "variant": "",
+    "build": []
+  },
+  "make-default-goal-override": {
+    "rule": "make",
+    "variant": "",
+    "build": [
+      "make",
+      "-f",
+      "./Makefile"
+    ]
+  },
+  "make-setup": {
+    "rule": "make",
+    "variant": "",
+    "install": [
+      "make",
+      "-f",
+      "./Makefile",
+      "setup"
     ]
   },
   "eslint": {

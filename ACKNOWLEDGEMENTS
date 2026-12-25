@@ -343,3 +343,9 @@ Python test fallback conventions. [Licence MIT](https://github.com/CircleCI-Publ
 The conventional tools.build alias and launcher. [Licence Apache-2.0](https://github.com/paketo-buildpacks/clojure-tools/blob/fc4df02e48293b1154f31e8754a1389eedddda42/LICENSE)
 
 - [buildpack.toml](https://github.com/paketo-buildpacks/clojure-tools/blob/fc4df02e48293b1154f31e8754a1389eedddda42/buildpack.toml#L36-L50)
+
+### Scripts to Rule Them All
+
+The bootstrap and setup entry-point names for dependency and first-run setup. [Licence CC0-1.0](https://github.com/github/scripts-to-rule-them-all/blob/2e68071ef33c5c6f0d525db00997cd333ff93e8d/LICENSE)
+
+- [README.md](https://github.com/github/scripts-to-rule-them-all/blob/2e68071ef33c5c6f0d525db00997cd333ff93e8d/README.md)
