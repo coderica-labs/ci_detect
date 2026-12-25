@@ -5513,6 +5513,15 @@ rules:
     file: "{phpstan.neon,phpstan.neon.dist,phpstan.dist.neon}"
   sources:
   - "https://phpstan.org/user-guide/getting-started"
+  - "https://getcomposer.org/doc/03-cli.md#exec"
+  variants:
+  - id: composer-binary
+    match:
+      file: composer.json
+    commands:
+      build:
+        type_check: true
+        argv: ["composer", "exec", "--", "phpstan", "analyse"]
   commands:
     build:
       type_check: true

@@ -2896,6 +2896,17 @@
       "analyse"
     ]
   },
+  "phpstan-composer": {
+    "rule": "phpstan",
+    "variant": "composer-binary",
+    "build": [
+      "composer",
+      "exec",
+      "--",
+      "phpstan",
+      "analyse"
+    ]
+  },
   "psalm": {
     "rule": "psalm",
     "variant": "",
