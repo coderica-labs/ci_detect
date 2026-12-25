@@ -369,6 +369,16 @@
       "dotnet",
       "restore",
       "./Sample.csproj"
+    ],
+    "test": []
+  },
+  "dotnet-test-project": {
+    "rule": "dotnet",
+    "variant": "project",
+    "test": [
+      "dotnet",
+      "test",
+      "./Sample.Tests.csproj"
     ]
   },
   "maven": {
