@@ -1881,8 +1881,10 @@ rules:
   ecosystem: native
   match:
     file: CMakeLists.txt
+    matches: '(?im)^[ \t]*project[ \t]*\('
   sources:
   - "https://cmake.org/cmake/help/latest/manual/cmake.1.html"
+  - "https://cmake.org/cmake/help/latest/command/project.html"
   - "https://cmake.org/cmake/help/latest/manual/cmake-presets.7.html"
   - "https://cmake.org/cmake/help/latest/manual/ctest.1.html"
   - "https://github.com/tensilestream/buildanchor/blob/bf2fe35cd4b621e77280ac7aad9e0d046593971a/src/buildanchor/build_truth/core/build_systems.py"

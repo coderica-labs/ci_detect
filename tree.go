@@ -2,6 +2,7 @@ package cidetect
 
 import (
 	"encoding/json"
+	"errors"
 	"fmt"
 	"io"
 	"maps"
@@ -21,7 +22,7 @@ import (
 // default. Exceeding a discovery limit aborts the scan rather than returning a
 // misleading inventory. An oversized manifest is reported as an evidence issue.
 type Limits struct {
-	Entries       int // default 100,000 directory entries
+	Entries       int // default 500,000 directory entries
 	Depth         int // default 32 directory levels below the root
 	ManifestBytes int // default 2 MiB per parsed file
 	ReadBytes     int // default 64 MiB total
@@ -32,7 +33,7 @@ func (l Limits) defaults() (Limits, error) {
 		value    *int
 		fallback int
 	}{
-		{&l.Entries, 100_000}, {&l.Depth, 32},
+		{&l.Entries, 500_000}, {&l.Depth, 32},
 		{&l.ManifestBytes, 2 << 20}, {&l.ReadBytes, 64 << 20},
 	} {
 		if *field.value < 0 {
@@ -61,6 +62,7 @@ type tree struct {
 	fileLinks   map[string]string
 	count       int
 	bytesRead   int
+	issues      []Issue
 	cache       map[documentKey]parsedDocument
 }
 
@@ -68,12 +70,14 @@ func (t *tree) walk(name, git string, depth int, ignore []string) error {
 	if depth > t.limits.Depth {
 		return fmt.Errorf("directory depth limit %d exceeded at %q", t.limits.Depth, name)
 	}
+	current := &directory{path: name, git: git}
+	t.directories[name] = current
+	t.order = append(t.order, name)
 	dir, err := t.root.Open(name)
 	if err != nil {
-		return err
+		return t.unreadable(name, err)
 	}
 	var children []string
-	current := &directory{path: name, git: git}
 	for {
 		entries, readErr := dir.ReadDir(128)
 		t.count += len(entries)
@@ -106,13 +110,25 @@ func (t *tree) walk(name, git string, depth int, ignore []string) error {
 	}
 	slices.Sort(children)
 	current.children = children
-	t.directories[name] = current
-	t.order = append(t.order, name)
 	for _, child := range children {
 		if err := t.walk(path.Join(name, child), current.git, depth+1, ignore); err != nil {
 			return err
 		}
 	}
+	return nil
+}
+
+// An unreadable directory below the root stays indexed with no entries, so
+// rules still see it exist, and its path becomes an issue.
+func (t *tree) unreadable(name string, err error) error {
+	if name == "." {
+		return err
+	}
+	var pathErr *os.PathError
+	if errors.As(err, &pathErr) {
+		err = pathErr.Err
+	}
+	t.issues = append(t.issues, Issue{name, "directory not scanned: " + err.Error()})
 	return nil
 }
 
