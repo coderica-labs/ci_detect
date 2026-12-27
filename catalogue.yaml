@@ -1896,6 +1896,15 @@ rules:
         matches: '(?m)^(?:[A-Za-z0-9_.-]+[ \t]+)*(setup)(?:[ \t]+[A-Za-z0-9_.-]+)*[ \t]*:(?:[^=]|$)'
       capture:
         manifest: *make_file
+    # Without C sources the default goal is often help.
+    build:
+      argv: [make, "-f", "${manifest}"]
+      when:
+        some:
+        - file: "*.{c,cc,cpp,cxx}"
+        - file: "src/*.{c,cc,cpp,cxx}"
+      capture:
+        manifest: *make_file
     test:
       origin: declared
       argv: [make, "-f", "${manifest}", test]
