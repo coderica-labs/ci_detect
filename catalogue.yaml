@@ -317,7 +317,6 @@ ecosystems:
     - pre-commit
     - taskfile
     - just
-    - script-bootstrap
     - make
     - build-script
     - bazel
@@ -1829,7 +1828,6 @@ rules:
   - "https://github.com/superplanehq/suss/blob/c706a485b31e8fc59925cdab60101645d3f35d9a/provider/makefile/makefile.go"
   - "https://github.com/tensilestream/buildanchor/blob/bf2fe35cd4b621e77280ac7aad9e0d046593971a/src/buildanchor/build_truth/core/build_systems.py"
   - "https://github.com/richardwooding/projectdetect/blob/55cccc8f31614e69afa4a3272c7592846bb01a45/builtins.go"
-  - "https://github.com/github/scripts-to-rule-them-all/blob/2e68071ef33c5c6f0d525db00997cd333ff93e8d/README.md"
   variants:
   - id: all-target
     match:
@@ -1857,25 +1855,10 @@ rules:
   commands:
     install:
       origin: declared
-      argv: [make, "-f", "${manifest}", "${target}"]
-      capture:
-        manifest: *make_file
-        target:
-          file: "{GNUmakefile,makefile,Makefile}"
-          matches: '(?m)^(?:[A-Za-z0-9_.-]+[ \t]+)*(setup|bootstrap)(?:[ \t]+[A-Za-z0-9_.-]+)*[ \t]*:(?:[^=]|$)'
-    build:
-      argv: [make, "-f", "${manifest}"]
+      argv: [make, "-f", "${manifest}", setup]
       when:
-        not:
-          some:
-          - file: "{GNUmakefile,makefile,Makefile}"
-            matches: '(?m)^\.DEFAULT_GOAL[ \t]*(?:::|:|\?)?=[ \t]*help[ \t\r]*$'
-          - every:
-            - file: "{GNUmakefile,makefile,Makefile}"
-              matches: '\A(?:(?:[\t#.][^\n]*|[^:\n]*|[^:=\n]*=[^\n]*|[^:\n]*:+=[^\n]*)\n)*help(?:[ \t]+[A-Za-z0-9_.-]+)*[ \t]*:(?:[^=]|\z)'
-            - not:
-                file: "{GNUmakefile,makefile,Makefile}"
-                matches: '(?m)^\.DEFAULT_GOAL[ \t]*(?:::|:|\?)?='
+        file: "{GNUmakefile,makefile,Makefile}"
+        matches: '(?m)^(?:[A-Za-z0-9_.-]+[ \t]+)*(setup)(?:[ \t]+[A-Za-z0-9_.-]+)*[ \t]*:(?:[^=]|$)'
       capture:
         manifest: *make_file
     test:
@@ -1903,17 +1886,6 @@ rules:
         target:
           file: "{GNUmakefile,makefile,Makefile}"
           matches: '(?m)^(?:[A-Za-z0-9_.-]+[ 	]+)*(test-fast|fast-test|quick-test|test-quick|test-unit|unit-test|test-short)(?:[ 	]+[A-Za-z0-9_.-]+)*[ 	]*:(?:[^=]|$)'
-
-- id: script-bootstrap
-  ecosystem: orchestration
-  match:
-    file: script/bootstrap
-  sources:
-  - "https://github.com/github/scripts-to-rule-them-all/blob/2e68071ef33c5c6f0d525db00997cd333ff93e8d/README.md"
-  commands:
-    install:
-      origin: declared
-      argv: [script/bootstrap]
 
 - id: cmake
   ecosystem: native
