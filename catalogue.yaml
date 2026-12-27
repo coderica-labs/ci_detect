@@ -398,6 +398,11 @@ order:
     file: pyproject.toml
     field: [build-system, build-backend]
     equals: maturin
+# A Laravel dev script also starts the frontend server.
+- slots: [app_start]
+  prefer: [composer, pnpm, yarn, bun, npm]
+  when:
+    file: artisan
 launchers:
   javascript-manager:
     default: &npx [npx]
@@ -4518,20 +4523,12 @@ rules:
       field: [require-dev, laravel/pint]
     - file: composer.json
       field: [require, laravel/pint]
-    - file: pint.json
   sources:
   - "https://laravel.com/docs/pint"
   - "https://getcomposer.org/doc/03-cli.md#exec"
-  variants:
-  - id: composer-binary
-    match:
-      file: composer.json
-    commands:
-      lint:
-        argv: ["composer", "exec", "--", "pint", "--test"]
   commands:
     lint:
-      argv: ["pint", "--test"]
+      argv: ["composer", "exec", "--", "pint", "--test"]
 
 - id: groovylint
   ecosystem: jvm

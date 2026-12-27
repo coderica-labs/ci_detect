@@ -208,6 +208,27 @@ func TestDeclaredCommandsComeFirst(t *testing.T) {
 	}
 }
 
+func TestLaravelDevScriptComesBeforeTheFrontend(t *testing.T) {
+	catalogue, err := Builtin()
+	if err != nil {
+		t.Fatal(err)
+	}
+	root := fixture(t, map[string]string{
+		"artisan":           "#!/usr/bin/env php\n",
+		"composer.json":     `{"scripts":{"dev":"npx concurrently"}}`,
+		"package.json":      `{"scripts":{"dev":"vite"}}`,
+		"package-lock.json": "{}",
+	})
+	report, err := catalogue.Detect(root, Limits{})
+	if err != nil {
+		t.Fatal(err)
+	}
+	start := projectAt(t, report, ".").AppStart
+	if len(start) < 2 || start[0].Rule != "composer" || start[1].Rule != "npm" {
+		t.Fatalf("expected the Composer dev script first: %+v", start)
+	}
+}
+
 func TestLinkedMakefileStaysInItsGitRoot(t *testing.T) {
 	catalogue, err := Builtin()
 	if err != nil {

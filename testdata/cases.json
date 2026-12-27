@@ -2307,7 +2307,7 @@
   },
   "pint": {
     "rule": "pint",
-    "variant": "composer-binary",
+    "variant": "",
     "lint": [
       "composer",
       "exec",
