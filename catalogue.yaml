@@ -1717,6 +1717,8 @@ rules:
   - "https://learn.microsoft.com/en-us/dotnet/core/tools/dotnet-build"
   - "https://learn.microsoft.com/en-us/dotnet/core/tools/dotnet-restore"
   - "https://learn.microsoft.com/en-us/dotnet/core/tools/dotnet-test"
+  - "https://learn.microsoft.com/en-us/dotnet/core/project-sdk/msbuild-props#istestproject"
+  - "https://learn.microsoft.com/en-us/dotnet/core/testing/unit-testing-mstest-sdk"
   - "https://learn.microsoft.com/en-us/dotnet/core/tools/global-json"
   - "https://learn.microsoft.com/en-us/visualstudio/msbuild/customize-by-directory"
   - "https://learn.microsoft.com/en-us/visualstudio/msbuild/solution-filters"
@@ -1760,6 +1762,13 @@ rules:
           target: *dotnet_project
       test:
         argv: [dotnet, test, "${target}"]
+        when:
+          some:
+          - file: "*Test.{csproj,fsproj,vbproj}"
+          - file: "*Tests.{csproj,fsproj,vbproj}"
+          - file: "*.tests.{csproj,fsproj,vbproj}"
+          - file: "*.{csproj,fsproj,vbproj}"
+            matches: "(?i)((?:Include|Sdk|Name)\\s*=\\s*\"(?:Microsoft\\.NET\\.Test\\.Sdk|Microsoft\\.Testing\\.Platform\\.MSBuild|MSTest(?:\\.Sdk|\\.TestFramework)?|xunit(?:\\.v3)?|NUnit|TUnit)(?:/[^\"]*)?\"|<(?:IsTestProject|IsTestingPlatformApplication)>\\s*true\\s*</)"
         capture:
           target: *dotnet_project
 
