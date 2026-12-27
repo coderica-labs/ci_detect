@@ -3042,9 +3042,16 @@
   "odoo-addon": {
     "rule": "odoo-addon",
     "variant": "",
-    "install": [],
+    "install": [
+      "python",
+      "-m",
+      "pip",
+      "install",
+      "-r",
+      "requirements.txt"
+    ],
     "build": [],
     "test": [],
-    "fast_test": []
+    "fastTest": []
   }
 }

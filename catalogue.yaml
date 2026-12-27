@@ -85,6 +85,7 @@ ecosystems:
     - conda
     - pytest
     - unittest
+    - odoo-addon
     - python
     - ruff
     - pylint
@@ -2370,7 +2371,12 @@ rules:
   - "https://www.odoo.com/documentation/19.0/developer/reference/backend/module.html"
   - "https://www.odoo.com/documentation/19.0/developer/reference/backend/testing.html"
   - "https://www.odoo.com/documentation/19.0/developer/reference/cli.html"
-  supersedes: [python, pytest]
+  supersedes: [python, unittest]
+  commands:
+    install:
+      argv: [python, -m, pip, install, -r, requirements.txt]
+      when:
+        file: requirements.txt
 
 - id: rails
   ecosystem: ruby
