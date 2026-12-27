@@ -1738,8 +1738,12 @@ rules:
       test:
         argv: [dotnet, test, "${target}"]
         when:
-          file: "*.{csproj,fsproj,vbproj}"
-          matches: "(?i)((?:Include|Sdk|Name)\\s*=\\s*\"(?:Microsoft\\.NET\\.Test\\.Sdk|Microsoft\\.Testing\\.Platform\\.MSBuild|MSTest(?:\\.Sdk|\\.TestFramework)?|xunit(?:\\.v3)?|NUnit)(?:/[^\"]*)?\"|<(?:IsTestProject|IsTestingPlatformApplication)>\\s*true\\s*</)"
+          some:
+          - file: "*Test.{csproj,fsproj,vbproj}"
+          - file: "*Tests.{csproj,fsproj,vbproj}"
+          - file: "*.tests.{csproj,fsproj,vbproj}"
+          - file: "*.{csproj,fsproj,vbproj}"
+            matches: "(?i)((?:Include|Sdk|Name)\\s*=\\s*\"(?:Microsoft\\.NET\\.Test\\.Sdk|Microsoft\\.Testing\\.Platform\\.MSBuild|MSTest(?:\\.Sdk|\\.TestFramework)?|xunit(?:\\.v3)?|NUnit|TUnit)(?:/[^\"]*)?\"|<(?:IsTestProject|IsTestingPlatformApplication)>\\s*true\\s*</)"
         capture:
           target: *dotnet_project
 

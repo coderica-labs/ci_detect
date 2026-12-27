@@ -372,13 +372,22 @@
     ],
     "test": []
   },
-  "dotnet-test-project": {
+  "dotnet-test-name": {
     "rule": "dotnet",
     "variant": "project",
     "test": [
       "dotnet",
       "test",
       "./Sample.Tests.csproj"
+    ]
+  },
+  "dotnet-test-package": {
+    "rule": "dotnet",
+    "variant": "project",
+    "test": [
+      "dotnet",
+      "test",
+      "./Sample.Specs.csproj"
     ]
   },
   "maven": {
