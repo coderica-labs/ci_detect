@@ -2038,6 +2038,24 @@
     "variant": "",
     "build": []
   },
+  "make-c": {
+    "rule": "make",
+    "variant": "",
+    "build": [
+      "make",
+      "-f",
+      "./Makefile"
+    ]
+  },
+  "make-c-src": {
+    "rule": "make",
+    "variant": "",
+    "build": [
+      "make",
+      "-f",
+      "./Makefile"
+    ]
+  },
   "make-setup": {
     "rule": "make",
     "variant": "",
