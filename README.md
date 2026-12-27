@@ -397,6 +397,13 @@ and uses devEngines.packageManager when the top-level field is absent.
 The latter can establish the manager even when it gives a version range.
 Only an exact version supplies a numeric generation from that field.
 
+The dotnet version is the SDK version in global.json. The node and ruby
+rules read the runtime version files .nvmrc, .node-version and
+.ruby-version. They propose no commands. The runtime and its version
+appear in `systems`, and the project's other rules supply the invocations.
+A version file that names an alias, such as lts/iron, identifies the
+runtime without a version.
+
 ## Contributing a rule
 
 Start with a fixture supplying the evidence you expect to see on a checkout.

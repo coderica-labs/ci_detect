@@ -408,6 +408,22 @@ launchers:
     upm: [upm, exec]
     vlt: [vlt, exec]
 rules:
+- id: node
+  ecosystem: javascript
+  match:
+    some:
+    - file: .nvmrc
+    - file: .node-version
+  sources:
+  - "https://github.com/nvm-sh/nvm#nvmrc"
+  - "https://github.com/actions/setup-node/blob/main/docs/advanced-usage.md#node-version-file"
+  - "https://github.com/nodenv/nodenv#how-it-works"
+  version:
+  - file: .nvmrc
+    matches: &node_version_file "\\A\\s*v?([0-9][^\\s#]*)"
+  - file: .node-version
+    matches: *node_version_file
+
 - id: node-manifest
   ecosystem: javascript
   match:
@@ -1703,6 +1719,9 @@ rules:
   - "https://github.com/railwayapp/railpack/blob/dbe1ebea9bf3af6626bf9a9df88990fba4e0b4c2/core/providers/dotnet/dotnet.go"
   - "https://github.com/railwayapp/nixpacks/blob/144b4f9ab1c3943af4dfe76d3c79d91263f5b465/src/providers/csharp.rs"
   - "https://github.com/railwayapp/nixpacks/blob/144b4f9ab1c3943af4dfe76d3c79d91263f5b465/src/providers/fsharp.rs#L22"
+  version:
+  - file: global.json
+    field: [sdk, version]
   variants:
   - id: solution
     match: *dotnet_solution
@@ -2070,6 +2089,17 @@ rules:
       when:
         file: composer.json
         field: [scripts, lint]
+
+- id: ruby
+  ecosystem: ruby
+  match:
+    file: .ruby-version
+  sources:
+  - "https://github.com/rbenv/rbenv#how-it-works"
+  - "https://github.com/ruby/setup-ruby#supported-version-syntax"
+  version:
+  - file: .ruby-version
+    matches: "\\A\\s*(?:ruby-)?([0-9][^\\s#]*)"
 
 - id: bundler
   ecosystem: ruby
