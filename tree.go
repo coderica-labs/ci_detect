@@ -2,7 +2,6 @@ package cidetect
 
 import (
 	"encoding/json"
-	"errors"
 	"fmt"
 	"io"
 	"maps"
@@ -62,7 +61,7 @@ type tree struct {
 	fileLinks   map[string]string
 	count       int
 	bytesRead   int
-	issues      []Issue
+	issues      map[Issue]bool
 	cache       map[documentKey]parsedDocument
 }
 
@@ -75,7 +74,11 @@ func (t *tree) walk(name, git string, depth int, ignore []string) error {
 	t.order = append(t.order, name)
 	dir, err := t.root.Open(name)
 	if err != nil {
-		return t.unreadable(name, err)
+		if name == "." {
+			return err
+		}
+		t.issues[Issue{name, err.Error()}] = true
+		return nil
 	}
 	var children []string
 	for {
@@ -115,20 +118,6 @@ func (t *tree) walk(name, git string, depth int, ignore []string) error {
 			return err
 		}
 	}
-	return nil
-}
-
-// An unreadable directory below the root stays indexed with no entries, so
-// rules still see it exist, and its path becomes an issue.
-func (t *tree) unreadable(name string, err error) error {
-	if name == "." {
-		return err
-	}
-	var pathErr *os.PathError
-	if errors.As(err, &pathErr) {
-		err = pathErr.Err
-	}
-	t.issues = append(t.issues, Issue{name, "directory not scanned: " + err.Error()})
 	return nil
 }
 
