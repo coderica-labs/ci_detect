@@ -188,6 +188,16 @@
       "test"
     ]
   },
+  "turbo-comments": {
+    "rule": "turbo",
+    "variant": "",
+    "test": [
+      "npx",
+      "turbo",
+      "run",
+      "test"
+    ]
+  },
   "nx": {
     "rule": "nx",
     "variant": "",
@@ -989,6 +999,14 @@
     "test": [
       "bin/rails",
       "test"
+    ]
+  },
+  "rails-setup": {
+    "rule": "rails",
+    "variant": "",
+    "install": [
+      "bin/setup",
+      "--skip-server"
     ]
   },
   "rspec": {
@@ -2018,10 +2036,16 @@
   "make-default": {
     "rule": "make",
     "variant": "",
-    "build": [
+    "build": []
+  },
+  "make-setup": {
+    "rule": "make",
+    "variant": "",
+    "install": [
       "make",
       "-f",
-      "./Makefile"
+      "./Makefile",
+      "setup"
     ]
   },
   "eslint": {

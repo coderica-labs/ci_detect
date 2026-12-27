@@ -1,0 +1,3 @@
+#!/usr/bin/env ruby
+system("bundle install")
+exec "bin/dev" unless ARGV.include?("--skip-server")
