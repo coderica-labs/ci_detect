@@ -127,12 +127,12 @@ func (c *Catalogue) detect(rootPath string, limits Limits, observe func(Project)
 	}
 	defer func() { _ = root.Close() }()
 	t := &tree{root: root, limits: limits, directories: make(map[string]*directory),
-		cache: make(map[documentKey]parsedDocument)}
+		cache: make(map[documentKey]parsedDocument), issues: make(map[Issue]bool)}
 	if err := t.walk(".", "", 0, c.ignore); err != nil {
 		return report, err
 	}
 	t.indexFileLinks()
-	s := scan{tree: t, issues: make(map[Issue]bool), sources: t.countSources(c.extensions)}
+	s := scan{tree: t, issues: t.issues, sources: t.countSources(c.extensions)}
 	members := make(map[string][]membership)
 	for _, name := range t.order {
 		dir := t.directories[name]

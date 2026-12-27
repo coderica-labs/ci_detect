@@ -333,3 +333,26 @@ func TestRepoCannotLoadItsOwnCatalogue(t *testing.T) {
 		t.Fatalf("repository catalogue changed proposals: %+v", project)
 	}
 }
+
+func TestCMakeSubdirectoryIsNotAProject(t *testing.T) {
+	catalogue, err := Builtin()
+	if err != nil {
+		t.Fatal(err)
+	}
+	root := fixture(t, map[string]string{
+		"CMakeLists.txt":          "cmake_minimum_required(VERSION 3.20)\nPROJECT (sample)\nadd_subdirectory(core)\n",
+		"core/CMakeLists.txt":     "add_library(core core.c)\n",
+		"external/CMakeLists.txt": "cmake_minimum_required(VERSION 3.20)\n  project(external C)\n",
+	})
+	report, err := catalogue.Detect(root, Limits{})
+	if err != nil {
+		t.Fatal(err)
+	}
+	var directories []string
+	for _, project := range report.Projects {
+		directories = append(directories, project.Dir)
+	}
+	if !slices.Equal(directories, []string{".", "external"}) || len(projectAt(t, report, ".").Build) != 1 {
+		t.Fatalf("want only CMake projects that call project(): %+v", report.Projects)
+	}
+}

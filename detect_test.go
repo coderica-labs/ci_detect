@@ -202,3 +202,36 @@ order:
 		t.Fatalf("equal source evidence must share rank: %+v", build)
 	}
 }
+
+func TestUnreadableDirectoryIsAnIssue(t *testing.T) {
+	if os.Geteuid() == 0 {
+		t.Skip("root can read a directory without permissions")
+	}
+	catalogue := load(t, `version: 1
+rules:
+- id: builder
+  sources: [fixture]
+  match: {file: manifest.json}
+  commands:
+    build: {argv: [builder, build]}
+- id: locked
+  sources: [fixture]
+  match: {file: locked, directory: true}
+`)
+	root := fixture(t, map[string]string{"app/manifest.json": "{}", "locked/manifest.json": "{}"})
+	locked := filepath.Join(root, "locked")
+	if err := os.Chmod(locked, 0); err != nil {
+		t.Fatal(err)
+	}
+	t.Cleanup(func() { _ = os.Chmod(locked, 0o755) })
+	report, err := catalogue.Detect(root, Limits{})
+	if err != nil {
+		t.Fatal(err)
+	}
+	if len(report.Issues) != 1 || report.Issues[0].File != "locked" {
+		t.Fatalf("want an issue for the unreadable directory, got %+v", report.Issues)
+	}
+	if len(projectAt(t, report, "app").Build) != 1 || len(projectAt(t, report, ".").Systems) != 1 {
+		t.Fatalf("the rest of the tree must still be scanned: %+v", report.Projects)
+	}
+}
