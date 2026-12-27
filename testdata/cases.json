@@ -3137,5 +3137,20 @@
       "run",
       "docs:serve"
     ]
+  },
+  "odoo-addon": {
+    "rule": "odoo-addon",
+    "variant": "",
+    "install": [
+      "python",
+      "-m",
+      "pip",
+      "install",
+      "-r",
+      "requirements.txt"
+    ],
+    "build": [],
+    "test": [],
+    "fastTest": []
   }
 }
